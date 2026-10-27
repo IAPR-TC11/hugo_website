@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/Character_discovery_in_the_sub-word_shapes
 ---
 
-## Proposed By
+## Proposed By {#Proposed_By}
 
 <table>
 <tbody><tr>
@@ -20,7 +20,7 @@ aliases:
 <td><div><a href="/mediawiki/images/Ets_logo.jpg"><img alt="" height="99" src="/mediawiki/images/Ets_logo.jpg" width="230"/></a> <a href="http://www.etsmtl.ca/" rel="nofollow"><b>École de technologie supérieure</b></a></div>
 </td></tr></tbody></table>
 
-## Description
+## Description {#Description}
 
 Labels for 15 characters are provided in the ground truth. For each character, a classifier is required to predict the presence of that character in each shape. Output of the classifier is binary. The evaluation for each character is carried out separately. The Balanced Error Rate (BER) is used as the performance measure (please see below for the details).
 
@@ -41,11 +41,11 @@ TN = True Negative
 
 The average BER is calculated over the 10 runs.
 
-## Related Dataset and Ground Truth Data
+## Related Dataset and Ground Truth Data {#Related_Dataset_and_Ground_Truth_Data}
 
 - [IBN SINA: A database for research on processing and understanding of Arabic manuscripts images](/resources/datasets/legacy/ibn-sina-a-database-for-research-on-processing-and-understanding-of-arabic-manus/ "IBN SINA: A database for research on processing and understanding of Arabic manuscripts images") (originally proposed for v1.0 of the dataset)
 
-## References
+## References {#References}
 
 1. Reza Farrahi Moghaddam, Mohamed Cheriet, Mathias M. Adankon, Kostyantyn Filonenko, and Robert Wisnovsky, “IBN SINA: A database for research on processing and understanding of Arabic manuscripts images”, Proceedings of DAS’10, June 9-11, 2010, Boston, MA, USA
 

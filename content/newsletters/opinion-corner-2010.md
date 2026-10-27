@@ -4,9 +4,9 @@ lastmod: '2010-04-17'
 wiki_title: Newsletter Archive - Discussion on quality control & IAPR
 ---
 
-## TC-11 Opinion Corner
+## TC-11 Opinion Corner {#TC-11_Opinion_Corner}
 
-### FFT on conference-quality control in the near future
+### FFT on conference-quality control in the near future {#FFT_on_conference-quality_control_in_the_near_future}
 
 The abbreviation **FFT** in the title refers in this case, not to the useful Fast-Fourier Transform but to: **Food For Thought**. The upcoming conference season has stimulated a few thoughts among members of the TC-11 community on a worrying topic: the value of conference publications in this day and age.
 
@@ -33,7 +33,7 @@ These views are not only my own, but are based on numerous discussions. We need 
 [Lambert Schomaker](mailto:schomaker@ai.rug.nl), chair of TC-11\
 21 May 2004
 
-### Comments
+### Comments {#Comments}
 
 Dear colleagues,\
 \
@@ -291,7 +291,7 @@ scientific arenas (LS)]
 
 ---
 
-### Summary
+### Summary {#Summary}
 
 There seems to be a concensus that quality control is an important issue. At the same time, existing problems are becoming more clear. Those who have invested in workshops as their favorite platform will note the advantage of focused discussion, which is accompanied by an increasing level of quality in some areas. However, I would like to stress (knowing that I am on ice here) that it is important not to trick PhD students into believing that all is extremely well if their thesis consists essentially of one or two workshop contributions. The presence of an intermediate level of status between workshop paper and journal article could be provided by high-status IAPR conferences, constituting a stepping stone towards the journal paper.
 

@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/KAIST_Scene_Text_Database
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Prof. Jin Hyung Kim\
 Artificial Intelligence and Pattern Recognition Lab,\
@@ -20,45 +20,45 @@ Artificial Intelligence and Pattern Recognition Lab,\
 Computer Science Department of KAIST, KOREA\
 Email: leesh @ ai.kaist.ac.kr
 
-## License
+## License {#License}
 
 <img src="/mediawiki/images/CC_BY-SA.png" alt="link=http://creativecommons.org/licenses/by-sa/3.0/ Creative Commons License" width="88">
 
 This work is licensed under a [Creative Commons Attribution-ShareAlike License](http://creativecommons.org/licenses/by-sa/3.0/)
 
-## Current Version
+## Current Version {#Current_Version}
 
 <img src="/mediawiki/images/KAIST_DB_Thumb.jpg" alt="" width="400"> Example of images and ground truth information in the KAIST dataset.
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Scene Text, Korean, English, Signboard, Mobile phone image, Indoor image, Outdoor image
 
-## Description
+## Description {#Description}
 
 The KAIST scene text dataset comprises 3000 images captured in different environments, including outdoors and indoors scenes under different lighting conditions (clear day, night, strong artificial lights, etc). Images were captured either by the use of a high-resolution digital camera or a low-resolution mobile phone camera. All images have been resized to 640x480.
 
 The KAIST scene text database is categorized according to the language of the scene text captured: Korean, English (Number), and Mixed (Korean + English + Number). The scene text in the images is representative of common text in Korean streets or shops.
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 - [KAIST Scene Text Ground Truth (text location, segmantation and recognition)](/resources/datasets/legacy/kaist-scene-text-ground-truth-text-location-segmantation-and-recognition/ "KAIST Scene Text Ground Truth (text location, segmantation and recognition)")
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Scene Text Localisation in the KAIST Dataset](/resources/datasets/legacy/scene-text-localisation-in-the-kaist-dataset/ "Scene Text Localisation in the KAIST Dataset")
 - [Scene Text Segmentation in the KAIST Dataset](/resources/datasets/legacy/scene-text-segmentation-in-the-kaist-dataset/ "Scene Text Segmentation in the KAIST Dataset")
 
-## References
+## References {#References}
 
 1. Jehyun Jung, SeongHun Lee, Min Su Cho, and Jin Hyung Kim, “Touch TT: Scene Text Extractor Using Touch Screen Interface“, ETRI Journal 2011
 2. SeongHun Lee, Min Su Cho, Kyomin Jung, and Jin Hyung Kim, "Scene Text Extraction with Edge Constraint and Text Collinearity Link," 20th International Conference on Pattern Recognition (ICPR), August 2010, Istanbul, Turkey.
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 [Complete Download](http://www.iapr-tc11.org/dataset/KAIST_SceneText/KAIST_all.zip) (the directory structure of the zip file reflects the structure below) (364 MB)
 

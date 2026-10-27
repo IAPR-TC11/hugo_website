@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/Benchmarking_of_Table_Structure_Recognition_Algorithms
 ---
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/Table_UNLV_UW3_Results.png" alt="" width="400"> Example results obtained.
 
@@ -52,19 +52,19 @@ The evaluation software provided below (segment_evaluation.sh, part of the T-tru
 
 These benchmarking measures are described in [5].
 
-## Related Dataset
+## Related Dataset {#Related_Dataset}
 
 - [UNLV Dataset](http://www.isri.unlv.edu/ISRI/OCRtk)
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 - [Table Ground Truth for the UW3 and UNLV datasets](/resources/datasets/legacy/table-ground-truth-for-the-uw3-and-unlv-datasets/ "Table Ground Truth for the UW3 and UNLV datasets")
 
-## Related Software
+## Related Software {#Related_Software}
 
 - [T-truth Software and Samples](http://www.iapr-tc11.org/dataset/TableGT_UW3_UNLV/t-truth.tar.gz) (4.5 Mb)
 
-## References
+## References {#References}
 
 1. T. Kieninger and A. Dengel, "Applying the T-RECS table recognition system to the business letter domain", Proceedings of the 6th IAPR International Conference on Document Analysis and Recognition, IEEE CS, pp. 518-522, 2001
 2. J. Hu, R. Kashi, D. Lopresti, and G. Wilfong, "Medium-independent table detection", Proceedings of the 8th SPIE Conference on Document Recognition and Retrieval, pp. 291-302, 2000

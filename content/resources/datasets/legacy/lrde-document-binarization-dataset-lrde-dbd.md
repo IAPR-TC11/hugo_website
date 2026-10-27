@@ -7,13 +7,13 @@ aliases:
 - /mediawiki/index.php/LRDE_Document_Binarization_Dataset_(LRDE_DBD)
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Thierry Géraud – thierry.geraud@lrde.epita.fr\
 EPITA Research and Development Laboratory (LRDE)\
 14-16 rue Voltaire F-94276 Le Kremlin-Bicetre France
 
-## Copyright
+## Copyright {#Copyright}
 
 LRDE is the copyright holder of all the images included in the dataset except for the original documents subset which are copyrighted from [Le Nouvel Observateur](http://www.nouvelobs.com/). This work is based on the French magazine Le Nouvel Observateur, issue 2402, November 18th-24th, 2010.
 
@@ -26,15 +26,15 @@ If you use this dataset, please also cite the most appropriate paper from this l
 
 This data set is provided "as is" and without any express or implied warranties, including, without limitation, the implied warranties of merchantability and fitness for a particular purpose.
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Document binarization, Magazine, Scanned
 
-## Description
+## Description {#Description}
 
 The dataset is also available at <http://www.lrde.epita.fr/cgi-bin/twiki/view/Olena/DatasetDBD>
 
@@ -52,18 +52,18 @@ Purpose of the three document qualities:
 - Clean : evaluate the binarization quality on perfect document with text only.
 - Scanned : evaluate the binarization quality on slightly degraded documents with text only.
 
-## Ground Truth Data
+## Ground Truth Data {#Ground_Truth_Data}
 
 - [Ground Truth for LRDE DBD text line localization](/resources/datasets/legacy/ground-truth-for-lrde-dbd-text-line-localization/ "Ground Truth for LRDE DBD text line localization")
 - [Ground Truth for LRDE DBD binarization](/resources/datasets/legacy/ground-truth-for-lrde-dbd-binarization/ "Ground Truth for LRDE DBD binarization")
 - [Ground Truth for LRDE DBD OCR](/resources/datasets/legacy/ground-truth-for-lrde-dbd-ocr/ "Ground Truth for LRDE DBD OCR")
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Document Binarization Evaluation for LRDE DBD](/resources/datasets/legacy/document-binarization-evaluation-for-lrde-dbd/ "Document Binarization Evaluation for LRDE DBD")
 - [OCR Evaluation for LRDE DBD](/resources/datasets/legacy/ocr-evaluation-for-lrde-dbd/ "OCR Evaluation for LRDE DBD")
 
-## Software
+## Software {#Software}
 
 - A setup script is provided to download and configure the benchmarking environment. This is the recommanded way to run this benchmark. Note that this script also includes features to update the dataset if a new version is released.
 - A Python script is provided to launch the benchmark and compute scores.
@@ -74,13 +74,13 @@ Minimum requirements: 5GB of free space, Linux (Ubuntu, Debian, …)
 
 Dependencies: Python 2.7, tesseract-ocr, tesseract-ocr-fra, git, libgraphicsmagick++1-dev, graphicsmagick-imagemagick-compat, graphicsmagick-libmagick-dev-compat, build-essential. libtool. automake, autoconf. g++-4.6, libqt4-dev (installed automatically with the setup script on Ubuntu and Debian).
 
-## References
+## References {#References}
 
 - G. Lazzara, T. Géraud. Efficient Multiscale Sauvola's Binarization. In International Journal of Document Analysis and Recognition 2013 [<http://www.lrde.epita.fr/cgi-bin/twiki/view/Publications/201302-IJDAR>]
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 Please refer to <http://www.lrde.epita.fr/cgi-bin/twiki/view/Olena/DatasetDBD> for downloading the files from the origninal datasets site.
 

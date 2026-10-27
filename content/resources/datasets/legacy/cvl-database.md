@@ -11,7 +11,7 @@ CVL-Database - An Off-line Database for Writer Retrieval, Writer Identification 
 
 Spotting
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Markus Diem\
 Stefan Fiel\
@@ -19,7 +19,7 @@ Florian Kleber\
 Robert Sablatnig\
 sab@caa.tuwien.ac.at
 
-## Copyright
+## Copyright {#Copyright}
 
 CVL Database is licensed under a Creative Commons Attribution-NonCommercial 3.0 Unported License
 
@@ -28,15 +28,15 @@ CVL Database is licensed under a Creative Commons Attribution-NonCommercial 3.0 
 This database may be used for non-commercial research purpose only. If you publish material based
 on this database, we request you to include a reference to the publication listed below.
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Writer Identification, Word Spotting, Cursive Handwriting
 
-## Description
+## Description {#Description}
 
 The CVL Database is a public database for writer retrieval, writer identification and word
 spotting. The database consists of 7 different handwritten texts (1 German and 6 Englisch Texts)
@@ -65,7 +65,7 @@ Samples of the following texts have been used:
 - Oscar Wilde - The Picture of Dorian Gray (66 words).
 - Edgar Allan Poe - The Fall of the House of Usher (78 words).
 
-## Metadata and Technical Details
+## Metadata and Technical Details {#Metadata_and_Technical_Details}
 
 All pages have a unique writer id and the text number (separated by a dash) at the upper right
 corner, followed by the printed sample text. The text is placed between two horizontal
@@ -75,24 +75,24 @@ number and word number respectively added at the end. For word images, the GT en
 part of the filename. The Bounding Boxes for each single word are stored in an XML file according
 the unique id.
 
-## Ground Truth Data
+## Ground Truth Data {#Ground_Truth_Data}
 
 - [Bounding Boxes, IDs, and Transcription for the CVL Database](/resources/datasets/legacy/bounding-boxes-ids-and-transcription-for-the-cvl-database/ "Bounding Boxes, IDs, and Transcription for the CVL Database")
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Writer Identification and Word Spotting for the CVL Database](/resources/datasets/legacy/writer-identification-and-word-spotting-for-the-cvl-database/ "Writer Identification and Word Spotting for the CVL Database")
 
-## References
+## References {#References}
 
 Markus Diem, Stefan Fiel, Florian Kleber and Robert Sablatnig, CVL-Database: An Off-line Database
 for Writer Retrieval, Writer Identification and Word Spotting, In Proc. of the 12th Int.
 
 Conference on Document Analysis and Recognition (ICDAR) 2013, forthcoming.
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 Please refer to [<http://caa.tuwien.ac.at/cvl/research/cvl-database/index.html>
 <http://caa.tuwien.ac.at/cvl/research/cvl-database/index.html>] for downloading the files from the

@@ -7,22 +7,22 @@ aliases:
 - /mediawiki/index.php/IAM_Online_Document_Database_(IAMonDo-database)
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Emanuel Indermühle\
 Neubrückstrasse 10, \
 3012 Bern, Switzerland\
 Email: eindermu@iam.unibe.ch
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Online, handwriting, document, text, non-text, diagram, table, list, formula, drawings, layout, document zone
 
-## Description
+## Description {#Description}
 
 The dataset contains 941 online handwritten documents by 189 writers. The documents consists of text blocks, lists, tables, formulas, diagrams and drawings. Such pieces of content have been placed in arbitrary positions on each document.
 
@@ -55,36 +55,36 @@ The ground truth annotation and the meta data are integrated together with the p
 
 All the documents together use 126 MB of space on the hard disk.
 
-## Metadata
+## Metadata {#Metadata}
 
 For each document the following information about the writer has been collected: birthday (yyyy-mm-dd), gender (male,female), citizenship (country code), date (yyyy-mm-dd), profession (free text), educational degree (elementary school, high-school, apprenticeship, secondary school, bachelor, master, phd), native language. These pieces of information are stored along with the rest of the information in the InkML documents.
 
 The documents and the corresponding templates have been numbered from 000 to 999. These number are at the same time the identification string (ID) of a document. If the same template has been copied several times, the ID of these documents has been expanded by small Latin characters to become unique, as for example 001a. The ID has been used as the name of the documents' files.
 
-## Software
+## Software {#Software}
 
 The database's documents are stored using the InkML standard. InkML standard is quite complex and therefor might be a barrier to access the document's content. To resolve this issue a software library (libinkml) has been released which implements the portion of InkML required to read the documents. This software can be used outside of the context of this database.
 
 The software InkAnno - built on libinkml - was developed to simplify the handling of IAMonDo documents
 even more. It implements the following functionality: displaying the documents, add and edit annotations, export into pdf/images/feature vectors, rotate and mirror the documents. It may serve as basis for further functionalities.
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 - [IAMonDo - Hierarchical Layout and Full Transcription](/resources/datasets/legacy/iamondo-hierarchical-layout-and-full-transcription/ "IAMonDo - Hierarchical Layout and Full Transcription"). The ground truth information is stored along with the digital ink in the dataset documents.
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Text and Non-Text Distinction in Online Handwritten Documents](/resources/datasets/legacy/text-and-non-text-distinction-in-online-handwritten-documents/ "Text and Non-Text Distinction in Online Handwritten Documents")
 
-## References
+## References {#References}
 
 1. E. Indermühle, H. Bunke, F. Shafait and T. Breuel. Text versus non-Text Distinction in Online Handwritten Documents. In Proc. 25th Symposium On Applied Computing, pages 3–7, 2010
 
 1. E. Indermühle, M. Liwicki, H. Bunke. IAMonDo-database: an Online Handwritten Document Database with Non-uniform Contents. In Proc. Of Int. Workshop on Document Analysis Systems, pages 97-104, 2010
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 - [Dataset](http://www.iapr-tc11.org/dataset/IAMonDo/IAMonDo-db-1.0.tar.gz) (29 MB)
 - [InkAnno](http://www.iapr-tc11.org/dataset/IAMonDo/inkanno-1.0.tar.gz) Annotation and Visualisation software (also available from [google code](http://code.google.com/p/inkanno/)) (680 KB)

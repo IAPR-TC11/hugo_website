@@ -8,14 +8,14 @@ aliases:
 - /mediawiki/index.php/CROHME:_Competition_on_Recognition_of_Online_Handwritten_Mathematical_Expressions
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Harold Mouchère\
 University of Nantes / IRCCyN / LUNAM\
 rue Christian Pauc, 44306 Nantes, France\
 e: harold.mouchere@univ-nantes.fr
 
-## License
+## License {#License}
 
 <img src="/mediawiki/images/CC_BY-NC-SA.png" alt="link=http://creativecommons.org/licenses/by-nc-sa/3.0/deed.en Creative Commons License" width="88">
 
@@ -29,15 +29,15 @@ The CROHME 2013 Train set merges several existing data sets which keep their ori
 - MfrDB: CzechTechnical University
 - HAMEX: University of Nantes
 
-## Current Version
+## Current Version {#Current_Version}
 
 2.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Online Handwritting, Mathematical Expression Recognition
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/CROHME_sample.jpg" alt="" width="400"> Sample image from the CROHME dataset.
 
@@ -53,7 +53,7 @@ In the last competition CROHME 2013 the test part is completely original and the
 
 Furthermore, 6 participants of the 2012 competition provide their recognized expressions for the 2012 test part. This data allows research on decision fusion or evaluation metrics.
 
-## Metadata and Ground Truth Data
+## Metadata and Ground Truth Data {#Metadata_and_Ground_Truth_Data}
 
 The CROHME dataset includes the segmentation, the label and the layout of each mathematical expresion using INKML and MATHML standarts.
 
@@ -78,9 +78,9 @@ The total size of the dataset is ~130Mb.
 
 ---
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
-### Math Expression Recognition
+### Math Expression Recognition {#Math_Expression_Recognition}
 
 *Purpose:* The difficulty to recognize math expression depends of the number of different symbols, number of allowed layouts and the used grammar. The competition defines 4 levels (tasks) from 41 symbols to 101 symbols, with increasing difficulties in the grammar of allowed expressions.
 
@@ -103,7 +103,7 @@ Several aspects are measured. These are:
 
 As the MathML struture is not unique for the same expressions, the evaluation tool provides a normalization step to use canonical structures.
 
-## References
+## References {#References}
 
 1. Mouchère H., Viard-Gaudin C., Garain U., Kim D. H., Kim J. H., "CROHME2011: Competition on Recognition of Online Handwritten Mathematical Expressions", Proceedings of the 11th International Conference on Document Analysis and Recognition, ICDAR 2011, China (2011) [(PDF)](http://www.iapr-tc11.org/dataset/CROHME/CROHME_ICDAR_2011.pdf)
 2. Mouchère H., Viard-Gaudin C., Garain U., Kim D. H., Kim J. H., "ICFHR 2012 - Competition on Recognition of Online Mathematical Expressions (CROHME2012)", Proceedings of the International Conference on Frontiers in Handwriting Recognition, ICFHR 2012, Italy (2012) [(PDF)](http://www.iapr-tc11.org/dataset/CROHME/CROHME_ICFHR_2012.pdf)
@@ -111,13 +111,13 @@ As the MathML struture is not unique for the same expressions, the evaluation to
 
 [(PDF)](http://hal.archives-ouvertes.fr/docs/00/86/56/27/PDF/ICDAR_2013_CROHME.pdf)
 
-## Download
+## Download {#Download}
 
-### Version 2.0 (January 2013)
+### Version 2.0 (January 2013) {#Version_2_0__January_2013_}
 
 - [The complete CROHME dataset (v2)](http://www.iapr-tc11.org/dataset/CROHME/CROHME_full_v2.zip) including train and test datasets from the last 3 competitions, some participant results files, evaluation tools and papers (55 MB)
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 - [The complete CROHME dataset (v1)](http://www.iapr-tc11.org/dataset/CROHME/CROHME_full_v1.zip) including the evaluation tools (28 MB)
 - [CROHME sample files](http://www.iapr-tc11.org/dataset/CROHME/CROHME_samples.zip) including examples of different inkml files and evaluation results produced with the included software (20 KB)

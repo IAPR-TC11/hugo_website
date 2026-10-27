@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/Text_and_Non-Text_Distinction_in_Online_Handwritten_Documents
 ---
 
-## Description
+## Description {#Description}
 
 A system is to developed which may have to be trained on a set of documents referred to as training set. This system is able to decide for all strokes of a document if they are part of text or part of non-text content elements in the document.
 
@@ -15,7 +15,7 @@ The fraction of strokes correctly classified by the system is the value of the s
 
 In this task a stroke is considered to be a text stroke if, at any hierarchical level, it is annotated as formula or text line. Other strokes are labelled as non-text strokes. In this task marking elements are ignored.
 
-## Evaluation Protocol
+## Evaluation Protocol {#Evaluation_Protocol}
 
 The dataset is split into 5 disjoint sets each consisting of approximately 200 documents. No two documents from different sets were created by the same writer. The sets are indexed from 0 to 4. They are defined by 5 files listing the names of the contained documents. The set files are named 0.set, 1.set, 2.set, 3.set, and 4.set
 
@@ -25,15 +25,15 @@ Two different approaches to conduct experiments have been defined for this datas
 
 Set 4 is used as an independent test set which should be used only once in a system.
 
-## Related Dataset
+## Related Dataset {#Related_Dataset}
 
 - [IAM Online Document Database (IAMonDo-database)](/resources/datasets/legacy/iam-online-document-database-iamondo-database/ "IAM Online Document Database (IAMonDo-database)")
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 - [IAMonDo - Hierarchical Layout and Full Transcription](/resources/datasets/legacy/iamondo-hierarchical-layout-and-full-transcription/ "IAMonDo - Hierarchical Layout and Full Transcription")
 
-## References
+## References {#References}
 
 1. E. Indermühle, H. Bunke, F. Shafait and T. Breuel. Text versus non-Text Distinction in Online Handwritten Documents. In Proc. 25th Symposium On Applied Computing, pages 3–7, 2010
 

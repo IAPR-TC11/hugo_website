@@ -7,11 +7,11 @@ aliases:
 - /mediawiki/index.php/Ground_Truth_for_LRDE_DBD_OCR
 ---
 
-## Keywords
+## Keywords {#Keywords}
 
 scanned, magazine, documents, binarization
 
-## Description
+## Description {#Description}
 
 125 binarized images for "clean documents".
 
@@ -24,17 +24,17 @@ Purpose of the three document qualities :
 - Clean : evaluate the binarization quality on perfect document with text only.
 - Scanned : evaluate the binarization quality on slightly degraded documents with text only.
 
-## Related Dataset
+## Related Dataset {#Related_Dataset}
 
 - [LRDE Document Binarization Dataset (LRDE DBD)](/resources/datasets/legacy/lrde-document-binarization-dataset-lrde-dbd/ "LRDE Document Binarization Dataset (LRDE DBD)")
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Document Binarization Evaluation for LRDE DBD](/resources/datasets/legacy/document-binarization-evaluation-for-lrde-dbd/ "Document Binarization Evaluation for LRDE DBD")
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 - [Binarization groundtruth](http://www.iapr-tc11.org/dataset/LRDE/nouvel_obs_2402_bin_gt-1.0.zip) (0 Mb)
 

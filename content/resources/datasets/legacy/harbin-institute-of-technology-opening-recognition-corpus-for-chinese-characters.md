@@ -9,7 +9,7 @@ aliases:
 - /mediawiki/index.php/Harbin_Institute_of_Technology_Opening_Recognition_Corpus_for_Chinese_Characters_(HIT-OR3C)
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Dr Qingcai Chen\
 Shenzhen Graduate School,\
@@ -23,15 +23,15 @@ Harbin Institute of Technology.\
 Shenzhen, P.R. China 518055\
 Email: zhoushusen@gmail.com
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.1
 
-## Keywords
+## Keywords {#Keywords}
 
 HIT-OR3C, Online handwriting, Chinese, characters, documents, Character recognition corpus
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/Dataset_OR3C_Thumbnail.jpg" alt="" width="400"> Example of characters in the dataset
 
@@ -47,23 +47,23 @@ The dataset contains 909,818 images. The total size of the dataset is 15.5 GB (1
 
 There are three file formats, defined by ourselves and introduced in the related documents. The individual character images are 128 x 128 greyscale.
 
-## Metadata
+## Metadata {#Metadata}
 
 For each image, a label is provided. The labels of digits and letters are encoded in ASCII; the labels of Chinese characters are encoded in GB2312 80. The label file is in every folder and named “labels.txt”.
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 N/A
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Handwriting recognition for Chinese characters](/resources/datasets/legacy/handwriting-recognition-for-chinese-characters/ "Handwriting recognition for Chinese characters")
 
-## References
+## References {#References}
 
 1. S. Zhou, Q. Chen, X. Wang, “HIT-OR3C: An Opening Recognition Corpus for Chinese Characters”, DAS 2010, to appear
 
-## Version Correspondence
+## Version Correspondence {#Version_Correspondence}
 
 <table>
 <tbody><tr>
@@ -80,11 +80,11 @@ N/A
 <td align="center">V1.1
 </td></tr></tbody></table>
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.1
+### Version 1.1 {#Version_1_1}
 
-#### Files
+#### Files {#Files}
 
 - [Offline Characters](http://www.iapr-tc11.org/dataset/OR3C_DAS2010/v1.1/OR3C/offline/character.rar) (807 Mb)
 

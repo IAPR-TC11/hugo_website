@@ -8,7 +8,7 @@ aliases:
 
 Back to [DAS-Discussion:Index](/events/das-discussions/ "DAS-Discussion:Index")
 
-## DAS Working Subgroup Meeting: Datasets and Benchmarks
+## DAS Working Subgroup Meeting: Datasets and Benchmarks {#DAS_Working_Subgroup_Meeting__Datasets_and_Benchmarks}
 
 Authors:
 
@@ -28,15 +28,15 @@ Further Participants:
 - Marc-­‐Peter Schambach – Siemens
 - Ray Smith (Moderator) – Google Inc.
 
-### Context
+### Context {#Context}
 
 The goal of this discussion group is to address the availability, use and dissemination of benchmarks, datasets and ground truth in order to promote subjective and reproducible assessment of document analysis methods, collaboration and exchange of research results in the document analysis domain. The main idea is that “what you measure is what improves”, and that it is difficult to obtain reliable measures expressing the global progress of the state‐of‐the‐art.
 
-### Topic Discussion History
+### Topic Discussion History {#Topic_Discussion_History}
 
 As a brief reminder of the evolution of this topic as discussed during other DAS editions, we refer the interested reader to the TC‐11 website. In 2010 the main focus of discussion essentially related to making datasets other reference material available to the community and how to provide centralized access to it, how to credit and value contributors and how to maintain a level of control (data curation, availability over time, …) that would insure that the data and algorithms remain usable and useful over an as long as possible period of time. The reported discussions were essentially concerned with feasibility of these concepts, rather than impact, and focused on the TC‐11 initiative of data collection and the DAE platform (<http://dae.cse.lehigh.edu>).
 
-### Discussion Topics
+### Discussion Topics {#Discussion_Topics}
 
 During the DAS 1012 edition, the following potential discussion topics were identified after a short brainstorming session, ranked by order of (subjectively) perceived importance:
 1. When is a problem stated? Should CFPs be more specific to what topics to address and how they should (could) be measured? How does this relate to hosting competitions? Interaction with whole or end‐to‐end evaluation systems.
@@ -45,7 +45,7 @@ During the DAS 1012 edition, the following potential discussion topics were iden
 4. Is there a risk of data sets directing research? Is this good or bad?
 5. Open binaries/open source?
 
-### When is a Problem Stated?
+### When is a Problem Stated? {#When_is_a_Problem_Stated_}
 
 This question is considered by the discussion panel members as an essential preliminary step to D. Lopresti and G. Nagy's paper “When is a Problem Solved” in ICDAR 2011, and relates to the initially identified issue concerning the difficulty of measuring the overall contributions of individual research results to the improvement of the global state‐of‐the‐art. Stating a problem is related to measuring some level of achievement, and therefore directly correlated to expressing ground truth. One may conjecture that a problem is stated when there is consensus on the ground truth on the one hand and there is a data set collection of statistically proven significance. Measurement of advancement toward solving a stated problem would then consist of:
 
@@ -61,7 +61,7 @@ This means that the evolution of the best practices (and the track record of the
 
 However, it is extremely important to stress that this should never be the sole criteria for acceptance and publication of papers since there is a significant risk of limiting innovating non‐mainstream approaches and the emergence of investigations into new (previously not considered, or considered uninteresting) problems. This is discussed in one of items developed below.
 
-### Difficulties in Sharing Data Sets
+### Difficulties in Sharing Data Sets {#Difficulties_in_Sharing_Data_Sets}
 
 On this issue, the discussions have rather identified a number of open issues, without necessary finding ways of solving them. The issues are:
 
@@ -70,7 +70,7 @@ On this issue, the discussions have rather identified a number of open issues, w
 - DMCA protection is probably the most convenient framework for academia to reduce the risk of distributing data sets of which the origin cannot be totally guaranteed copyright infringement free.
 - On the other hand, companies are often reluctant to release data, either because of overly concerned legal departments and zero‐risk policies, or because of the significant competitive advantage particular data sets may yield. With respect to the issues mentioned to open and verifiable access to reported results it may be possible to conceive non--‐disclosure bound access to datasets, while still giving reasonable possibilities to verify reported results (e.g. the open access to provenance data – and not the original data – in systems like the DAE platform)
 
-### Changing Acceptance Criteria
+### Changing Acceptance Criteria {#Changing_Acceptance_Criteria}
 
 Imposing to confront results to a previously agreed upon benchmark prior to acceptance for publication may prove to be a double edged sword. The discussions have tried to identify pros and cons.
 
@@ -85,7 +85,7 @@ Imposing to confront results to a previously agreed upon benchmark prior to acce
 - There may be an extra load of reviewers
 - It would be interesting to get the broader community's feeling about this.
 
-### Data Sets Direct Research
+### Data Sets Direct Research {#Data_Sets_Direct_Research}
 
 Before data sets become commonly accepted and agreed upon bases for benchmarking, they should undergo some community approval. This raises quite some potentially controversial issues:
 

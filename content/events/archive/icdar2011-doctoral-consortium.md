@@ -6,7 +6,7 @@ aliases:
 - /mediawiki/index.php/ICDAR2011_Doctoral_Consortium
 ---
 
-## ICDAR2011 Doctoral Consortium
+## ICDAR2011 Doctoral Consortium {#ICDAR2011_Doctoral_Consortium}
 
 :   September 18, 1:40pm - 5:40pm
 :   Room #2 of Building 8, Beijing Friendship Hotel (see the page of [Venue](http://www.icdar2011.org/EN/column/column1.shtml) for maps)
@@ -25,16 +25,16 @@ Through an open call for participation, a total of 21 Ph.D. students participate
 \
 A Doctoral Consortium overview booklet was made available at the event containing a summary of each student's research activities along with his/her resume.
 
-### Best Poster Presentation Award
+### Best Poster Presentation Award {#Best_Poster_Presentation_Award}
 
 A Best Poster Presentation Award was be given at the end of the day -- the winners of this award were
 
 - Nibal Nayef (Technical University of Kaiserslautern) Geometric-based Symbol Spotting, with Application to Symbol Retrieval in Document Image Databases
 - Weihan Sun (Osaka Prefecture University) Copyright Protection of Manga Using Content-based Image Retrieval Methods
 
-## Participants
+## Participants {#Participants}
 
-### Participating Ph.D. Students
+### Participating Ph.D. Students {#Participating_Ph_D__Students}
 
 The list of participating Ph.D. students is as follows:
 
@@ -282,7 +282,7 @@ The list of participating Ph.D. students is as follows:
 <td><a href="/mediawiki/images/ICDAR2011_DoctoralConsortium_LiangXu.pdf"><img alt="ICDAR2011 DoctoralConsortium LiangXu.pdf" height="143" src="/mediawiki/images/ICDAR2011_DoctoralConsortium_LiangXu.pdf" width="100"/></a>
 </td></tr></tbody></table>
 
-### Mentors
+### Mentors {#Mentors}
 
 In addition, we wish to thank the mentors who have volunteered their time to work with the students:
 
@@ -306,7 +306,7 @@ In addition, we wish to thank the mentors who have volunteered their time to wor
 - Liu Wenyin
 - Richard Zanibbi
 
-## Organizing Committee
+## Organizing Committee {#Organizing_Committee}
 
 - TC-11 Chair: Prof. Daniel P. Lopresti (Lehigh University, USA)
 - TC-10 Chair: Prof. Jean-Marc Ogier (Université de La Rochelle, France)
@@ -319,7 +319,7 @@ In addition, we wish to thank the mentors who have volunteered their time to wor
 - Prof. Rafael Lins (Universidade Federal de Pernambuco, Brazil)
 - Prof. Josep Lladós (Universitat Autònoma de Barcelona, Spain)
 
-## Materials
+## Materials {#Materials}
 
 - [Color program](/mediawiki/images/ICDAR_2011_Doctoral_Consortium_Program.pdf "ICDAR 2011 Doctoral Consortium Program.pdf")
 

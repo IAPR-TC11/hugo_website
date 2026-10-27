@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/The_DocLab_Dataset_for_Evaluating_Table_Interpretation_Methods
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Raghav Krishna Padmanabhan\
 89, 14th Street , Apt#1 \
@@ -16,15 +16,15 @@ Email: raghav.krishna[at]gmail.com\
 Tel: 979-571-5551\
 USA
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Augmentations, Aggregates, Evaluation , Footnotes, Table interpretation
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/Thumb_DocLabTables.jpg" alt="Thumb DocLabTables.jpg" width="200">
 
@@ -38,28 +38,28 @@ DATASET CONSTRUCTION: The files comprising the dataset were selected based on th
 5. Non-concatenated tables (no tables formed by concatenating two or more tables).
 6. Tables which do not span more than one HTML page or Excel sheet.
 
-## Metadata
+## Metadata {#Metadata}
 
 Statistics for each table are provided in an [Excel file](http://www.iapr-tc11.org/dataset/DocLab_Table_Dataset/MetaData_File.xls). The information recorded is table size (number of rows and columns), augmentations (aggregates, footnotes, units), Wang dimensionality and source Web Site.
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 - [Wang Notation for the DocLab Table Dataset](/resources/datasets/legacy/wang-notation-for-the-doclab-table-dataset/ "Wang Notation for the DocLab Table Dataset")
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Evaluating Web-Table Interpretation Methods](/resources/datasets/legacy/evaluating-web-table-interpretation-methods/ "Evaluating Web-Table Interpretation Methods")
 
-## References
+## References {#References}
 
 1. Padmanabhan, R., Jandhyala, R. C., Krishnamoorthy, M., Nagy, G., Seth, S., Silversmith, W.: Interactive Conversion of Web Tables. In: Procs. Eighth IAPR International Workshop on Graphics Recognition (GREC 2009), City University of La Rochelle, France, Lecture Notes in Computer Science, 6020, Springer, Heidelberg (In Press) (2010)
 2. Seth, S., Jandhyala, R. C., Krishnamoorthy, M., Nagy, G.: Analysis and Taxonomy of Column Header Categories for Web Tables (Oral Presentation). In: Procs. Ninth IAPR International Workshop on Document Analysis Systems, Boston, Massachusetts (2010), ID: 73
 3. Nagy, G. Padmanabhan, R., Jandhyala, R. C., Silversmith, W., Krishnamoorthy, M.: Table Metadata: Headers, Augmentations and Aggregates. In: Procs. Ninth IAPR International Workshop on Document Analysis Systems, Boston, Massachusetts (2010), ID: 77
 4. Padmanabhan, R.: Table Abstraction Tool, Master’s Thesis, Rensselaer Polytechnic Institute, May 2009.
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 - [DocLab Table Dataset](http://www.iapr-tc11.org/dataset/DocLab_Table_Dataset/Tables.zip) (2MB)
 - [Metadata Excel File](http://www.iapr-tc11.org/dataset/DocLab_Table_Dataset/MetaData_File.xls) (67 KB)

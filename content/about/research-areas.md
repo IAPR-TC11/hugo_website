@@ -6,7 +6,7 @@ aliases:
 - /mediawiki/index.php/Research_Areas
 ---
 
-## Research and Engineering Areas covered by IAPR/TC-11
+## Research and Engineering Areas covered by IAPR/TC-11 {#Research_and_Engineering_Areas_covered_by_IAPR_TC-11}
 
 - Early Processing
   - Document Image Processing

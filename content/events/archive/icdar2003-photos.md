@@ -6,7 +6,7 @@ aliases:
 - /mediawiki/index.php/ICDAR2003_Photos
 ---
 
-## ICDAR'2003 Photos, provided by delegates
+## ICDAR'2003 Photos, provided by delegates {#ICDAR_2003_Photos__provided_by_delegates}
 
 - Henry Baird, Keynote speaker, 1st day (photo by Jason Yi Li)
 

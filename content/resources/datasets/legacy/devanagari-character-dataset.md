@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/Devanagari_Character_Dataset
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Santosh K. C.\
 INRIA Nancy Grand Est Reseach Centre\
@@ -15,15 +15,15 @@ LORIA Campus Scientifique\
 BP - 239, 54506 Vandoeuvre-les Nancy Cedex, FRANCE \
 E-mail: Santosh.KC@inria.fr
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Online handwriting, Devangari, On-line Character Recognition
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/Database_Devangari_Sample.jpg" alt="" width="400"> Six different samples of the character 'ka'. Red dots denote the start of each stroke.
 
@@ -33,7 +33,7 @@ No specific directions, constraints, or instructions were given to the users, ai
 
 For data collection we used a simple Graphite tablet (WCACOM ET0405A-U), which captures the pen-tip position in the form of 2D coordinates.
 
-## Metadata and Technical Details
+## Metadata and Technical Details {#Metadata_and_Technical_Details}
 
 Each character is stored in a separate file and the files are text based comma separated values. The size of each character is approximately 4KB in average (actual size varies depending on the number and size of the strokes coprising the character).
 
@@ -43,15 +43,15 @@ The digitizer captures a series of strokes during pen movement. A string of coor
 
 For simplicity, we have inserted the special value [−1.0, −1.0] to indicate the termination of a stroke that makes it easier to count and separate strokes in a complete character. The following is an example for a two-stroke character. It is important to note that a series of [-1.0, -1.0] can be received when writing with tremor as well as in the case where pen-tip is just above the surface of the pad. Pre-processing is left to the end-user.
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 N/A
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [On-line Character Recognition of Devanagari](/resources/datasets/legacy/on-line-character-recognition-of-devanagari/ "On-line Character Recognition of Devanagari")
 
-## References
+## References {#References}
 
 1. Santosh K.C., Cholwich Nattee, Bart Lamiroy, 'Spatial Similarity based Stroke Number and Order Free Clustering', IAPR, 12th International Conference on Frontiers in Handwriting Recognition (ICFHR), Kolkata, India, 2010
 2. Santosh K.C., Cholwich Nattee, 'Template-based Nepali Handwritten Alphanumeric Character Recognition', Thammasat International Journal of Science and Technology (TIJSAT), Thailand, Vol. 12, No. 1, pp. 20 - 30, 2007
@@ -59,11 +59,11 @@ N/A
 4. Santosh K.C., Cholwich Nattee, 'Structural Approach on Writer Independent Nepalese Natural Handwriting Recognition', IEEE, International Conference on Cybernetics & Intelligent Systems (CIS), Bangkok, Thailand, pp. 711-716, June 7 - 9, 2006
 5. Santosh K.C., Cholwich Nattee, 'Effect of Pre-processing and Feature Selection in Recognition for Nepali', International Conference on Knowledge, Information, Creativity, and Support Systems (KICSS), Ayuthya, Thailand, pp. 139-146, August 1 - 4, 2006
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
-#### Files
+#### Files {#Files}
 
 - [Devangari Characters Dataset](http://www.iapr-tc11.org/dataset/Devangari_INRIA/DevanagariData.tar.gz) (1.0 Mb)
 

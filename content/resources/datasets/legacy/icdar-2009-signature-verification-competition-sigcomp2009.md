@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/ICDAR_2009_Signature_Verification_Competition_(SigComp2009)
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Dr. phil. nat. Marcus Liwicki\
 DFKI - German Research Center for Artificial Intelligence\
@@ -17,15 +17,15 @@ E-mail: liwicki@dfki.uni-kl.de\
 Phone +49 (0) 631 20575 1200\
 Fax +49 (0) 631 20575 1020
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Online handwriting, offline handwriting, signature, verification
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/SigComp2009_Sample.jpg" alt="" width="400"> Six Sample signatures from the SigComp2009 dataset. The top row are genuine signature, the bottom row are forgeries.
 
@@ -36,7 +36,7 @@ The collection contains simultaneously acquired online and offline samples. The 
 
 The NLDCC-online signature collection contains in total 1953 online and 1953 offline signature files.
 
-## Technical Details
+## Technical Details {#Technical_Details}
 
 All writers were employees of the NFI. Each writer was asked to write his own signature on a A4 sheet of paper. Writers wrote with an inking digitizer pen on a Wacom A4-oversized tablet sampled at 200Hz at 2540 dpi resolution. The sheet of paper containing multiple boxes was fixed to the tablet.
 
@@ -58,17 +58,17 @@ The NFI-online signature collection was recorded using:
 - Memory: 128 MB.
 - Storage: 256 MB Flash card.
 
-## References
+## References {#References}
 
 1. V.L. Blankers, C.E. van den Heuvel, K. Franke, L. Vuurpijl (et al), "The ICDAR 2009 Signature Verification Competition", in Proceedings of the 2009 10th International Conference on Document Analysis and Recognition, pp. 1403-1407, 2009
 2. L.C. Alewijnse, C.E. van den Heuvel, R.D. Stoel, and K. Franke, "Analysis of Signature Complexity", Proceedings of the 14th Conference of the International Graphonomics Society (submitted January 2009)
 3. "Ink Markup Language (InkML)", W3C Working Draft 23 October 2006, <http://www.w3.org/TR/InkML/#orientation>.
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
-#### Files
+#### Files {#Files}
 
 Note: the password for opening the zip files is "I hereby accept the SigComp 2009 disclaimer." (without the double quotes).
 

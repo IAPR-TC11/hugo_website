@@ -10,7 +10,7 @@ aliases:
 
 [<img src="/mediawiki/images/Pdf-icon.png" alt="Pdf-icon.png" width="48">](/mediawiki/images/TC11_School_Guidelines_v03.pdf) **([PDF version is available here](/mediawiki/images/TC11_School_Guidelines_v03.pdf "TC11 School Guidelines v03.pdf"))**
 
-## | 1 Overview
+## | 1 Overview {#__1_Overview}
 
 Part of the mission of TC11 and TC10 is to promote high quality educational activities related to Reading Systems and Graphics Recognition. The "TC10/TC11 Summer School" is intended to become the prime educational activity of IAPR TC11 (Reading Systems) and TC10 (Graphics Recognition). The Summer School is meant to be *a training activity where participants are exposed to the latest trends and techniques of Reading Systems and Graphics Recognition*.
 
@@ -20,9 +20,9 @@ Any consortium (see below) interested in making a proposal to host the TC10/TC11
 
 TC10/TC11 Summer Schools will be organised in a bi-annual basis on even years, interleaved with ICDAR conferences which are organised on odd years. A call for bids to host the TC10 / TC11 Summer School (from now on referred to as “*the School*”) will be distributed by TC10 and TC11 about six months before the ICDAR conference of the year before the School should take place.
 
-## | 2 General Information
+## | 2 General Information {#__2_General_Information}
 
-### | 2.1 Timing and location
+### | 2.1 Timing and location {#__2_1_Timing_and_location}
 
 The School is held every two years in even-numbered years, thus interleaving with the ICDAR conference. Preferably, the School should follow a rotation covering different continents each time it is organized.
 
@@ -34,23 +34,23 @@ The School can, but does not have to be, a satellite activity to another TC10/TC
 
 If you intend to organize a school as a satellite event to another IAPR activity, take into special consideration any additional scheduling restrictions. If you propose to organise a school as a satellite event, explain in detail how the school complements and avoids duplicating existing training activities of the event (e.g. tutorials), and what, if any, organisational issues will be shared with the main event.
 
-### | 2.2 Hosts
+### | 2.2 Hosts {#__2_2_Hosts}
 
 The School shall be hosted by a consortium of researchers that in its most basic form will include a School Chair(s) and a Local Organising Committee. The hosts are responsible for all local arrangements and must be well connected to the location of the proposed School. The Local Organising Committee must consist of a suitable number of individuals at the proposed location. Participation of PhD students in the Local Organising Committee is welcome.
 
-### | 2.3 Financial Responsibility
+### | 2.3 Financial Responsibility {#__2_3_Financial_Responsibility}
 
 The hosts are responsible for all financial arrangements and associated risks. As the School is a TC10/TC11 endorsed training activity there is possibility to request funding from the IAPR (see section 3.2).
 
-### | 2.4 TC10/TC11 Summer School Steering Committee
+### | 2.4 TC10/TC11 Summer School Steering Committee {#__2_4_TC10_TC11_Summer_School_Steering_Committee}
 
 Hosts must closely work together with the TC10/TC11 Summer School Steering Committee, providing regular brief progress reports and responding to requests for information.
 
-#### | 2.4.1 Constitution
+#### | 2.4.1 Constitution {#__2_4_1_Constitution}
 
 The TC10/TC11 Summer School Steering Committee has three members. These are two ex officio members (the Education Officers of TC10 & and TC11), plus one experienced member of the scientific community. The latter member is nominated by the TC10 and TC11 Chairs and is expected to be the Chair of a previous School. The term of membership is two years, and the renewal of the Steering Committee takes place after each School organisation. Past members can be nominated again by the TC Chairs.
 
-#### | 2.4.2 Role
+#### | 2.4.2 Role {#__2_4_2_Role}
 
 The role of the TC10/TC11 Summer School Steering Committee is to:
 
@@ -60,9 +60,9 @@ The role of the TC10/TC11 Summer School Steering Committee is to:
 - Propose School activities and lecturers on the request of the hosts
 - Solicit and assess bids for hosting the TC10/TC11 Summer School
 
-## | 3 TC10 / TC11 School Organisation
+## | 3 TC10 / TC11 School Organisation {#__3_TC10___TC11_School_Organisation}
 
-### | 3.1 Budget and Other Financial Matters
+### | 3.1 Budget and Other Financial Matters {#__3_1_Budget_and_Other_Financial_Matters}
 
 When presenting the budget, the following points must be addressed.
 
@@ -85,11 +85,11 @@ Expenditure
 
 The discount on registration fee for IAPR members should be at least 5%.
 
-### | 3.2 IAPR Financial Support
+### | 3.2 IAPR Financial Support {#__3_2_IAPR_Financial_Support}
 
 IAPR TCs are not able to provide financial support directly towards the organisation of the School. It is nevertheless understood that the acceptance of a bid for hosting the School is in effect an endorsement of the corresponding TCs, which enables the organisers to request IAPR funding directly through the corresponding [[IAPR ExCo initiative](http://www.iapr.org/committees/SummerSchoolTemplate.pdf)].
 
-## | 4 School Format and Educational Content
+## | 4 School Format and Educational Content {#__4_School_Format_and_Educational_Content}
 
 The School shall be named "*Nth IAPR TC10/TC11 Summer School*" and have a subtitle conveying the selected theme of the School.
 
@@ -105,7 +105,7 @@ The School should include a variety of activities (as necessary) apart from theo
 
 It is strongly recommended that any educational contents related to the School are made available online to the TC10/TC11 membership. The TC10/TC11 would be happy to archive such material on their Web site. Hosts are particularly encouraged to record the School’s lectures and make them publicly available.
 
-## | 5 Bidding Process
+## | 5 Bidding Process {#__5_Bidding_Process}
 
 Bids to host the School should be submitted to the TC10/TC11 Summer School Steering Committee. The bid should include the following information.
 
@@ -127,7 +127,7 @@ Bids to host the School should be submitted to the TC10/TC11 Summer School Steer
 
 The TC10/TC11 Summer School Steering Committee will exchange with the organizers as necessary to obtain clarifications and any missing information.
 
-### | 5.1 Decision
+### | 5.1 Decision {#__5_1_Decision}
 
 In the case multiple valid bids are received, the final decision will be made by the TC10 / TC11 School Steering Committee.
 
@@ -137,7 +137,7 @@ The endorsement of an activity by TC10 / TC11 does not constitute any implicit o
 
 The hosts of the selected bid will be invited to make a 5 minute presentation of their bid at the TC10/TC11 meeting during the TC10/TC11 meeting that takes place in the ICDAR conference the year before the organisation of the School.
 
-## | 6 Recommendations for School Organisers
+## | 6 Recommendations for School Organisers {#__6_Recommendations_for_School_Organisers}
 
 Make sure the proposed School theme relates to the theory and application of Reading Systems and Graphics Recognition. See the Web site of TC10 and TC11 for a list of areas covered.
 

@@ -343,6 +343,8 @@ def normalise_headings(body):
         hl = h.find(class_="mw-headline")
         if hl and hl.get("id"):
             h["id"] = clean_id(hl["id"])
+        elif not h.get("id") and h.get_text(strip=True):
+            h["id"] = clean_id(h.get_text(" ", strip=True).replace(" ", "_"))  # MediaWiki-style anchor
 
 
 def fix_pre(body):

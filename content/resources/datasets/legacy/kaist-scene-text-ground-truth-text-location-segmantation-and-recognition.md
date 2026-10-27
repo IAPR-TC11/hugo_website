@@ -7,11 +7,11 @@ aliases:
 - /mediawiki/index.php/KAIST_Scene_Text_Ground_Truth_(text_location,_segmantation_and_recognition)
 ---
 
-## Keywords
+## Keywords {#Keywords}
 
 Scene Text, Korean, English, Signboard, Mobile phone, Indoor image, Outdoor image
 
-## Description
+## Description {#Description}
 
 Two aspects of ground truth are provided for the KAIST Scene Text dataset.
 
@@ -28,16 +28,16 @@ Second, in addition to the XML file, a bitmap image is provided where the segmen
 
 The ground truth files have the same name as the original image and extensions XML and BMP accordingly.
 
-## Related Dataset
+## Related Dataset {#Related_Dataset}
 
 - [KAIST Scene Text Database](/resources/datasets/legacy/kaist-scene-text-database/ "KAIST Scene Text Database")
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Scene Text Localisation in the KAIST Dataset](/resources/datasets/legacy/scene-text-localisation-in-the-kaist-dataset/ "Scene Text Localisation in the KAIST Dataset")
 - [Scene Text Segmentation in the KAIST Dataset](/resources/datasets/legacy/scene-text-segmentation-in-the-kaist-dataset/ "Scene Text Segmentation in the KAIST Dataset")
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
 The ground truth information is stored along with the original images in the zip files of the dataset. Download the KAIST dataset [here](/resources/datasets/legacy/kaist-scene-text-database/ "KAIST Scene Text Database").
 

@@ -7,28 +7,28 @@ aliases:
 - /mediawiki/index.php/ICDAR_2005_Robust_Reading_Competitions
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Prof Simon Lucas\
 School of Computer Science and Electronic Engineering\
 University of Essex\
 Email: sml@essex.ac.uk
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Scene text, character recognition, word recognition, text localization, robust reading
 
-## Description
+## Description {#Description}
 
 The datasets below were created for the ICDAR 2005 Robust Reading competitions organised by Prof Simon Lucas. You can find more details about these competitions at the [ICDAR 2005](http://algoval.essex.ac.uk:8080/icdar2005/index.jsp?page=intro.html) competition page.
 
 Four independent competitions were organised: Character Recognition, Word Recognition, Text Locating and Reading. These tasks were organised in a closed mode, meaning that the participants had to submit an operational version of their system for independent testing. Out of the three tasks above, training datasets are available only for the character recognition competition. The datasets used for final performance evaluation are not available for any of the competitions.
 
-### Character Recognition
+### Character Recognition {#Character_Recognition}
 
 <img src="/mediawiki/images/ICDAR05_CharRec_digits.png" alt="" width="300"> Sample digits of the dataset
 
@@ -38,15 +38,15 @@ Three datasets are provided covering digits, lower case characters and upper cas
 
 In the case of the digits, in addition to the MNist format the data is also available as a directory tree of GIF images. This enables easy viewing without the need for a special purpose application. For each image in the directory tree, the file c\*.gif is the rectangular grey-level image of each character, normalised so that the maximum dimension is 56 pixels, and the file n\*.gif is the same image centred on a 28 x 28 square with the margins filled with Gaussian noise (with mean and standard deviation derived from the statistics of that image).
 
-## References
+## References {#References}
 
 1. S.M. Lucas, "ICDAR 2005 Text Locating Competition Results", Proc. of the 8th Int. Conf. on Document Analysis and Recognition (ICDAR 2005), pp. 80-84, Vol. 1, 2005
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
-#### Character Recognition
+#### Character Recognition {#Character_Recognition}
 
 - [Digits - Images (Directory Tree)](http://www.iapr-tc11.org/dataset/ICDAR2005_RobustReading/CharRec/digits.zip) (5 MB)
 - [Digits - Images (MNist format)](http://www.iapr-tc11.org/dataset/ICDAR2005_RobustReading/CharRec/images.bin) (750 KB)

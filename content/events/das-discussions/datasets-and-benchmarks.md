@@ -8,7 +8,7 @@ aliases:
 
 Back to [DAS-Discussion:Index](/events/das-discussions/ "DAS-Discussion:Index")
 
-## DAS Working Subgroup Meeting: Datasets and Benchmarks
+## DAS Working Subgroup Meeting: Datasets and Benchmarks {#DAS_Working_Subgroup_Meeting__Datasets_and_Benchmarks}
 
 Authors:
 
@@ -23,7 +23,7 @@ Further Participants:
 - Dan Lopresti – CSE Lehigh University – IAPR TC-11 Chair
 - Marcal Rossinyol – CVC Barcelona
 
-### Context
+### Context {#Context}
 
 Availability, use and dissemination of benchmarks, datasets and ground truths in order to promote
 subjective and reproducible assessment of document analysis methods, collaboration and exchange of
@@ -34,7 +34,7 @@ It is generally admitted that global and openly accessible benchmarking resource
 very beneficial to research communities, and that the document analysis domain is lagging behind in
 this domain compared to others.
 
-### Challenges and Main Issues
+### Challenges and Main Issues {#Challenges_and_Main_Issues}
 
 Initiatives of this kind have existed before and seem to be regularly recurring over the decades (cf.
 introductory keynote talk by G. Nagy) not all are successful, some have a significant impact of the
@@ -47,7 +47,7 @@ to :
 4. avoid lock-in syndromes by using open and adaptable representation standards and not
 restricting new and creative uses that were not initially intended.
 
-### Potential Community Benefits and Uses
+### Potential Community Benefits and Uses {#Potential_Community_Benefits_and_Uses}
 
 1. Access to reference datasets allows for
 
@@ -63,7 +63,7 @@ restricting new and creative uses that were not initially intended.
 The fact of guaranteeing an open, permanent and sustained access adds the possibility to allow for
 continuously running contests or performance evaluation.
 
-### Pitfalls and Risks
+### Pitfalls and Risks {#Pitfalls_and_Risks}
 
 The design of above mentioned repositories should remain in phase with the needs and the usages of
 the community it is targeting. The most common pitfall is that its design coerces or limits the usage it
@@ -72,12 +72,12 @@ for taking advantage of it or sharing their results.
 On the other hand, if the repository is just a « bag of stuff » it provides no significant added value to its
 users and will fail its mission.
 
-## Report of Discussions
+## Report of Discussions {#Report_of_Discussions}
 
 Given the previous context this section describes the discussions and exchanges that have taken place
 during the DAS 2010 dedicated workshop sessions.
 
-### Dataset Coherence
+### Dataset Coherence {#Dataset_Coherence}
 
 - What to do with the datasets, and how make their access coherent ?
 - Given the very wide variety of dataset contributions, how to guarantee the quality and their global usefulness to the community? Should contributions be peer-reviewed before been put on-line.
@@ -87,7 +87,7 @@ rapidly and efficiently find what they need ?
 
 - Should there be a specific submission protocol and form ? Is the existing form sufficient ?
 
-### What is Data?
+### What is Data? {#What_is_Data_}
 
 Data that might prove useful for the document analysis community consists of
 
@@ -101,7 +101,7 @@ Data that might prove useful for the document analysis community consists of
 as well as all the links that can be expressed between them, (essentially provenance and generation
 hierarchies of data produced by algorithms on data produced by other algorithms ...)
 
-### Specific Uses and Needs
+### Specific Uses and Needs {#Specific_Uses_and_Needs}
 
 Besides providing a repository for datasets and resources, such a platform can also offer higher level
 services to the document analysis community, like, for instance hosting long standing contests, formal
@@ -111,7 +111,7 @@ To that extent it is important that the maintainers of such a platform make it a
 allow for inputs, suggestions and adaptations of the user community to take into account a wide range
 of services.
 
-### Incentives
+### Incentives {#Incentives}
 
 There's a general consensus that repositories and community resources are only useful when there is a
 continuous contribution, correction, evaluation process that keeps it in line with the needs and
@@ -122,7 +122,7 @@ instance), provide statistics of “most used”, “most referenced”, “best
 This will both require a stable repository, a flexible reference annotation, a way of publicly rank, rate or
 review datasets as well as reviewing, ranking or evaluating the reviewers themselves.
 
-### Copyright, Intellectual Property, Sensitive and Personal Data
+### Copyright, Intellectual Property, Sensitive and Personal Data {#Copyright__Intellectual_Property__Sensitive_and_Personal_Data}
 
 History has shown that copyright and intellectual property issues may significantly hamper and limit
 uses and dissemination. The fact is, however, that correctly assessing the copyright of the data that is
@@ -151,7 +151,7 @@ that contains personal or sensitive information. While it is clear, from an ethi
 data should not be distributed, it is however less obvious as how to detect and handle situations where
 it find its way in our repositories.
 
-### Data Persistence and Dependency
+### Data Persistence and Dependency {#Data_Persistence_and_Dependency}
 
 The need for taking into account possible copyright litigation and subsequent needs of removing data
 from the repository calls for a very careful study of data persistence and dependency. Since successful
@@ -162,7 +162,7 @@ affecting legitimate data.
 This situation may extend to versioning and error-correction of dynamic datasets. Interdependence of
 datasets can furthermore be considered with respect to, remote or partial hosting of parent data.
 
-### Operational issues
+### Operational issues {#Operational_issues}
 
 Submission process
 Maintenance burden
@@ -173,7 +173,7 @@ Guaranteeing data quality:
 - starring
 - reviewing or starring reviewers
 
-### About the Lehigh DAE platform
+### About the Lehigh DAE platform {#About_the_Lehigh_DAE_platform}
 
 The DAE platform currently developed at the CSE department of Lehigh University
 (<http://dae.cse.lehigh.edu>) offers a framework that looks very promising and seems to potentially
@@ -182,7 +182,7 @@ to represent data in a very flexible way, allows non-static notions of datasets,
 data inter-dependence and provenance etc. We therefore suggest that the TC-10 and TC-11 data
 repository initiatives experiment with the DAE platform for hosting their datasets.
 
-## Conclusions and Concrete Actions
+## Conclusions and Concrete Actions {#Conclusions_and_Concrete_Actions}
 
 What specific actions can be sponsored, supported or done by the TC-11 ?
 First and foremost, we feel that publicly available quality datasets are needed and beneficial for the

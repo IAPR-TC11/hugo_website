@@ -11,7 +11,7 @@ aliases:
 
 (OCR-ed version:)
 
-## Frontiers in Handwriting Recognition
+## Frontiers in Handwriting Recognition {#Frontiers_in_Handwriting_Recognition}
 
 C. Y. Suen
 
@@ -30,13 +30,13 @@ Sponsors: PCAR Program of the Department of Quebec, Canadian Image Processing an
 
 Copy of this book can be obtained by sending your order to CENPARMI.
 
-## Frontiers in Handwriting Recognition
+## Frontiers in Handwriting Recognition {#Frontiers_in_Handwriting_Recognition}
 
-#### Proceedings of the International Workshop on Frontiers in Handwriting Recognition, held in Montreal, April 23, 1990
+#### Proceedings of the International Workshop on Frontiers in Handwriting Recognition, held in Montreal, April 23, 1990 {#Proceedings_of_the_International_Workshop_on_Frontiers_in_Handwriting_Recognition__held_in_Montreal__April_23__1990}
 
 Editor\
 
-#### Ching Y. Suen, Ph.D.
+#### Ching Y. Suen, Ph.D. {#Ching_Y__Suen__Ph_D_}
 
 Professor & Director. CENPARMI - Montreal\
 
@@ -46,7 +46,7 @@ Published by CENPARMI,\
  1455 de Maisonneuve Blvd. West, \
  Montreal, Quebec H3G 1M8, Canada
 
-##### ISBN 1-895193-00-1
+##### ISBN 1-895193-00-1 {#ISBN_1-895193-00-1}
 
 Order your copy of this book by sending a cheque of US$50.00 or Cdn$60.00 (payable to Concordia University, add US$25.00 or Cdn$30.00 for airmail delivery) to CENPARMI.
 
@@ -54,9 +54,9 @@ Enter your name, mailing address, and phone number below:
 
 ---
 
-## FRONTIERS IN HANDWRITING RECOGNITION
+## FRONTIERS IN HANDWRITING RECOGNITION {#FRONTIERS_IN_HANDWRITING_RECOGNITION}
 
-### INTERNATIONAL WORKSHOP ON FRONTIERS IN HANDWRITING RECOGNITION
+### INTERNATIONAL WORKSHOP ON FRONTIERS IN HANDWRITING RECOGNITION {#INTERNATIONAL_WORKSHOP_ON_FRONTIERS_IN_HANDWRITING_RECOGNITION}
 
  ***Table of Contents***
 
@@ -64,7 +64,7 @@ Enter your name, mailing address, and phone number below:
 :   **Preface**
 :   **Author Index**
 
-### Adaptive Handwriting Recognition and Cursive Scripts
+### Adaptive Handwriting Recognition and Cursive Scripts {#Adaptive_Handwriting_Recognition_and_Cursive_Scripts}
 
 - PROGRESS IN THE FIELD OF AUTOMATIC HANDWRITTEN SIGNATURE VERIFICATION SYSTEMS USING GRAY-LEVEL IMAGES (p. 1)\
    Robert Sabourin and Rejean Plamondon
@@ -75,7 +75,7 @@ Enter your name, mailing address, and phone number below:
 - HANDWRITING RECOGNITION AS AN APPLICATION OF REGULARITIES AND SINGULARITIES IN LINE PICTURES (p. 23)\
    J. C. Simon and 0. Baret (Invited paper)\
 
-### Preprocessing and Syntactic Analysis
+### Preprocessing and Syntactic Analysis {#Preprocessing_and_Syntactic_Analysis}
 
 - A THINNING METHOD BASED ON CELL STRUCTURE (p. 39)\
    T. Suzuki and S. Mori (Invited paper)\
@@ -83,7 +83,7 @@ Enter your name, mailing address, and phone number below:
 - AN OFF-LINE WRITER IDENTIFICATION SYSTEM BASED ON A SYNTACTIC APPROACH (p. 53)\
    S. Impedovo, M. Castellano, G. Pirlo, G. Dimauro
 
-### Structural Approach and Automatic Learning and Chinese Character Recognition
+### Structural Approach and Automatic Learning and Chinese Character Recognition {#Structural_Approach_and_Automatic_Learning_and_Chinese_Character_Recognition}
 
 - A STRUCTURAL APPROACH TO AUTOMATIC PRIMITIVE EXTRACTION IN HAND-PRINTED CHARACTER RECOGNITION (p. 65)\
    L. Stringa (Invited paper)\
@@ -94,12 +94,12 @@ Enter your name, mailing address, and phone number below:
 - HIERARCHICAL ATTRIBUTED GRAPH REPRESENTATION AND RECOGNITION OF HANDWRIITEN CHINESE CHARACTERS (p. 87)\
    S. W. Lu and C. Y. Suen
 
-### On-Going Problems in Handwriting Recognition
+### On-Going Problems in Handwriting Recognition {#On-Going_Problems_in_Handwriting_Recognition}
 
 - ONE VIEW OF ON-GOING PROBLEMS IN HANDWRITING CHARACTER RECOGNITION (p. 101)\
    Jean Renard Ward (Invited paper)\
 
-### Unconstrained Handwriting and Multiple Algorithms
+### Unconstrained Handwriting and Multiple Algorithms {#Unconstrained_Handwriting_and_Multiple_Algorithms}
 
 - READING UNCONSTRAINED HANDWRITING WITH BOUNDED CONTEXT (p. 109)\
    S. N. Srihari (Invited paper)\
@@ -110,7 +110,7 @@ Enter your name, mailing address, and phone number below:
 - RECOGNITION OF TOTALLY UNCONSTRAINED HANDWRITTEN NUMERALS BASED ON THE CONCEPT OF MULTIPLE EXPERTS (p. 131)\
    C. Y. Suen, C. Nadal, T. A. Mai, R. Legault and L. Lam
 
-### Handwritten Zipcode recognition by Neural Networks
+### Handwritten Zipcode recognition by Neural Networks {#Handwritten_Zipcode_recognition_by_Neural_Networks}
 
 - CONSTRAINED NEURAL NETWORK FOR UNCONSTRAINED HANDWRITTEN DIGIT RECOGNITION (p. 145)\
    Y. Le Cun, B. Boser, J. S. Denker, D. Henderson, R. E. Howard, W. Hubbard, L. D. Jackel and H. S. Baird
@@ -118,7 +118,7 @@ Enter your name, mailing address, and phone number below:
 - UNCONSTRAINED HANDWRITTEN CHARACTER CLASSIFICATION USING MODIFIED BACKPROPAGATION MODEL (p. 155)\
    A. Krzyzak, W. Dai and C. Y. Suen
 
-### Motor Aspects and Human Recognition
+### Motor Aspects and Human Recognition {#Motor_Aspects_and_Human_Recognition}
 
 - A SYSTEM FOR THE ANALYSIS AND SYNTHESIS OF HANDWRITING (p. 167)\
    R. Plamondon and P. Yergeau (Invited paper)\

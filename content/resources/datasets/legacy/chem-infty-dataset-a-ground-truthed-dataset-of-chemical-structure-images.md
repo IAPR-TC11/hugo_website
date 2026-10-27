@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/Chem-Infty_Dataset:_A_ground-truthed_dataset_of_Chemical_Structure_Images
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Koji Nakagawa(kn[at]kyudai.jp),\
 Faculty of Mathematics, \
@@ -24,21 +24,21 @@ Faculty of Mathematics, \
 Kyushu University, \
 JAPAN
 
-## License
+## License {#License}
 
 [<img src="/mediawiki/images/CreativeCommons_Attribution_NonComerce_NoDerivatives_88x31.png" alt="Creative Commons License" width="88">](http://creativecommons.org/licenses/by-nc-nd/2.1/jp/ "Creative Commons License")
 
 This work is licensed under a [Creative Commons Attribution-Noncommercial-No Derivative Works 2.1 Japan License](http://creativecommons.org/licenses/by-nc-nd/2.1/jp/)
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Optical Chemical Structure Recognition, Graphical Documents, Symbols
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/ChemInfty_Thumb.png" alt="ChemInfty Thumb.png" width="200">
 
@@ -55,28 +55,28 @@ When you use or distribute this dataset, please inform the authors of your conta
 
 Disclaimer: Although the authors tried their best to provide an error-free dataset, there might be some incorrect data. If you encounter any such errors, please report them back to the authors so that the data can be updated.
 
-## Related Datasets
+## Related Datasets {#Related_Datasets}
 
 - [CLiDE (Chemical Literature Data Extraction)](http://www.simbiosys.ca/clide/validation.html) Validation Set.
 - [OSRA: Optical Structure Recognition](http://cactus.nci.nih.gov/osra/). Validation data of US Patent.
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 - [ChemInfty - Chemical Structure GT](/resources/datasets/legacy/cheminfty-chemical-structure-gt/ "ChemInfty - Chemical Structure GT")
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 None defined
 
-## References
+## References {#References}
 
 1. Koji Nakagawa, Akio Fujiyoshi, and Masakazu Suzuki. Ground-Truthed Dataset of Chemical Structure Images in Japanese Published Patent Applications. In the proceedings of the 9th International Workshop on Document Analysis Systems (DAS'2010), pp 455-462, June 9-11, 2010, Boston, MA, USA.
 2. Akio Fujiyoshi, Koji Nakagawa, and Masakazu Suzuki. Robust Recognition Method of Chemical Structure Images for Japanese Published Patent Applications. Available as a short paper in the web page of the 9th International Workshop on Document Analysis Systems (DAS'2010), June 9-11, 2010, Boston, MA, USA.
 3. [CTfile Formats Specification](http://www.symyx.com/solutions/white_papers/ctfile_formats.jsp)
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 - [ChemInfty Dataset](http://www.iapr-tc11.org/dataset/ChemInfty/ChemInfty-TIFFs-v100-2010-06-30.zip) (69MB)
 

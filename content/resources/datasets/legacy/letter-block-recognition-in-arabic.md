@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/Letter-block_Recognition_in_Arabic
 ---
 
-## Proposed By
+## Proposed By {#Proposed_By}
 
 <table>
 <tbody><tr>
@@ -20,7 +20,7 @@ aliases:
 <td><div><a href="/mediawiki/images/Ets_logo.jpg"><img alt="" height="99" src="/mediawiki/images/Ets_logo.jpg" width="230"/></a> <a href="http://www.etsmtl.ca/" rel="nofollow"><b>École de technologie supérieure</b></a></div>
 </td></tr></tbody></table>
 
-## Description
+## Description {#Description}
 
 The objective is to assess the performance of an arabic recognition system at the level of letter-blocks.
 
@@ -40,11 +40,11 @@ ERR = AVERAGE{ERR(s, _ts), for all s in the test subset}
 
 The process is repeated 10 times, and the average of the 10 recognition errors is considered as the performance of the target method.
 
-## Related Dataset and Ground Truth Data
+## Related Dataset and Ground Truth Data {#Related_Dataset_and_Ground_Truth_Data}
 
 - [IBN SINA: A database for research on processing and understanding of Arabic manuscripts images](/resources/datasets/legacy/ibn-sina-a-database-for-research-on-processing-and-understanding-of-arabic-manus/ "IBN SINA: A database for research on processing and understanding of Arabic manuscripts images") (originally proposed for v2.0 of the dataset)
 
-## References
+## References {#References}
 
 1. Reza Farrahi Moghaddam, Mohamed Cheriet, Mathias M. Adankon, Kostyantyn Filonenko, and Robert Wisnovsky, “IBN SINA: A database for research on processing and understanding of Arabic manuscripts images”, Proceedings of DAS’10, June 9-11, 2010, Boston, MA, USA
 

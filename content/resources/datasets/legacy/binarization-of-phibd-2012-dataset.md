@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/Binarization_of_PHIBD_2012_dataset
 ---
 
-## Description
+## Description {#Description}
 
 Binarization of handwritten Document Images.
 
@@ -18,7 +18,7 @@ There are actually two tasks, depending on the nature of the binarization method
 
 A few baseline methods have been provided: PC (phase congruency) binarization method [Ziaei2012], and SGL/BGL binarization method [Farrahi2009, Farrahi2010]. The SGL/BGL method uses a rough binarization as its initialization.
 
-## Evaluation Protocol
+## Evaluation Protocol {#Evaluation_Protocol}
 
 1. For regular methods, the average F-measure of the binarized images against the provided ground truth is used as the performance of the binarization method in question.
 2. For learning-based methods, the average F-measure of the binarized images number 6 to 15 against the provided ground truth is used as the performance of the binarization method in question.
@@ -35,15 +35,15 @@ A metacode of a learning-based binarization method based on stroke gray level (S
 
 The proposed learning-based binarization method uses the SGL and the BGL to determine a locally-adaptive threshold value based on a parameter (alpha). The optimal selection of this parameter is the learning part of this method.
 
-## Related Dataset
+## Related Dataset {#Related_Dataset}
 
 - [Persian Heritage Image Binarization Dataset (PHIBD 2012)](/resources/datasets/legacy/persian-heritage-image-binarization-dataset-phibd-2012/ "Persian Heritage Image Binarization Dataset (PHIBD 2012)")
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 - [Binarized images for PHIBD 2012 dataset](/resources/datasets/legacy/binarized-images-for-phibd-2012-dataset/ "Binarized images for PHIBD 2012 dataset")
 
-## References
+## References {#References}
 
 - [Ziaei2013] Hossein Ziaei Nafchi, Reza Farrahi Moghaddam, and Mohamed Cheriet. Persian historical document dataset with introduction to PhaseGT: A ground truthing application, to be submitted to ICDAR’13.
 - [Ziaei2012] Hossein Ziaei Nafchi, Reza Farrahi Moghaddam and Mohamed Cheriet, Historical Document Binarization Based on Phase Information of Images, in ACCV’12 Workshop on e-Heritage, Daejeon, South Korea, Nov 5-10, 2012.
@@ -51,9 +51,9 @@ The proposed learning-based binarization method uses the SGL and the BGL to dete
 - [Farrahi2010] Reza Farrahi Moghaddam, and Mohamed Cheriet, A multi-scale framework for adaptive binarization of degraded document images, Pattern Recognition, Volume 43, Issue 6, Number 6, p.2186–2198 (2010) DOI: 10.1016/j.patcog.2009.12.024
 - [Cheriet2012] Mohamed Cheriet, Reza Farrahi Moghaddam, and Rachid Hedjam, A learning framework for the optimization and automation of document binarization methods, Computer Vision and Image Understanding, Volume Accepted, p.– (2012) DOI: 10.1016/j.cviu.2012.11.003
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 - [Train Set Meta Data](http://www.iapr-tc11.org/dataset/PHIBD2012/Training.txt) (0 Mb)
 - [Test Set Meta Data](http://www.iapr-tc11.org/dataset/PHIBD2012/Test.txt) (0 Mb)

@@ -8,7 +8,7 @@ aliases:
 
 Back to [DAS-Discussion:Index](/events/das-discussions/ "DAS-Discussion:Index")
 
-## DAS Working Subgroup Meeting: Systems that improve with use
+## DAS Working Subgroup Meeting: Systems that improve with use {#DAS_Working_Subgroup_Meeting__Systems_that_improve_with_use}
 
 Authors:
 
@@ -22,7 +22,7 @@ Participants:
 - Brian Davis, Utah, USA. Computer assited transcription (geneological docs).
 - Anh Le, TUAT, Japan - Handwiritng recognition.
 
-### Problem Definition
+### Problem Definition {#Problem_Definition}
 
 - Data centric systems break with usage environment change
 - Goal: Handling changes over time in data centric systems
@@ -34,7 +34,7 @@ Participants:
   - Explicit: explicit data labeling in workflow, dedicated configuration modules
   - Implicit: behavior change, continuous evaluation, negative feedbacks
 
-### Challenges
+### Challenges {#Challenges}
 
 1. Algorithmic – online training with the new data
 2. Architecture – how to close the loop
@@ -43,7 +43,7 @@ Participants:
 5. Psychologic – we do not want to look at systems that get worse with new data
 6. Economic – it may have no business case
 
-### Solutions - Things to keep in mind
+### Solutions - Things to keep in mind {#Solutions_-_Things_to_keep_in_mind}
 
 - Prior analysis of possible drifts
 - Implication of drifts: know the robustness of your model to new data, the gains of more training data
@@ -54,7 +54,7 @@ Participants:
   - Boosting
   - Independent evaluation model - having an adversary classifier to online evaluate performances?
 
-### Full Version
+### Full Version {#Full_Version}
 
 Until recently data changes would occur in intervals longer than the system’s life-span, as well as they did not mainly rely on vast amount and diverse data. Possible data or user need drifts would be handled by new versions of a software, and that would also be the software companies business model - sell new versions of the same product. Nowadays many software become more data-centric, relying on classifier modules as their core ability. In the “data-era” these changes happen fast, features for classification are sometimes hidden not, hence users do not realize their data drifts until the systems looses its liability. Therefore - the systems should adapt!
 

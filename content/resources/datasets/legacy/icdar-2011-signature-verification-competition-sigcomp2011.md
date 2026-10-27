@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/ICDAR_2011_Signature_Verification_Competition_(SigComp2011)
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Dr. phil. nat. Marcus Liwicki\
 DFKI - German Research Center for Artificial Intelligence\
@@ -17,15 +17,15 @@ E-mail: liwicki@dfki.uni-kl.de\
 Phone +49 (0) 631 20575 1200\
 Fax +49 (0) 631 20575 1020
 
-## Current Version
+## Current Version {#Current_Version}
 
 1.0
 
-## Keywords
+## Keywords {#Keywords}
 
 Online handwriting, offline handwriting, signature, verification
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/SigComp2011_Sample.jpg" alt="" width="400"> Six Sample signatures from the SigComp2011 dataset. Top row: signatures from the Chinese subset, bottom row: signatures from the dutch subset.
 
@@ -33,7 +33,7 @@ The collection contains simultaneously acquired online and offline samples.
 
 The collection contains offline and online signature samples. The offline dataset comprises PNG images, scanned at 400 dpi, RGB color. The online dataset comprises ascii files with the format: X, Y, Z (per line).
 
-### Dutch dataset
+### Dutch dataset {#Dutch_dataset}
 
 - Training set
   - For both online and offline modes, signatures of 10 reference writers and skilled forgeries of these signatures.
@@ -43,7 +43,7 @@ The collection contains offline and online signature samples. The offline datase
   - For both online and offline modes, signatures of 54 reference writers and skilled forgeries of these signatures.
   - Total online: 1907 signatures, total offline: 1932 signatures.
 
-### Chinese dataset
+### Chinese dataset {#Chinese_dataset}
 
 - Training set
   - For both online and offline modes, signatures of 10 reference writers and skilled forgeries of these signatures.
@@ -52,9 +52,9 @@ The collection contains offline and online signature samples. The offline datase
   - For both online and offline modes, signatures of 10 reference writers and skilled forgeries of these signatures.
   - Total online: 680 signatures, total offline: 602 signatures.
 
-## Technical Details
+## Technical Details {#Technical_Details}
 
-### Data Acquisition Details
+### Data Acquisition Details {#Data_Acquisition_Details}
 
 A preprinted paper was used with 12 numbered boxes (width 59mm, height 23mm). The preprinted paper was placed underneath the blank writing paper. Four extra blank pages were added underneath the first two pages to ascertain a soft writing surface.
 
@@ -62,7 +62,7 @@ A preprinted paper was used with 12 numbered boxes (width 59mm, height 23mm). Th
 - Collection device: WACOM Intuos3 A3 Wide USB Pen Tablet.
 - Collection software: MovAlyzer.
 
-### Folder Structure and File Naming
+### Folder Structure and File Naming {#Folder_Structure_and_File_Naming}
 
 The signatures of the training set are arranged according to the following folder structure:
 
@@ -104,15 +104,15 @@ Genuine signatures are named according to the following convention (the same for
 
 Simulated signatures (forgeries) are named according to the following conventions: NN _FFFFIII.\*, where NN is an index, FFFF is the ID of the forger, and III is the ID of the reference writer, i.e., it is the NNth simulation attempt of forger FFFF to simulate the signature of writer III.
 
-## References
+## References {#References}
 
 1. Marcus Liwicki, Michael Blumenstein, Elisa van den Heuvel, Charles E.H. Berger, Reinoud D. Stoel, Bryan Found, Xiaohong Chen, Muhammad Imran Malik. "SigComp11: Signature Verification Competition for On- and Offline Skilled Forgeries", Proc. 11th Int. Conference on Document Analysis and Recognition, 2011
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
-#### Files
+#### Files {#Files}
 
 Note: the password for opening the zip files is "I hereby accept the SigComp 2011 disclaimer." (without the double quotes).
 

@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/Table_Ground_Truth_for_the_UW3_and_UNLV_datasets
 ---
 
-## Contact Author
+## Contact Author {#Contact_Author}
 
 Asif Shahab\
 German Research Center for Artificial Intelligence (DFKI)\
@@ -17,11 +17,11 @@ Germany\
 E-mail: asif.shahab@dfki.de\
 Tel: +49 631 20575 143
 
-## Keywords
+## Keywords {#Keywords}
 
 Table structure recognition, Benchmarking table recognition algorithms, Table ground truth, Table recognition dataset, Evaluation framework for table structure recognition systems
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/Table_UNLV_UW3_Screenshot.png" alt="" width="300"> Screenshot of the T-truth software.
 
@@ -35,17 +35,17 @@ These XML files can then be used to generate color encoded ground truth images i
 
 We used the T-Truth tool, also provided below, to prepare ground truth information. The tool is easy to use and is described in [1]. We trained a user to operate the T-Truth tool and asked him to prepare the ground truth for the target images from above dataset. The ground truth for each image is stored in an XML. The ground truths were manually validated by another expert using the preview edit mode of the T-Truth tool and improper ground truths were corrected. These iterations were made several times to ensure the accuracy of the ground truth.
 
-### Tables in the UNLV dataset
+### Tables in the UNLV dataset {#Tables_in_the_UNLV_dataset}
 
 The original dataset contains 2889 pages of scanned document images from variety of sources (Magazines, News papers, Business Letter, Annual Report etc). The scanned images are provided at 200 and 300 DPI resolution in bitonal, grey and fax format. There is ground truth data provided alongside the original dataset which contains manually marked zones; zone types are provided in text format.
 
 Closer examination of the dataset reveals that there are no marked table zones in the fax images, so this subset is not considered here. The grey images are all also present in bitonal format, therefore we concentrated on bitonal documents with resolution of 300 dpi for the preparation of ground truth. We selected those images for which table zones have been marked in the ground truth. There are around 427 such images. We provide table structure ground truths for these document images.
 
-### Tables in the UW-3 dataset
+### Tables in the UW-3 dataset {#Tables_in_the_UW-3_dataset}
 
 The original dataset consists of 1600 skew-corrected English document images with manually edited ground-truth of entity bounding boxes. These bounding boxes enclose page frame, text and non-text zones, textlines, and words. The type of each zone (text, math, table, half-tone, ...) is also marked. There are around 120 document images containing at least one marked table zone. We provide table structure ground truth for these document images.
 
-### Technical Information
+### Technical Information {#Technical_Information}
 
 <toggledisplay>
 Below is an example XML file that demonstrate the syntax used, with inline comments as necessary.
@@ -111,22 +111,22 @@ Cell bounding boxes are stored here. Don't care cells represent those which are 
 \
 </toggledisplay>
 
-## Related Datasets
+## Related Datasets {#Related_Datasets}
 
 - UNLV Dataset (currently not available online)
 - UW-3 Dataset (currently not available online)
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Benchmarking of Table Structure Recognition Algorithms](/resources/datasets/legacy/benchmarking-of-table-structure-recognition-algorithms/ "Benchmarking of Table Structure Recognition Algorithms")
 
-## References
+## References {#References}
 
 1. Asif Shahab, Faisal Shafait, Thomas Kieninger and Andreas Dengel, "An Open Approach towards the benchmarking of table structure recognition systems", Proceedings of DAS’10, pp. 113-120, June 9-11, 2010, Boston, MA, USA
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 - [Table Structure Ground Truth for the UNLV dataset](http://www.iapr-tc11.org/dataset/TableGT_UW3_UNLV/unlv_table_gt.tar.gz) (2.8 Mb)
 - [Table Structure Ground Truth for the UW-3 dataset](http://www.iapr-tc11.org/dataset/TableGT_UW3_UNLV/uw3_table_gt.tar.gz) (1 Mb)

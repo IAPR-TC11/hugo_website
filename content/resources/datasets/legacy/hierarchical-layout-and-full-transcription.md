@@ -7,11 +7,11 @@ aliases:
 - /mediawiki/index.php/Hierarchical_Layout_and_Full_Transcription
 ---
 
-## Keywords
+## Keywords {#Keywords}
 
 Layout-analysis, text-detection, word spotting, handwriting recognition, recognition of document annotations, text and non-text distinction
 
-## Description
+## Description {#Description}
 
 <img src="/mediawiki/images/IAMonDo_Thumb.jpg" alt="" width="400"> Thumbnail of the InkAnno Software
 
@@ -26,15 +26,15 @@ For the annotation of the data in InkML the <traceView> element has been used. T
 The <traceView> elements accept multiple name-value pairs as annotations. The annotation with name equal to “type” was used to specify the content type and the annotation with name equal to “transcription” specifies the transcription, e.g. for words.
 The structure of the annotation follows a strict definition which is specified in the file “annotationStructure.xml”.
 
-## Related Dataset
+## Related Dataset {#Related_Dataset}
 
 - [IAM Online Document Database (IAMonDo-database)](/resources/datasets/legacy/iam-online-document-database-iamondo-database/ "IAM Online Document Database (IAMonDo-database)")
 
-## Related Tasks
+## Related Tasks {#Related_Tasks}
 
 - [Text and Non-Text Distinction in Online Handwritten Documents](/resources/datasets/legacy/text-and-non-text-distinction-in-online-handwritten-documents/ "Text and Non-Text Distinction in Online Handwritten Documents")
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
 The ground truth is stored along with the digital ink in the documents of the IAMonDo dataset. Download the IAMonDo dataset [here](/resources/datasets/legacy/iam-online-document-database-iamondo-database/ "IAM Online Document Database (IAMonDo-database)").
 

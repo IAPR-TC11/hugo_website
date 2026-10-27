@@ -8,14 +8,14 @@ aliases:
 
 Back to [DAS-Discussion:Index](/events/das-discussions/ "DAS-Discussion:Index")
 
-## DAS Working Subgroup Meeting: Camera-Based DIA
+## DAS Working Subgroup Meeting: Camera-Based DIA {#DAS_Working_Subgroup_Meeting__Camera-Based_DIA}
 
 Authors:
 
 - Masakazu Iwamura (Osaka Prefecture University, Japan masa@cs.osakafu-u.ac.jp )
 - Elisa H. Barney Smith (Boise State University, USA EBarneySmith@boisestate.edu )
 
-### Introduction
+### Introduction {#Introduction}
 
 Camera-Based Document Image Analysis (DIA) is a research field based on document images captured by cameras instead of scanners. Research work include processing and understanding document images captured by cameras and contents of the documents such as characters, layouts and so on. The research field has grown because portable cameras and mobile phones with a camera have been popularized rapidly.
 
@@ -23,7 +23,7 @@ The research field is characterized by using cameras. When scanners are used to 
 
 In the discussion group of Camera-Based DIA, 12 attendees of DAS 2010 from 7 countries (USA, Japan, Singapore, Germany, China, Spain and France) discussed what the open problems are and what proven problems are in the field.
 
-### Open Problems
+### Open Problems {#Open_Problems}
 
 The following three topics concerning the open problems arose during the discussion.
 
@@ -54,11 +54,11 @@ Text detection is an issue because in natural scenes text is so varied and often
 
 3. The last topic was devices and related techniques to be improved for the research field. In the discussion, storage capacity and compression were pointed out. Some attendees strongly felt limits of devices. Since the techniques in the research field and such devices and related techniques have a close relationship, to watch trends of related fields seems important.
 
-### Proven Problems
+### Proven Problems {#Proven_Problems}
 
 Concerning the proven problems, it was also difficult to have a consensus like the open problems because the open problems and proven problems are two sides of the same coin. In such a case, good way to describe the boundary between the open problems and proven problems is to take into account the context of attendees’ experiences because whether the problem is solved or not depends on contexts. However, this time we did not have enough time to go into the details. I hope we can describe the map of the open problems and proven problems in the next discussions.
 
-### Conclusions
+### Conclusions {#Conclusions}
 
 In this report we have presented the discussion held in subgroup meeting of Camera-Based DIA in DAS’2010 workshop. With the popularization of portable cameras, demands for Camera-Based DIA have been expanding and Camera-Based DIA is one of the main research fields in the document analysis community now. In order to encourage research in the field, the discussion was very fruitful to share attendees’ opinions and experiences. We hope we can have such opportunities in succeeding workshops and conferences.
 

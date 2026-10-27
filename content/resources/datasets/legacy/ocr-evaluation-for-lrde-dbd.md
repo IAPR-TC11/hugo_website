@@ -7,11 +7,11 @@ aliases:
 - /mediawiki/index.php/OCR_Evaluation_for_LRDE_DBD
 ---
 
-## Keywords
+## Keywords {#Keywords}
 
 scanned, magazine, documents, OCR
 
-## Description
+## Description {#Description}
 
 OCR evaluation: Lines are extracted from the binarization outputs and OCR (Tesseract) is run in order to compare to OCR ground-truth. It is performed from binarization of “clean”, “scanned” and “original” documents.
 
@@ -23,7 +23,7 @@ Purpose of the three document qualities :
 
 Lines for OCR evaluation are also grouped by size: small, medium and large. (0 < small <= 30 < medium <= 55 < large < +inf). It shows how robust is a binarization algorithm to objects with different sizes in a single document.
 
-## Evaluation Protocol
+## Evaluation Protocol {#Evaluation_Protocol}
 
 Tools are provided to read and process all the data.
 
@@ -41,17 +41,17 @@ Minimum requirements: 5GB of free space, Linux (Ubuntu, Debian, …)
 
 Dependencies: Python 2.7, tesseract-ocr, tesseract-ocr-fra, git, libgraphicsmagick++1-dev, graphicsmagick-imagemagick-compat, graphicsmagick-libmagick-dev-compat, build-essential. libtool. automake, autoconf. g++-4.6, libqt4-dev (installed automatically with the setup script on Ubuntu and Debian).
 
-## Related Dataset
+## Related Dataset {#Related_Dataset}
 
 - [LRDE Document Binarization Dataset (LRDE DBD)](/resources/datasets/legacy/lrde-document-binarization-dataset-lrde-dbd/ "LRDE Document Binarization Dataset (LRDE DBD)")
 
-## Related Ground Truth Data
+## Related Ground Truth Data {#Related_Ground_Truth_Data}
 
 - [Ground Truth for LRDE DBD OCR](/resources/datasets/legacy/ground-truth-for-lrde-dbd-ocr/ "Ground Truth for LRDE DBD OCR")
 
-## Submitted Files
+## Submitted Files {#Submitted_Files}
 
-### Version 1.0
+### Version 1.0 {#Version_1_0}
 
 - [Tools for processing](http://www.iapr-tc11.org/dataset/LRDE/lrde-dbd-tools-1.0.zip) (0.08 Mb)
 

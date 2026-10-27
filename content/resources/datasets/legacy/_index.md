@@ -8,9 +8,9 @@ aliases:
 
 See the datasets [sorted according to the Journal / Conference](/resources/datasets/legacy/by-venue/ "Datasets per Journal / Conference") they first appeared in.
 
-## Complex Text Containers
+## Complex Text Containers {#Complex_Text_Containers}
 
-### Scene Text
+### Scene Text {#Scene_Text}
 
 - [MSRA Text Detection 500 Database (MSRA-TD500)](/resources/datasets/legacy/msra-text-detection-500-database-msra-td500/ "MSRA Text Detection 500 Database (MSRA-TD500)")
 - [The Street View Text Dataset](/resources/datasets/legacy/the-street-view-text-dataset/ "The Street View Text Dataset")
@@ -20,7 +20,7 @@ See the datasets [sorted according to the Journal / Conference](/resources/datas
 - [ICDAR 2003 Robust Reading Competitions](/resources/datasets/legacy/icdar-2003-robust-reading-competitions/ "ICDAR 2003 Robust Reading Competitions")
 - [ICDAR 2005 Robust Reading Competitions](/resources/datasets/legacy/icdar-2005-robust-reading-competitions/ "ICDAR 2005 Robust Reading Competitions")
 
-## Machine-printed Documents
+## Machine-printed Documents {#Machine-printed_Documents}
 
 - [Table Ground Truth for the UW3 and UNLV datasets](/resources/datasets/legacy/table-ground-truth-for-the-uw3-and-unlv-datasets/ "Table Ground Truth for the UW3 and UNLV datasets")
 - [The DocLab Dataset for Evaluating Table Interpretation Methods](/resources/datasets/legacy/the-doclab-dataset-for-evaluating-table-interpretation-methods/ "The DocLab Dataset for Evaluating Table Interpretation Methods")
@@ -31,19 +31,19 @@ See the datasets [sorted according to the Journal / Conference](/resources/datas
 - [LRDE Document Binarization Dataset (LRDE DBD)](/resources/datasets/legacy/lrde-document-binarization-dataset-lrde-dbd/ "LRDE Document Binarization Dataset (LRDE DBD)") This dataset is composed of documents images extracted from the same French magazine: Le Nouvel Observateur, issue 2402, November 18th-24th, 2010. The provided dataset is composed of 375 Full-Document Images (A4 format, 300-dpi resolution).
 - [RETAS OCR Evaluation Dataset](http://ciir.cs.umass.edu/downloads/ocr-evaluation/) The RETAS dataset (used in the paper by Yalniz and Manmatha, ICDAR'11) is created to evaluate the optical character recognition (OCR) accuracy of real scanned books. The dataset contains real OCR outputs for 160 scanned books (100 English, 20 French, 20 German, 20 Spanish) downloaded from the Internet Archive website. The corresponding ground truth text for each scanned book is obtained from the Project Gutenberg database. The OCR output of each scanned book is aligned with its ground truth at the word and character level and the alignment output is provided along with estimated OCR accuracies. The dataset is provided for research purposes.
 
-## Graphical Documents
+## Graphical Documents {#Graphical_Documents}
 
 - [Chem-Infty Dataset: A ground-truthed dataset of Chemical Structure Images](/resources/datasets/legacy/chem-infty-dataset-a-ground-truthed-dataset-of-chemical-structure-images/ "Chem-Infty Dataset: A ground-truthed dataset of Chemical Structure Images")
 - [Braille Dataset - Shiraz University](/resources/datasets/legacy/braille-dataset-shiraz-university/ "Braille Dataset - Shiraz University")
 - [TradeMarks Image Database](http://www.eurecom.fr/~huet/work.html) - By way of Benoit Huet, 999 trademark and logo images
 
-## Mixed Content Documents
+## Mixed Content Documents {#Mixed_Content_Documents}
 
 - [Tobacco800 Document Image Database](http://dataset.iapr-tc11.org/datasets/Tobacco800_1) - composed of 1290 document images collected and scanned using a wide variety of equipment over time.
 
-## Handwritten Documents
+## Handwritten Documents {#Handwritten_Documents}
 
-### On-line and Off-line
+### On-line and Off-line {#On-line_and_Off-line}
 
 - [ICDAR 2009 Signature Verification Competition (SigComp2009)](/resources/datasets/legacy/icdar-2009-signature-verification-competition-sigcomp2009/ "ICDAR 2009 Signature Verification Competition (SigComp2009)")
 
@@ -57,7 +57,7 @@ See the datasets [sorted according to the Journal / Conference](/resources/datas
 
 - [Persian Heritage Image Binarization Dataset (PHIBD 2012)](/resources/datasets/legacy/persian-heritage-image-binarization-dataset-phibd-2012/ "Persian Heritage Image Binarization Dataset (PHIBD 2012)") This dataset contains 15 historical and old manuscript images collected from the historical records at the Documents and old manuscripts treasury of Mirza Mohammad Kazemaini (affiliated with Hazrate Emamzadeh Jafar), Yazd, Iran. The images suffer from various types of degradation including bleed-through, faded ink, and blur. The dataset is the first in a series to provide document images and their ground truth as a contribution to Document image analysis and recognition (DAIR) community. It is planned to provide more data and ground-truth information in the fture.
 
-### On-line
+### On-line {#On-line}
 
 - [CROHME: Competition on Recognition of Online Handwritten Mathematical Expressions](/resources/datasets/legacy/crohme-competition-on-recognition-of-online-handwritten-mathematical-expressions/ "CROHME: Competition on Recognition of Online Handwritten Mathematical Expressions")
 
@@ -75,7 +75,7 @@ See the datasets [sorted according to the Journal / Conference](/resources/datas
 
 - [The Informal Competition of Recognizing On-line Words (ICROW)](http://www.ai.rug.nl/~lambert/unipen/icdar-03-competition/) by the Unipen Foundation
 
-### Off-line
+### Off-line {#Off-line}
 
 - [The Rimes Database](http://www.rimes-database.fr/wiki/doku.php) comprises 12,723 handwritten pages corresponding to 5605 mails of two to three pages. It was collected by asking volunteers to write a letter given one of nine predefined scenarios related to business/customer relations. The dataset has been used in numerous competitions in ICDAR and ICFHR. It is available for research purposes only, through the Web site of the authors.
 
@@ -95,7 +95,7 @@ See the datasets [sorted according to the Journal / Conference](/resources/datas
 
 - [Hindi font samples](http://kornai.com/Hindi/) by Andras Kornai, June 5 2003
 
-## Software and Tools
+## Software and Tools {#Software_and_Tools}
 
 - [Europeana API](http://labs.europeana.eu/api/) The Europeana network represents more than 2,500 cultural heritage organisations and is the principal point of reference for digitised European culture. Europeana offers open access to over 32 million records, a large percentage of which are document images originating from various memory institutions including national libraries and archives. In many cases it offers links to high resolution scans of such documents. The Europeana APIs allow you to search and retrieve the contents of their database for use in your own applications. Two APIs are offered. The first is a REST-API that is suited for dynamic search and retrieval of our data. The second API is more experimental and supports download of complete datasets and advanced semantic search and retrieval of our data via the SPARQL query language.
 - [Tools from the IMPACT Centre of Competence](http://www.digitisation.eu/tools/) The tools offered by the Impact Centre of Competence are software components which have been developed by the different technical IMPACT partners during the IMPACT project (2008-2012). Generally, a "tool" is a piece of software which operates on image or text data modifying the data or extracting information from it. Every IMPACT tool has a specific functionality related to OCR, to the the pre- and post-processing stages. They include new approaches in areas such as image enhancement, segmentation, and document structuring, alongside existing and experimental OCR engines.

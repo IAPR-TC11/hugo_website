@@ -8,7 +8,7 @@ aliases:
 
 Back to [DAS-Discussion:Index](/events/das-discussions/ "DAS-Discussion:Index")
 
-## DAS Working Subgroup Meeting: Information Extraction
+## DAS Working Subgroup Meeting: Information Extraction {#DAS_Working_Subgroup_Meeting__Information_Extraction}
 
 Authors:
 
@@ -24,7 +24,7 @@ Participants:
 - Nibal NAYEF (France)
 - Bao
 
-### Introduction
+### Introduction {#Introduction}
 
 We have totally different views of information extraction
 Different tasks:
@@ -34,7 +34,7 @@ Different tasks:
 - Semantics after text recognition
 - Logical structure
 
-### What is a document ??!!
+### What is a document ??!! {#What_is_a_document_____}
 
 We have many types of documents [and increasing]:
 
@@ -46,7 +46,7 @@ We have many types of documents [and increasing]:
 
 To extract any kind of information from any type of document, we need a sort of “prerequisite” module, so that IE modules can work on all document types
 
-### Problems of IE
+### Problems of IE {#Problems_of_IE}
 
 - What kind of semantic information should we extract?: Technical terms, ….
 - Define the logical structure of a document
@@ -55,11 +55,11 @@ To extract any kind of information from any type of document, we need a sort of 
 - Ultimate goal: Automatic and complete understanding of document contents.
 - Application: Enrich Data Mining
 
-### Approaches
+### Approaches {#Approaches}
 
 CRF, NLP, and all methods for word/graphic spotting
 
-### Future Directions
+### Future Directions {#Future_Directions}
 
 Combine methods from different fields:
 

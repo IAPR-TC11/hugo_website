@@ -5,7 +5,7 @@ aliases:
 - /mediawiki/index.php/ICDAR2015_TC10-11_Joint_Meeting
 ---
 
-## Date & Room
+## Date & Room {#Date___Room}
 
 :   Date: August 25th, 13:00-13:50
 :   Room: Auditorium 300
@@ -13,7 +13,7 @@ aliases:
 \
 The following is the agenda; please join us.
 
-## Agenda
+## Agenda {#Agenda}
 
 :   13:00-13:05 Welcome message
 :   13:05-13:10 DAS2016 Report

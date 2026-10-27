@@ -6,7 +6,7 @@ aliases:
 - /mediawiki/index.php/Conferences
 ---
 
-## International Conference on Document Analysis and Recognition (ICDAR)
+## International Conference on Document Analysis and Recognition (ICDAR) {#International_Conference_on_Document_Analysis_and_Recognition__ICDAR_}
 
 <img src="/mediawiki/images/Icdar.png" alt="Icdar.png" width="200">
 
@@ -113,18 +113,18 @@ aliases:
 :   *Program Chairmen:* Robert M. Haralick (USA), Sargur N. Srihari (USA), and Georges Stamon (France)
 :   \* [*Proceedings:* freely available online](http://www.primaresearch.org/ICDAR1991/) [[archived website](http://www.iapr-tc11.org/archive/icdar1991_proc/)]
 
-### Guidelines for Organising and Bidding to Host ICDAR
+### Guidelines for Organising and Bidding to Host ICDAR {#Guidelines_for_Organising_and_Bidding_to_Host_ICDAR}
 
 - [Guidelines for Organising and Bidding to Host ICDAR (February 27, 2016)](/mediawiki/images/ICDAR_Guidelines_2016_02_27.pdf "ICDAR Guidelines 2016 02 27.pdf")
 - [Guidelines for Organising and Bidding to Host ICDAR (April 4, 2011)](/mediawiki/images/ICDAR_Guidelines_2011_04_04.pdf "ICDAR Guidelines 2011 04 04.pdf")
 
 ---
 
-## International Conference on Frontiers in Handwriting Recognition (ICFHR)
+## International Conference on Frontiers in Handwriting Recognition (ICFHR) {#International_Conference_on_Frontiers_in_Handwriting_Recognition__ICFHR_}
 
 <img src="/mediawiki/images/Iwfhr.png" alt="Iwfhr.png" width="400">
 
-### ICFHR
+### ICFHR {#ICFHR}
 
 2022
 :   **[18th International Conference on Frontiers in Handwriting Recognition (ICFHR2022)](http://icfhr2022.org/)**
@@ -161,7 +161,7 @@ aliases:
 :   **[11th International Conference on Frontiers in Handwriting Recognition (ICFHR2008)](http://www.cenparmi.concordia.ca/ICFHR2008/index.html)** [[archived website](http://www.iapr-tc11.org/archive/icfhr2008/)]
 :   Montreal , Quebec , Canada , August 19-21, 2008
 
-### IWFHR
+### IWFHR {#IWFHR}
 
 2006
 :   **[10th International Workshop on Frontiers in Handwriting Recognition (IWFHR'06 / IWFHR-10)](http://www.irisa.fr/manifestations/2006/IWFHR/)** [[archived website](http://www.iapr-tc11.org/archive/iwfhr2006/)]
@@ -224,13 +224,13 @@ aliases:
 
     :   :   <img src="/mediawiki/images/Pag1.png" alt="Pag1.png" width="50">
 
-### Guidelines for Organising and Bidding to Host ICFHR
+### Guidelines for Organising and Bidding to Host ICFHR {#Guidelines_for_Organising_and_Bidding_to_Host_ICFHR}
 
 - [Guidelines for Organising and Bidding to Host ICFHR (October 10, 2006)](/mediawiki/images/IWFHR_Guidelines_v3.pdf "IWFHR Guidelines v3.pdf")
 
 ---
 
-## Document Analysis Systems (DAS)
+## Document Analysis Systems (DAS) {#Document_Analysis_Systems__DAS_}
 
 <img src="/mediawiki/images/DAS.jpg" alt="DAS.jpg" width="200">
 
@@ -324,7 +324,7 @@ DAS 2006, Nelson, New Zealand, February 13-15, 2006
 :   DAS-94, Document Analysis Systems
 :   Kaiserslautern, Germany, October 10-20, 1994
 
-### \*\*\* DAS Discussion Groups \*\*\*
+### \*\*\* DAS Discussion Groups \*\*\* {#____DAS_Discussion_Groups____}
 
 The [group discussions](/events/das-discussions/ "DAS-Discussion:Index") are held at every DAS workshop. For more detail, click [here](/events/das-discussions/ "DAS-Discussion:Index").
 

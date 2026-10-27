@@ -7,7 +7,7 @@ aliases:
 - /mediawiki/index.php/DAS2010_Special_Session_on_Contributed_Datasets
 ---
 
-## Overview – Message from TC-11
+## Overview – Message from TC-11 {#Overview___Message_from_TC-11}
 
 It is extremely important for the Document Image Analysis and Recognition community to be able to cross check and reproduce results described in published papers in the field. In order to achieve this, any datasets used as the basis for publications should be publicly available, as is the norm in many other disciplines.
 
@@ -15,7 +15,7 @@ The authors of DAS 2010 are actively encouraged to submit the datasets they used
 
 This initiative is not restricted to datasets. At TC-11 we are interested in archiving online any piece of data (ground-truth data, software, etc) which would allow to easily reproduce results, set new targets, foster healthy competition, encourage collaboration and generally advance the DIAR field as a whole.
 
-## Submission Protocol for DAS 2010 Datasets
+## Submission Protocol for DAS 2010 Datasets {#Submission_Protocol_for_DAS_2010_Datasets}
 
 The process of submitting a dataset to the TC-11 is the following:
 
@@ -25,7 +25,7 @@ The process of submitting a dataset to the TC-11 is the following:
 
 The TC-11 is actively working towards a more comprehensive way of dealing with datasets and associated information. We will contact authors again in the future (when the framework is ready) to work with them towards introducing their datasets to the new more comprehensive framework.
 
-## Copyright Note
+## Copyright Note {#Copyright_Note}
 
 TC-11 provides dataset hosting services as a benefit to the international research community. If it is determined that copyrighted material is improperly included in a dataset submitted to inclusion on the TC-11 website, we will immediately remove the offending material upon notification of the copyright holder.
 
@@ -40,7 +40,7 @@ We strongly encourage the authors, where they own the copyrights of the submitte
 <http://creativecommons.org/choose/>
 .
 
-## Useful Definitions
+## Useful Definitions {#Useful_Definitions}
 
 Dataset
 :   A collection of data along with metadata information, as required to use these data.
@@ -60,7 +60,7 @@ Task
 Resources
 :   Any other type of related resources that are not specifically covered by the above definitions. Examples would include software to browse and visualise a dataset, software to create ground truth data, algorithms to do performance evaluation, codecs, reports, publications, etc.
 
-## Submission Form
+## Submission Form {#Submission_Form}
 
 [Click here to download the submission form](/mediawiki/images/DAS_Dataset_Submission_Form_v05.doc "DAS Dataset Submission Form v05.doc").
 

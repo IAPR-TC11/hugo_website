@@ -6,13 +6,13 @@ aliases:
 - /mediawiki/index.php/Datasets
 ---
 
-## Important Notice
+## Important Notice {#Important_Notice}
 
 [<img src="/mediawiki/images/ThisWayToTheDatasets.png" alt="Datasets List" width="250">](https://tc11.cvc.uab.es/datasets/ "Datasets List")
 
 The datasets are maintained at <http://datasets.iapr-tc11.org> The old dataset repository will remain accessible during  [here](/resources/datasets/legacy/ "Datasets List")
 
-## Overview – Message from TC-11
+## Overview – Message from TC-11 {#Overview___Message_from_TC-11}
 
 [<img src="/mediawiki/images/ThisWayToTheDatasets_OldRepo.png" alt="Datasets List" width="200">](/resources/datasets/legacy/ "Datasets List")
 
@@ -27,11 +27,11 @@ A wealth of datasets and corresponding ground truth data are already available t
 If you wish to contribute, please read below about the procedure to submit material to the TC-11 web-portal. The dataset curators will be notified as soon as the dataset is uploaded.
 For any comments or suggestions, please contact Joseph Chazalon, the dataset curator at joseph(dot)chazalon+tc11(at)lrde.epita.fr
 
-## Submission Protocol
+## Submission Protocol {#Submission_Protocol}
 
 In order to submit a protocol please create an account on the TC11 datasets portal (<http://datasets.iapr-tc11.org>) and follow the online submission instructions. For any problems, please contact the dataset curators.
 
-## Copyright Note
+## Copyright Note {#Copyright_Note}
 
 TC-11 provides dataset hosting services as a benefit to the international research community. If it is determined that copyrighted material is improperly included in a dataset submitted to inclusion on the TC-11 website, we will immediately remove the offending material upon notification of the copyright holder.
 
@@ -43,7 +43,7 @@ By submitting a dataset and associated data to the TC-11, you explicitly accept 
 
 We strongly encourage the authors, where they own the copyrights of the submitted information, to consider offering it to the community under a [creative commons license](http://creativecommons.org/choose/). See [this link](http://wiki.creativecommons.org/Before_Licensing/) for guidelines about how to choose a proper Creative Commons license.
 
-## Useful Definitions
+## Useful Definitions {#Useful_Definitions}
 
 **Dataset**: A collection of data along with metadata information, as required to use these data.
 

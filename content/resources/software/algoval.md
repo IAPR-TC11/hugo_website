@@ -6,7 +6,7 @@ aliases:
 - /mediawiki/index.php/Software_-_Algoval
 ---
 
-## Algoval: invitation to participate
+## Algoval: invitation to participate {#Algoval__invitation_to_participate}
 
 We are now inviting entrants to for our OCR competition sponsored by the UK Post Office.
 

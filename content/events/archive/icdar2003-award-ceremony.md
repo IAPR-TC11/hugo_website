@@ -6,7 +6,7 @@ aliases:
 - /mediawiki/index.php/ICDAR2003_Award_Ceremony
 ---
 
-## ICDAR'2003 Award Ceremony for Outstanding Contributions
+## ICDAR'2003 Award Ceremony for Outstanding Contributions {#ICDAR_2003_Award_Ceremony_for_Outstanding_Contributions}
 
 <table width="70%">
 <tbody><tr>
@@ -50,7 +50,7 @@ aliases:
 
 ---
 
-## The ICDAR'2003 Young Researcher Award
+## The ICDAR'2003 Young Researcher Award {#The_ICDAR_2003_Young_Researcher_Award}
 
 The **ICDAR'2003 Young Researcher Award** was presented to two researchers:
 
