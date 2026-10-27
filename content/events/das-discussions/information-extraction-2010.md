@@ -1,5 +1,6 @@
 ---
 title: Information Extraction (2010)
+description: The general objective of the Information Extraction (IE) meeting in the context of DAS’2009 workshop was to discuss open problems and existing…
 lastmod: '2012-04-25'
 wiki_title: DAS-Discussion:Information Extraction
 aliases:

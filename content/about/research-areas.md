@@ -1,9 +1,11 @@
 ---
 title: Research Areas
+description: 'Research and engineering areas covered by IAPR TC11: document image processing, pen-based signal processing, character and handwriting recognition, document analysis and understanding.'
 lastmod: '2010-04-17'
 wiki_title: Research Areas
 aliases:
 - /mediawiki/index.php/Research_Areas
+- /mediawiki/index.php/TC11:Research_Areas
 ---
 
 ## Research and Engineering Areas covered by IAPR/TC-11 {#Research_and_Engineering_Areas_covered_by_IAPR_TC-11}

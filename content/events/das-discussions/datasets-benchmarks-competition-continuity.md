@@ -1,5 +1,6 @@
 ---
 title: Datasets, Benchmarks, Competition, and Continuity of Research
+description: The goal of this discussion group is to address the availability, use and dissemination of benchmarks, datasets and ground truth in order to promote…
 lastmod: '2015-01-02'
 wiki_title: DAS-Discussion:Datasets, Benchmarks, Competition, and Continuity of Research
 aliases:

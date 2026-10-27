@@ -1,5 +1,6 @@
 ---
 title: First International Workshop on Frontiers in Handwriting Recognition (IWFHR-1)
+description: Please acquire a copy of this historic proceedings quickly. We have just a few copies left!
 lastmod: '2010-04-17'
 wiki_title: First International Workshop on Frontiers in Handwriting Recognition (IWFHR-1)
 aliases:

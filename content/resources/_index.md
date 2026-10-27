@@ -1,6 +1,8 @@
 ---
 title: Resources
 description: Datasets, software, journals and other resources maintained or recommended by TC11.
+aliases:
+  - /mediawiki/index.php/Journals
 ---
 
 TC11 maintains a collection of datasets and software to help make document analysis research
@@ -9,12 +11,12 @@ reproducible and comparable.
 ## Datasets
 
 The [TC11 datasets portal](https://datasets.iapr-tc11.org) hosts current datasets and ground truth.
-Read about [contributing a dataset](datasets/). Older dataset pages from the TC11 wiki are kept in the
-[legacy dataset archive](datasets/legacy/).
+Read about [contributing a dataset](/datasets/). Older dataset pages from the TC11 wiki are kept in the
+[legacy dataset archive](/datasets/#archive).
 
 ## Software
 
-A [list of software](software/) for on-line and off-line handwriting recognition, OCR, pattern
+A [list of software](/software/) for on-line and off-line handwriting recognition, OCR, pattern
 classification, information retrieval and benchmarking.
 
 ## Journal

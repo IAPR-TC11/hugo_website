@@ -1,5 +1,6 @@
 ---
 title: Conference History and Hosting Bids
+description: 'History of ICDAR, ICFHR, IWFHR and DAS: past editions, winning bids to host them, and the guidelines for organising and bidding.'
 lastmod: '2022-01-25'
 wiki_title: Conferences
 aliases:

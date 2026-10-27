@@ -1,5 +1,6 @@
 ---
 title: ICDAR 2011 Doctoral Consortium
+description: The leaderships of IAPR TC-10 (“Graphics Recognition”) and TC-11 (“Reading Systems”) organized the first-ever ICDAR Doctoral Consortium in conjunction…
 lastmod: '2012-01-06'
 wiki_title: ICDAR2011 Doctoral Consortium
 aliases:

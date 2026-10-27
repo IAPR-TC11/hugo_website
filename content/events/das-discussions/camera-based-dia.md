@@ -1,5 +1,6 @@
 ---
 title: Camera-Based DIA
+description: Camera-Based Document Image Analysis (DIA) is a research field based on document images captured by cameras instead of scanners. Research work include…
 lastmod: '2012-03-01'
 wiki_title: DAS-Discussion:Camera-Based DIA
 aliases:

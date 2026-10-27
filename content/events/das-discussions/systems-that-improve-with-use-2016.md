@@ -1,5 +1,6 @@
 ---
 title: Systems that Improve with Use (2016)
+description: Until recently data changes would occur in intervals longer than the system’s life-span, as well as they did not mainly rely on vast amount and diverse…
 lastmod: '2016-05-16'
 wiki_title: DAS-Discussion:Systems that improve with use (2016)
 aliases:

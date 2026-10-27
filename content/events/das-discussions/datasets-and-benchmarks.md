@@ -1,5 +1,6 @@
 ---
 title: Datasets and Benchmarks
+description: Availability, use and dissemination of benchmarks, datasets and ground truths in order to promote subjective and reproducible assessment of document…
 lastmod: '2012-04-25'
 wiki_title: DAS-Discussion:Datasets and Benchmarks
 aliases:

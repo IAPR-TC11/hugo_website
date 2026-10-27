@@ -1,5 +1,6 @@
 ---
 title: Call for Proposals to Host ICDAR 2019
+description: The ICDAR Advisory Board is seeking proposals to host the 15th International Conference on Document Analysis and Recognition, to be held in 2019…
 wiki_title: Call for proposal to host ICDAR2019
 aliases:
 - /mediawiki/index.php/Call_for_proposal_to_host_ICDAR2019

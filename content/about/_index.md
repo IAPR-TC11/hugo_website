@@ -2,8 +2,9 @@
 title: About TC11
 description: Mission, history and activities of IAPR TC11 on Document Analysis and Recognition.
 aliases:
-  - /mediawiki/index.php/IAPR-TC11:Reading_Systems
   - /mediawiki/index.php/TC11:About
+  - /mediawiki/index.php/TC11:Activities
+  - /mediawiki/index.php/Logo
 ---
 
 IAPR TC11 is Technical Committee 11 of the [International Association for Pattern Recognition](https://iapr.org)
@@ -48,7 +49,7 @@ See the [September 2026 newsletter](/newsletters/2026-09/) for the full announce
 
 - **Conferences and workshops**: ICDAR and its satellite workshops, and historically ICFHR and DAS. See [Events](/events/).
 - **Journal**: TC11 is associated with the [International Journal on Document Analysis and Recognition (IJDAR)](https://link.springer.com/journal/10032).
-- **Datasets and software**: a public repository of [datasets](/resources/datasets/) and a list of [software](/resources/software/).
+- **Datasets and software**: a public repository of [datasets](/datasets/) and a list of [software](/software/).
 - **Education**: the [Summer School on Document Analysis](/events/#summer-school).
 - **Newsletter**: a monthly [newsletter](/newsletters/) for the community.
 

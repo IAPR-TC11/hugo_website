@@ -1,12 +1,16 @@
 ---
 title: IAPR TC11
+aliases:
+  - /mediawiki/index.php/IAPR-TC11:Reading_Systems
+  - /mediawiki/index.php/TC11:Reading_Systems
+  - /mediawiki/index.php/Main_Page
 lead: >-
   TC11 brings together researchers and practitioners working on document analysis and recognition:
   reading systems, graphics recognition, and the understanding of documents in all their forms.
 cards:
   - title: Datasets
     text: Public datasets and ground truth for reproducible document analysis research.
-    url: /resources/datasets/
+    url: /datasets/
   - title: Events
     text: ICDAR, its satellite workshops (DAS, GREC), and the Summer School on Document Analysis.
     url: /events/
@@ -35,5 +39,5 @@ See the full list of [research areas](/about/research-areas/).
 ## Get involved
 
 - **Subscribe** to the [TC11 mailing list](https://www.jiscmail.ac.uk/cgi-bin/webadmin?SUBED1=iapr-tc11&A=1) to receive the monthly newsletter.
-- **Share a dataset** used in your publications through the [TC11 datasets portal](/resources/datasets/).
+- **Share a dataset** used in your publications through the [TC11 datasets portal](/datasets/).
 - **Host an event**: see the [guidelines for bidding](/events/#hosting) to host ICDAR or the Summer School.

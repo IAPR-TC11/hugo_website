@@ -1,0 +1,81 @@
+{{/* <title>, meta description, social previews and structured data. See docs/SEO.md. */}}
+{{ $kindLabels := dict "dataset" "Dataset" "competition" "Competition Dataset" "ground-truth" "Ground Truth" "task" "Benchmark Task" }}
+{{ $title := site.Title }}
+{{ if .IsHome }}
+  {{ $title = printf "%s · %s" site.Title site.Params.subtitle }}
+{{ else }}
+  {{ $title = .Title }}
+  {{ with .Params.kind }}{{ $title = printf "%s · %s" $title (index $kindLabels .) }}{{ end }}
+  {{ $title = printf "%s · %s" $title site.Title }}
+{{ end }}
+
+{{ $desc := .Description }}
+{{ if not $desc }}{{ $desc = .Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 155 }}{{ end }}
+{{ if not $desc }}{{ $desc = site.Params.description }}{{ end }}
+
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+{{ with .Params.keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
+<link rel="canonical" href="{{ .Permalink }}">
+
+<meta property="og:site_name" content="{{ site.Title }} · {{ site.Params.subtitle }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ $title }}{{ else }}{{ .Title }}{{ end }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:type" content="{{ if and .IsPage (eq .Section "newsletters") }}article{{ else }}website{{ end }}">
+<meta property="og:locale" content="en">
+{{ with site.Params.ogImage }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
+<meta name="twitter:card" content="{{ if site.Params.ogImage }}summary_large_image{{ else }}summary{{ end }}">
+<meta name="twitter:site" content="@iapr_tc11">
+
+{{/* schema.org structured data */}}
+{{ $org := dict
+  "@type" "Organization"
+  "@id" (printf "%s#organization" site.Home.Permalink)
+  "name" (printf "%s on %s" site.Params.fullName site.Params.subtitle)
+  "alternateName" (slice "IAPR TC11" "TC11")
+  "url" site.Home.Permalink
+  "sameAs" (slice site.Params.x)
+  "parentOrganization" (dict "@type" "Organization" "name" "International Association for Pattern Recognition" "alternateName" "IAPR" "url" site.Params.iapr)
+}}
+{{ $ld := dict }}
+{{ if .IsHome }}
+  {{ $ld = merge $org (dict "@context" "https://schema.org" "description" site.Params.description) }}
+{{ else if in (slice "dataset" "competition") .Params.kind }}
+  {{ $ld = dict
+    "@context" "https://schema.org"
+    "@type" "Dataset"
+    "name" .Title
+    "description" (cond (ge (len $desc) 50) $desc (printf "%s: a document analysis dataset listed in the IAPR TC11 dataset archive." .Title))
+    "url" .Permalink
+    "isAccessibleForFree" true
+    "includedInDataCatalog" (dict "@type" "DataCatalog" "name" "IAPR TC11 Dataset Archive" "url" (absURL "/datasets/"))
+    "publisher" (dict "@id" (printf "%s#organization" site.Home.Permalink))
+  }}
+  {{ with .Params.keywords }}{{ $ld = merge $ld (dict "keywords" .) }}{{ end }}
+  {{ with .Params.created }}{{ $ld = merge $ld (dict "dateCreated" .) }}{{ end }}
+  {{ with .Params.lastmod }}{{ $ld = merge $ld (dict "dateModified" .) }}{{ end }}
+{{ else if and .IsPage (eq .Section "newsletters") .Params.date }}
+  {{ $ld = dict
+    "@context" "https://schema.org"
+    "@type" "NewsArticle"
+    "headline" .Title
+    "description" $desc
+    "datePublished" (.Date.Format "2006-01-02")
+    "url" .Permalink
+    "publisher" $org
+  }}
+{{ end }}
+{{ with $ld }}<script type="application/ld+json">{{ . | jsonify | safeJS }}</script>{{ end }}
+
+{{/* Breadcrumbs help search results show the site structure */}}
+{{ if not .IsHome }}
+  {{ $items := slice }}
+  {{ $pos := 0 }}
+  {{ range .Ancestors.Reverse }}
+    {{ $pos = add $pos 1 }}
+    {{ $items = $items | append (dict "@type" "ListItem" "position" $pos "name" (cond .IsHome site.Title .LinkTitle) "item" .Permalink) }}
+  {{ end }}
+  {{ $items = $items | append (dict "@type" "ListItem" "position" (add $pos 1) "name" .LinkTitle) }}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}</script>
+{{ end }}

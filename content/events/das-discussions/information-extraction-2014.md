@@ -1,5 +1,6 @@
 ---
 title: Information Extraction (2014)
+description: 'We have totally different views of information extraction Different tasks:'
 lastmod: '2015-01-02'
 wiki_title: DAS-Discussion:Information Extraction (2014)
 aliases:

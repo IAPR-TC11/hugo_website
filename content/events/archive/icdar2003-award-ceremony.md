@@ -1,9 +1,12 @@
 ---
 title: ICDAR 2003 Award Ceremony
+description: '[Text spoken by TC-11 chair, Lambert Schomaker Setting: Banquet of the ICDAR''2003 conference, Tuesday 5th of August, 2003]'
 lastmod: '2010-04-17'
 wiki_title: ICDAR2003 Award Ceremony
 aliases:
 - /mediawiki/index.php/ICDAR2003_Award_Ceremony
+- /mediawiki/index.php/TC11:ICDAR2003_Award_Ceremony
+- /mediawiki/index.php/TC11:Tmp
 ---
 
 ## ICDAR'2003 Award Ceremony for Outstanding Contributions {#ICDAR_2003_Award_Ceremony_for_Outstanding_Contributions}

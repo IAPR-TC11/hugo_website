@@ -1,5 +1,6 @@
 ---
 title: Guidelines for Organising and Bidding to Host the Summer School
+description: Guidelines for organising and bidding to host the IAPR TC10/TC11 Summer School on Document Analysis.
 lastmod: '2015-04-22'
 wiki_title: Guidelines for Organising and Bidding to Host the TC10 / TC11 Summer School
 aliases:

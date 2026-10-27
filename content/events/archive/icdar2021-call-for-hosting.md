@@ -1,8 +1,10 @@
 ---
 title: Call for Proposals to Host ICDAR 2021
+description: 'INTERNATIONAL CONFERENCE ON DOCUMENT ANALYSIS AND RECOGNITION (ICDAR) CALL FOR PROPOSALS TO HOST ICDAR 2021 Deadline: June 15, 2017 Submissions: Send…'
 wiki_title: Hosting ICDAR 2021
 aliases:
 - /mediawiki/index.php/Hosting_ICDAR_2021
+- /mediawiki/index.php/ICDAR2021_Hosting
 ---
 
 **INTERNATIONAL CONFERENCE ON DOCUMENT ANALYSIS AND RECOGNITION (ICDAR) \

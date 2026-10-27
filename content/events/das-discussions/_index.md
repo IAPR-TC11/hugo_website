@@ -1,5 +1,6 @@
 ---
 title: DAS Discussion Groups
+description: Reports of the discussion groups held at every DAS workshop (Document Analysis Systems) since 2010.
 lastmod: '2016-05-16'
 wiki_title: DAS-Discussion:Index
 aliases:

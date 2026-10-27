@@ -13,8 +13,6 @@
         {{ range site.Menus.main }}
           {{ $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }}
           {{ with .Page }}{{ if and (not $active) (hasPrefix $current.RelPermalink .RelPermalink) }}{{ $active = true }}{{ end }}{{ end }}
-          {{/* "Datasets" lives under Resources; don't light up both */}}
-          {{ if and $active (eq .Name "Resources") (hasPrefix $current.RelPermalink "/resources/datasets/") }}{{ $active = false }}{{ end }}
           <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
         {{ end }}
       </ul>

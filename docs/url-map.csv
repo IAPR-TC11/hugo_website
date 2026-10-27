@@ -1,0 +1,207 @@
+pageid,wiki_title,old_url,new_url,status,content_file
+281,Benchmarking of Table Structure Recognition Algorithms,/mediawiki/index.php/Benchmarking_of_Table_Structure_Recognition_Algorithms,/datasets/table-structure-recognition-benchmark/,migrated,content/datasets/table-structure-recognition-benchmark.md
+337,Bids to Host ICDAR2015,/mediawiki/index.php/Bids_to_Host_ICDAR2015,/events/archive/icdar2015-hosting-bids/,migrated,content/events/archive/icdar2015-hosting-bids.md
+441,Binarization of PHIBD 2012 dataset,/mediawiki/index.php/Binarization_of_PHIBD_2012_dataset,/datasets/phibd-2012-binarization/,migrated,content/datasets/phibd-2012-binarization.md
+440,Binarized images for PHIBD 2012 dataset,/mediawiki/index.php/Binarized_images_for_PHIBD_2012_dataset,/datasets/phibd-2012-binarized-images/,migrated,content/datasets/phibd-2012-binarized-images.md
+450,"Bounding Boxes, IDs, and Transcription for the CVL Database","/mediawiki/index.php/Bounding_Boxes,_IDs,_and_Transcription_for_the_CVL_Database",/datasets/cvl-database-ground-truth/,migrated,content/datasets/cvl-database-ground-truth.md
+333,Braille Dataset - Shiraz University,/mediawiki/index.php/Braille_Dataset_-_Shiraz_University,/datasets/shiraz-braille/,migrated,content/datasets/shiraz-braille.md
+485,Call for proposal to host ICDAR2019,/mediawiki/index.php/Call_for_proposal_to_host_ICDAR2019,/events/archive/icdar2019-call-for-hosting/,migrated,content/events/archive/icdar2019-call-for-hosting.md
+261,Character discovery in the sub-word shapes,/mediawiki/index.php/Character_discovery_in_the_sub-word_shapes,/datasets/subword-character-discovery/,migrated,content/datasets/subword-character-discovery.md
+276,Chem-Infty Dataset: A ground-truthed dataset of Chemical Structure Images,/mediawiki/index.php/Chem-Infty_Dataset:_A_ground-truthed_dataset_of_Chemical_Structure_Images,/datasets/cheminfty/,migrated,content/datasets/cheminfty.md
+277,ChemInfty - Chemical Structure GT,/mediawiki/index.php/ChemInfty_-_Chemical_Structure_GT,/datasets/cheminfty-ground-truth/,migrated,content/datasets/cheminfty-ground-truth.md
+230,Conferences,/mediawiki/index.php/Conferences,/events/history/,migrated,content/events/history.md
+418,CROHME: Competition on Recognition of Online Handwritten Mathematical Expressions,/mediawiki/index.php/CROHME:_Competition_on_Recognition_of_Online_Handwritten_Mathematical_Expressions,/datasets/crohme/,migrated,content/datasets/crohme.md
+449,CVL-Database,/mediawiki/index.php/CVL-Database,/datasets/cvl-database/,migrated,content/datasets/cvl-database.md
+236,DAS2010 Special Session on Contributed Datasets,/mediawiki/index.php/DAS2010_Special_Session_on_Contributed_Datasets,/datasets/das2010-special-session/,migrated,content/datasets/das2010-special-session.md
+216,Databases,/mediawiki/index.php/Databases,/datasets/,"duplicate, redirected",
+22,Datasets,/mediawiki/index.php/Datasets,/datasets/,migrated,content/datasets/_index.md
+245,Datasets (old page),/mediawiki/index.php/Datasets_(old_page),/datasets/by-topic/,"duplicate, redirected",
+307,Datasets List,/mediawiki/index.php/Datasets_List,/datasets/by-topic/,migrated,content/datasets/by-topic.md
+246,Datasets old,/mediawiki/index.php/Datasets_old,/datasets/by-topic/,"duplicate, redirected",
+297,Datasets per Journal / Conference,/mediawiki/index.php/Datasets_per_Journal_/_Conference,/datasets/by-venue/,migrated,content/datasets/by-venue.md
+295,Devanagari Character Dataset,/mediawiki/index.php/Devanagari_Character_Dataset,/datasets/devanagari-characters/,migrated,content/datasets/devanagari-characters.md
+443,Document Binarization Evaluation for LRDE DBD,/mediawiki/index.php/Document_Binarization_Evaluation_for_LRDE_DBD,/datasets/lrde-dbd-binarization-evaluation/,migrated,content/datasets/lrde-dbd-binarization-evaluation.md
+289,Evaluating Web-Table Interpretation Methods,/mediawiki/index.php/Evaluating_Web-Table_Interpretation_Methods,/datasets/web-table-interpretation/,migrated,content/datasets/web-table-interpretation.md
+33,First International Workshop on Frontiers in Handwriting Recognition (IWFHR-1),/mediawiki/index.php/First_International_Workshop_on_Frontiers_in_Handwriting_Recognition_(IWFHR-1),/events/archive/iwfhr-1/,migrated,content/events/archive/iwfhr-1.md
+233,Forums,/mediawiki/index.php/Forums,/resources/forums/,migrated,content/resources/forums.md
+284,GoogleSearch,/mediawiki/index.php/GoogleSearch,,dropped,
+442,Ground Truth for LRDE DBD binarization,/mediawiki/index.php/Ground_Truth_for_LRDE_DBD_binarization,/datasets/lrde-dbd-binarization-ground-truth/,migrated,content/datasets/lrde-dbd-binarization-ground-truth.md
+445,Ground Truth for LRDE DBD OCR,/mediawiki/index.php/Ground_Truth_for_LRDE_DBD_OCR,/datasets/lrde-dbd-ocr-ground-truth/,migrated,content/datasets/lrde-dbd-ocr-ground-truth.md
+436,Ground Truth for LRDE DBD text line localization,/mediawiki/index.php/Ground_Truth_for_LRDE_DBD_text_line_localization,/datasets/lrde-dbd-text-line-ground-truth/,migrated,content/datasets/lrde-dbd-text-line-ground-truth.md
+481,Guidelines for Organising and Bidding to Host the TC10 / TC11 Summer School,/mediawiki/index.php/Guidelines_for_Organising_and_Bidding_to_Host_the_TC10_/_TC11_Summer_School,/events/summer-school-guidelines/,migrated,content/events/summer-school-guidelines.md
+254,Handwriting recognition for Chinese characters,/mediawiki/index.php/Handwriting_recognition_for_Chinese_characters,/datasets/hit-or3c-handwriting-recognition/,migrated,content/datasets/hit-or3c-handwriting-recognition.md
+253,Harbin Institute of Technology Opening Recognition Corpus for Chinese Characters (HIT-OR3C),/mediawiki/index.php/Harbin_Institute_of_Technology_Opening_Recognition_Corpus_for_Chinese_Characters_(HIT-OR3C),/datasets/hit-or3c/,migrated,content/datasets/hit-or3c.md
+272,Hierarchical Layout and Full Transcription,/mediawiki/index.php/Hierarchical_Layout_and_Full_Transcription,/datasets/iamondo-layout-transcription/,"duplicate, redirected",
+523,Hosting ICDAR 2021,/mediawiki/index.php/Hosting_ICDAR_2021,/events/archive/icdar2021-call-for-hosting/,migrated,content/events/archive/icdar2021-call-for-hosting.md
+269,IAM Online Document Database (IAMonDo-database),/mediawiki/index.php/IAM_Online_Document_Database_(IAMonDo-database),/datasets/iamondo/,migrated,content/datasets/iamondo.md
+270,IAMonDo - Hierarchical Layout and Full Transcription,/mediawiki/index.php/IAMonDo_-_Hierarchical_Layout_and_Full_Transcription,/datasets/iamondo-layout-transcription/,migrated,content/datasets/iamondo-layout-transcription.md
+517,IAPR TC11 Newsletter 2017 01 29,/mediawiki/index.php/IAPR_TC11_Newsletter_2017_01_29,/newsletters/2017-01/,"duplicate, redirected",
+519,IAPR TC11 Newsletter 2017 02,/mediawiki/index.php/IAPR_TC11_Newsletter_2017_02,/newsletters/2017-02/,migrated,content/newsletters/2017-02.md
+524,IAPR TC11 Newsletter 2017 03,/mediawiki/index.php/IAPR_TC11_Newsletter_2017_03,/newsletters/2017-03/,"duplicate, redirected",
+565,IAPR TC11 Newsletter 2018 01,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_01,/newsletters/2018-01/,migrated,content/newsletters/2018-01.md
+567,IAPR TC11 Newsletter 2018 02,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_02,/newsletters/2018-02/,"duplicate, redirected",
+593,IAPR TC11 Newsletter 2018 10,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_10,/newsletters/2018-10/,migrated,content/newsletters/2018-10.md
+595,IAPR TC11 Newsletter 2018 11,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_11,/newsletters/2018-11/,migrated,content/newsletters/2018-11.md
+597,IAPR TC11 Newsletter 2018 12,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_12,/newsletters/2018-12/,migrated,content/newsletters/2018-12.md
+572,IAPR TC11 Newsletter 2018 3,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_3,/newsletters/2018-03/,migrated,content/newsletters/2018-03.md
+574,IAPR TC11 Newsletter 2018 5,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_5,/newsletters/2018-05/,migrated,content/newsletters/2018-05.md
+576,IAPR TC11 Newsletter 2018 6,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_6,/newsletters/2018-06/,migrated,content/newsletters/2018-06.md
+578,IAPR TC11 Newsletter 2018 7,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_7,/newsletters/2018-07/,migrated,content/newsletters/2018-07.md
+585,IAPR TC11 Newsletter 2018 8,/mediawiki/index.php/IAPR_TC11_Newsletter_2018_8,/newsletters/2018-08/,migrated,content/newsletters/2018-08.md
+600,IAPR TC11 Newsletter 2019 01,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_01,/newsletters/2019-01/,"duplicate, redirected",
+602,IAPR TC11 Newsletter 2019 01b,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_01b,/newsletters/2019-01/,migrated,content/newsletters/2019-01.md
+604,IAPR TC11 Newsletter 2019 02,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_02,/newsletters/2019-02/,migrated,content/newsletters/2019-02.md
+606,IAPR TC11 Newsletter 2019 03,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_03,/newsletters/2019-03/,migrated,content/newsletters/2019-03.md
+608,IAPR TC11 Newsletter 2019 04,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_04,/newsletters/2019-04/,migrated,content/newsletters/2019-04.md
+609,IAPR TC11 Newsletter 2019 05,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_05,/newsletters/2019-05/,migrated,content/newsletters/2019-05.md
+611,IAPR TC11 Newsletter 2019 06,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_06,/newsletters/2019-06/,migrated,content/newsletters/2019-06.md
+613,IAPR TC11 Newsletter 2019 07,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_07,/newsletters/2019-07/,migrated,content/newsletters/2019-07.md
+615,IAPR TC11 Newsletter 2019 08,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_08,/newsletters/2019-08/,migrated,content/newsletters/2019-08.md
+617,IAPR TC11 Newsletter 2019 09,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_09,/newsletters/2019-09/,migrated,content/newsletters/2019-09.md
+619,IAPR TC11 Newsletter 2019 11,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_11,/newsletters/2019-11/,migrated,content/newsletters/2019-11.md
+621,IAPR TC11 Newsletter 2019 12,/mediawiki/index.php/IAPR_TC11_Newsletter_2019_12,/newsletters/2019-12/,migrated,content/newsletters/2019-12.md
+623,IAPR TC11 Newsletter 2020 01,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_01,/newsletters/2020-01/,migrated,content/newsletters/2020-01.md
+625,IAPR TC11 Newsletter 2020 02,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_02,/newsletters/2020-02/,migrated,content/newsletters/2020-02.md
+628,IAPR TC11 Newsletter 2020 04,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_04,/newsletters/2020-04/,migrated,content/newsletters/2020-04.md
+630,IAPR TC11 Newsletter 2020 05,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_05,/newsletters/2020-05/,migrated,content/newsletters/2020-05.md
+632,IAPR TC11 Newsletter 2020 06,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_06,/newsletters/2020-06/,migrated,content/newsletters/2020-06.md
+634,IAPR TC11 Newsletter 2020 07,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_07,/newsletters/2020-07/,migrated,content/newsletters/2020-07.md
+637,IAPR TC11 Newsletter 2020 09,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_09,/newsletters/2020-09/,migrated,content/newsletters/2020-09.md
+638,IAPR TC11 Newsletter 2020 10,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_10,/newsletters/2020-10/,migrated,content/newsletters/2020-10.md
+641,IAPR TC11 Newsletter 2020 11,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_11,/newsletters/2020-11/,migrated,content/newsletters/2020-11.md
+643,IAPR TC11 Newsletter 2020 12,/mediawiki/index.php/IAPR_TC11_Newsletter_2020_12,/newsletters/2020-12/,migrated,content/newsletters/2020-12.md
+646,IAPR TC11 Newsletter 2021 03,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_03,/newsletters/2021-03/,migrated,content/newsletters/2021-03.md
+648,IAPR TC11 Newsletter 2021 04,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_04,/newsletters/2021-04/,migrated,content/newsletters/2021-04.md
+650,IAPR TC11 Newsletter 2021 05,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_05,/newsletters/2021-05/,migrated,content/newsletters/2021-05.md
+652,IAPR TC11 Newsletter 2021 06,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_06,/newsletters/2021-06/,migrated,content/newsletters/2021-06.md
+654,IAPR TC11 Newsletter 2021 07,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_07,/newsletters/2021-07/,migrated,content/newsletters/2021-07.md
+656,IAPR TC11 Newsletter 2021 08,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_08,/newsletters/2021-08/,migrated,content/newsletters/2021-08.md
+658,IAPR TC11 Newsletter 2021 09,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_09,/newsletters/2021-09/,migrated,content/newsletters/2021-09.md
+660,IAPR TC11 Newsletter 2021 10,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_10,/newsletters/2021-10/,migrated,content/newsletters/2021-10.md
+662,IAPR TC11 Newsletter 2021 11,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_11,/newsletters/2021-11/,migrated,content/newsletters/2021-11.md
+664,IAPR TC11 Newsletter 2021 12,/mediawiki/index.php/IAPR_TC11_Newsletter_2021_12,/newsletters/2021-12/,migrated,content/newsletters/2021-12.md
+667,IAPR TC11 Newsletter 2022 01,/mediawiki/index.php/IAPR_TC11_Newsletter_2022_01,/newsletters/2022-01/,migrated,content/newsletters/2022-01.md
+669,IAPR TC11 Newsletter 2022 03,/mediawiki/index.php/IAPR_TC11_Newsletter_2022_03,/newsletters/2022-03/,migrated,content/newsletters/2022-03.md
+671,IAPR TC11 Newsletter 2022 05,/mediawiki/index.php/IAPR_TC11_Newsletter_2022_05,/newsletters/2022-05/,migrated,content/newsletters/2022-05.md
+673,IAPR TC11 Newsletter 2022 06,/mediawiki/index.php/IAPR_TC11_Newsletter_2022_06,/newsletters/2022-06/,migrated,content/newsletters/2022-06.md
+675,IAPR TC11 Newsletter 2022 07,/mediawiki/index.php/IAPR_TC11_Newsletter_2022_07,/newsletters/2022-07/,migrated,content/newsletters/2022-07.md
+678,IAPR TC11 Newsletter 2022 09,/mediawiki/index.php/IAPR_TC11_Newsletter_2022_09,/newsletters/2022-09/,migrated,content/newsletters/2022-09.md
+680,IAPR TC11 Newsletter 2022 10,/mediawiki/index.php/IAPR_TC11_Newsletter_2022_10,/newsletters/2022-10/,migrated,content/newsletters/2022-10.md
+682,IAPR TC11 Newsletter 2022 11,/mediawiki/index.php/IAPR_TC11_Newsletter_2022_11,/newsletters/2022-11/,migrated,content/newsletters/2022-11.md
+683,IAPR TC11 Newsletter 2022 12,/mediawiki/index.php/IAPR_TC11_Newsletter_2022_12,/newsletters/2022-12/,migrated,content/newsletters/2022-12.md
+685,IAPR TC11 Newsletter 2023 01,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_01,/newsletters/2023-01/,migrated,content/newsletters/2023-01.md
+687,IAPR TC11 Newsletter 2023 02,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_02,/newsletters/2023-02/,migrated,content/newsletters/2023-02.md
+690,IAPR TC11 Newsletter 2023 03,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_03,/newsletters/2023-03/,migrated,content/newsletters/2023-03.md
+693,IAPR TC11 Newsletter 2023 04,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_04,/newsletters/2023-04/,migrated,content/newsletters/2023-04.md
+694,IAPR TC11 Newsletter 2023 05,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_05,/newsletters/2023-05/,migrated,content/newsletters/2023-05.md
+697,IAPR TC11 Newsletter 2023 06,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_06,/newsletters/2023-06/,migrated,content/newsletters/2023-06.md
+699,IAPR TC11 Newsletter 2023 07,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_07,/newsletters/2023-07/,migrated,content/newsletters/2023-07.md
+701,IAPR TC11 Newsletter 2023 08,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_08,/newsletters/2023-08/,migrated,content/newsletters/2023-08.md
+705,IAPR TC11 Newsletter 2023 09,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_09,/newsletters/2023-09/,migrated,content/newsletters/2023-09.md
+707,IAPR TC11 Newsletter 2023 10,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_10,/newsletters/2023-10/,migrated,content/newsletters/2023-10.md
+710,IAPR TC11 Newsletter 2023 11,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_11,/newsletters/2023-11/,migrated,content/newsletters/2023-11.md
+712,IAPR TC11 Newsletter 2023 12,/mediawiki/index.php/IAPR_TC11_Newsletter_2023_12,/newsletters/2023-12/,migrated,content/newsletters/2023-12.md
+714,IAPR TC11 Newsletter 2024 01,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_01,/newsletters/2024-01/,migrated,content/newsletters/2024-01.md
+716,IAPR TC11 Newsletter 2024 02,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_02,/newsletters/2024-02/,migrated,content/newsletters/2024-02.md
+718,IAPR TC11 Newsletter 2024 03,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_03,/newsletters/2024-03/,migrated,content/newsletters/2024-03.md
+720,IAPR TC11 Newsletter 2024 04,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_04,/newsletters/2024-04/,migrated,content/newsletters/2024-04.md
+722,IAPR TC11 Newsletter 2024 05,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_05,/newsletters/2024-05/,migrated,content/newsletters/2024-05.md
+726,IAPR TC11 Newsletter 2024 06,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_06,/newsletters/2024-06/,migrated,content/newsletters/2024-06.md
+728,IAPR TC11 Newsletter 2024 07,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_07,/newsletters/2024-07/,migrated,content/newsletters/2024-07.md
+730,IAPR TC11 Newsletter 2024 08,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_08,/newsletters/2024-08/,migrated,content/newsletters/2024-08.md
+733,IAPR TC11 Newsletter 2024 09,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_09,/newsletters/2024-09/,migrated,content/newsletters/2024-09.md
+735,IAPR TC11 Newsletter 2024 10,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_10,/newsletters/2024-10/,migrated,content/newsletters/2024-10.md
+738,IAPR TC11 Newsletter 2024 11,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_11,/newsletters/2024-11/,migrated,content/newsletters/2024-11.md
+741,IAPR TC11 Newsletter 2024 12,/mediawiki/index.php/IAPR_TC11_Newsletter_2024_12,/newsletters/2024-12/,migrated,content/newsletters/2024-12.md
+743,IAPR TC11 Newsletter 2025 01,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_01,/newsletters/2025-01/,migrated,content/newsletters/2025-01.md
+745,IAPR TC11 Newsletter 2025 02,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_02,/newsletters/2025-02/,migrated,content/newsletters/2025-02.md
+747,IAPR TC11 Newsletter 2025 03,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_03,/newsletters/2025-03/,migrated,content/newsletters/2025-03.md
+749,IAPR TC11 Newsletter 2025 04,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_04,/newsletters/2025-04/,migrated,content/newsletters/2025-04.md
+751,IAPR TC11 Newsletter 2025 05,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_05,/newsletters/2025-05/,migrated,content/newsletters/2025-05.md
+753,IAPR TC11 Newsletter 2025 07,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_07,/newsletters/2025-07/,migrated,content/newsletters/2025-07.md
+755,IAPR TC11 Newsletter 2025 08,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_08,/newsletters/2025-08/,migrated,content/newsletters/2025-08.md
+758,IAPR TC11 Newsletter 2025 09,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_09,/newsletters/2025-09/,migrated,content/newsletters/2025-09.md
+760,IAPR TC11 Newsletter 2025 10,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_10,/newsletters/2025-10/,migrated,content/newsletters/2025-10.md
+762,IAPR TC11 Newsletter 2025 11,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_11,/newsletters/2025-11/,migrated,content/newsletters/2025-11.md
+765,IAPR TC11 Newsletter 2025 12,/mediawiki/index.php/IAPR_TC11_Newsletter_2025_12,/newsletters/2025-12/,migrated,content/newsletters/2025-12.md
+767,IAPR TC11 Newsletter 2026 01,/mediawiki/index.php/IAPR_TC11_Newsletter_2026_01,/newsletters/2026-01/,migrated,content/newsletters/2026-01.md
+769,IAPR TC11 Newsletter 2026 02,/mediawiki/index.php/IAPR_TC11_Newsletter_2026_02,/newsletters/2026-02/,migrated,content/newsletters/2026-02.md
+771,IAPR TC11 Newsletter 2026 03,/mediawiki/index.php/IAPR_TC11_Newsletter_2026_03,/newsletters/2026-03/,migrated,content/newsletters/2026-03.md
+773,IAPR TC11 Newsletter 2026 04,/mediawiki/index.php/IAPR_TC11_Newsletter_2026_04,/newsletters/2026-04/,migrated,content/newsletters/2026-04.md
+775,IAPR TC11 Newsletter 2026 07,/mediawiki/index.php/IAPR_TC11_Newsletter_2026_07,/newsletters/2026-07/,migrated,content/newsletters/2026-07.md
+777,IAPR TC11 Newsletter 2026 08,/mediawiki/index.php/IAPR_TC11_Newsletter_2026_08,/newsletters/2026-08/,migrated,content/newsletters/2026-08.md
+780,IAPR TC11 Newsletter 2026 09,/mediawiki/index.php/IAPR_TC11_Newsletter_2026_09,/newsletters/2026-09/,migrated,content/newsletters/2026-09.md
+529,IAPR-TC11: Newsletter 2017 03,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017_03,/newsletters/2017-03/,migrated,content/newsletters/2017-03.md
+530,IAPR-TC11: Newsletter 2017/03,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017/03,/newsletters/2017-03/,"duplicate, redirected",
+533,IAPR-TC11: Newsletter 2017/05,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017/05,/newsletters/2017-05/,migrated,content/newsletters/2017-05.md
+536,IAPR-TC11: Newsletter 2017/06,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017/06,/newsletters/2017-06/,migrated,content/newsletters/2017-06.md
+543,IAPR-TC11: Newsletter 2017/07,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017/07,/newsletters/2017-07/,migrated,content/newsletters/2017-07.md
+546,IAPR-TC11: Newsletter 2017/08,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017/08,/newsletters/2017-08/,migrated,content/newsletters/2017-08.md
+551,IAPR-TC11: Newsletter 2017/09,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017/09,/newsletters/2017-09/,migrated,content/newsletters/2017-09.md
+555,IAPR-TC11: Newsletter 2017/10,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017/10,/newsletters/2017-10/,migrated,content/newsletters/2017-10.md
+557,IAPR-TC11: Newsletter 2017/11,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017/11,/newsletters/2017-11/,migrated,content/newsletters/2017-11.md
+559,IAPR-TC11: Newsletter 2017/12,/mediawiki/index.php/IAPR-TC11:_Newsletter_2017/12,/newsletters/2017-12/,migrated,content/newsletters/2017-12.md
+549,IAPR-TC11: Newsletter 2018/09,/mediawiki/index.php/IAPR-TC11:_Newsletter_2018/09,/newsletters/2017-09/,"duplicate, redirected",
+562,IAPR-TC11: Newsletter 2018/1,/mediawiki/index.php/IAPR-TC11:_Newsletter_2018/1,/newsletters/2018-01/,"duplicate, redirected",
+569,IAPR-TC11: Newsletter 2018/2,/mediawiki/index.php/IAPR-TC11:_Newsletter_2018/2,/newsletters/2018-02/,migrated,content/newsletters/2018-02.md
+10,IAPR-TC11:Reading Systems,/mediawiki/index.php/IAPR-TC11:Reading_Systems,/,"duplicate, redirected",
+320,IAPR-TC11:What's New?,/mediawiki/index.php/IAPR-TC11:What's_New?,/newsletters/,"duplicate, redirected",
+258,IBN SINA: A database for research on processing and understanding of Arabic manuscripts images,/mediawiki/index.php/IBN_SINA:_A_database_for_research_on_processing_and_understanding_of_Arabic_manuscripts_images,/datasets/ibn-sina/,migrated,content/datasets/ibn-sina.md
+328,ICDAR 2003 Robust Reading Competitions,/mediawiki/index.php/ICDAR_2003_Robust_Reading_Competitions,/datasets/icdar-2003-robust-reading/,migrated,content/datasets/icdar-2003-robust-reading.md
+324,ICDAR 2005 Robust Reading Competitions,/mediawiki/index.php/ICDAR_2005_Robust_Reading_Competitions,/datasets/icdar-2005-robust-reading/,migrated,content/datasets/icdar-2005-robust-reading.md
+383,ICDAR 2009 Signature Verification Competition (SigComp2009),/mediawiki/index.php/ICDAR_2009_Signature_Verification_Competition_(SigComp2009),/datasets/sigcomp-2009/,migrated,content/datasets/sigcomp-2009.md
+386,ICDAR 2011 Signature Verification Competition (SigComp2009),/mediawiki/index.php/ICDAR_2011_Signature_Verification_Competition_(SigComp2009),/datasets/sigcomp-2011/,"duplicate, redirected",
+385,ICDAR 2011 Signature Verification Competition (SigComp2011),/mediawiki/index.php/ICDAR_2011_Signature_Verification_Competition_(SigComp2011),/datasets/sigcomp-2011/,migrated,content/datasets/sigcomp-2011.md
+92,ICDAR2003 Award Ceremony,/mediawiki/index.php/ICDAR2003_Award_Ceremony,/events/archive/icdar2003-award-ceremony/,migrated,content/events/archive/icdar2003-award-ceremony.md
+102,ICDAR2003 Photos,/mediawiki/index.php/ICDAR2003_Photos,/events/archive/icdar2003-photos/,migrated,content/events/archive/icdar2003-photos.md
+344,ICDAR2011 Doctoral Consortium,/mediawiki/index.php/ICDAR2011_Doctoral_Consortium,/events/archive/icdar2011-doctoral-consortium/,migrated,content/events/archive/icdar2011-doctoral-consortium.md
+492,ICDAR2015 TC10-11 Joint Meeting,/mediawiki/index.php/ICDAR2015_TC10-11_Joint_Meeting,/events/archive/icdar2015-tc10-tc11-joint-meeting/,migrated,content/events/archive/icdar2015-tc10-tc11-joint-meeting.md
+522,ICDAR2021 Hosting,/mediawiki/index.php/ICDAR2021_Hosting,/events/archive/icdar2021-call-for-hosting/,"duplicate, redirected",
+399,ICFHR 2010 Signature Verification Competition (4NSigComp2010),/mediawiki/index.php/ICFHR_2010_Signature_Verification_Competition_(4NSigComp2010),/datasets/4nsigcomp-2010/,migrated,content/datasets/4nsigcomp-2010.md
+400,ICFHR 2012 Signature Verification Competition (4NSigComp2012),/mediawiki/index.php/ICFHR_2012_Signature_Verification_Competition_(4NSigComp2012),/datasets/4nsigcomp-2012/,migrated,content/datasets/4nsigcomp-2012.md
+514,Jan2017.html,/mediawiki/index.php/Jan2017.html,,not migrated,
+229,Journals,/mediawiki/index.php/Journals,/resources/,"duplicate, redirected",
+301,KAIST Scene Text Database,/mediawiki/index.php/KAIST_Scene_Text_Database,/datasets/kaist-scene-text/,migrated,content/datasets/kaist-scene-text.md
+302,"KAIST Scene Text Ground Truth (text location, segmantation and recognition)","/mediawiki/index.php/KAIST_Scene_Text_Ground_Truth_(text_location,_segmantation_and_recognition)",/datasets/kaist-scene-text-ground-truth/,migrated,content/datasets/kaist-scene-text-ground-truth.md
+348,Letter-block Recognition in Arabic,/mediawiki/index.php/Letter-block_Recognition_in_Arabic,/datasets/arabic-letter-block-recognition/,migrated,content/datasets/arabic-letter-block-recognition.md
+243,Logo,/mediawiki/index.php/Logo,/about/,"duplicate, redirected",
+435,LRDE Document Binarization Dataset (LRDE DBD),/mediawiki/index.php/LRDE_Document_Binarization_Dataset_(LRDE_DBD),/datasets/lrde-dbd/,migrated,content/datasets/lrde-dbd.md
+563,Media Newsletter 2018 01.txt,/mediawiki/index.php/Media_Newsletter_2018_01.txt,,not migrated,
+416,MSRA Text Detection 500 Database (MSRA-TD500),/mediawiki/index.php/MSRA_Text_Detection_500_Database_(MSRA-TD500),/datasets/msra-td500/,migrated,content/datasets/msra-td500.md
+352,NEOCR: Natural Environment OCR Dataset,/mediawiki/index.php/NEOCR:_Natural_Environment_OCR_Dataset,/datasets/neocr/,migrated,content/datasets/neocr.md
+516,Newsletter 2017 01 29,/mediawiki/index.php/Newsletter_2017_01_29,/newsletters/2017-01/,migrated,content/newsletters/2017-01.md
+40,Newsletter Archive,/mediawiki/index.php/Newsletter_Archive,/newsletters/,"duplicate, redirected",
+90,Newsletter Archive - Discussion on quality control & IAPR,/mediawiki/index.php/Newsletter_Archive_-_Discussion_on_quality_control_&_IAPR,/newsletters/opinion-corner-2010/,migrated,content/newsletters/opinion-corner-2010.md
+444,OCR Evaluation for LRDE DBD,/mediawiki/index.php/OCR_Evaluation_for_LRDE_DBD,/datasets/lrde-dbd-ocr-evaluation/,migrated,content/datasets/lrde-dbd-ocr-evaluation.md
+296,On-line Character Recognition of Devanagari,/mediawiki/index.php/On-line_Character_Recognition_of_Devanagari,/datasets/devanagari-online-recognition/,migrated,content/datasets/devanagari-online-recognition.md
+438,Persian Heritage Image Binarization Dataset (PHIBD 2012),/mediawiki/index.php/Persian_Heritage_Image_Binarization_Dataset_(PHIBD_2012),/datasets/phibd-2012/,migrated,content/datasets/phibd-2012.md
+232,Projects,/mediawiki/index.php/Projects,/resources/projects/,migrated,content/resources/projects.md
+39,Research Areas,/mediawiki/index.php/Research_Areas,/about/research-areas/,migrated,content/about/research-areas.md
+305,Scene Text Localisation in the KAIST Dataset,/mediawiki/index.php/Scene_Text_Localisation_in_the_KAIST_Dataset,/datasets/kaist-scene-text-localisation/,migrated,content/datasets/kaist-scene-text-localisation.md
+306,Scene Text Segmentation in the KAIST Dataset,/mediawiki/index.php/Scene_Text_Segmentation_in_the_KAIST_Dataset,/datasets/kaist-scene-text-segmentation/,migrated,content/datasets/kaist-scene-text-segmentation.md
+285,Search,/mediawiki/index.php/Search,,dropped,
+252,Software,/mediawiki/index.php/Software,/software/,migrated,content/software/_index.md
+41,Software - Algoval,/mediawiki/index.php/Software_-_Algoval,/software/algoval/,migrated,content/software/algoval.md
+21,Softwares,/mediawiki/index.php/Softwares,/software/,"duplicate, redirected",
+278,Table Ground Truth for the UW3 and UNLV datasets,/mediawiki/index.php/Table_Ground_Truth_for_the_UW3_and_UNLV_datasets,/datasets/uw3-unlv-table-ground-truth/,migrated,content/datasets/uw3-unlv-table-ground-truth.md
+4,TC11:About,/mediawiki/index.php/TC11:About,/about/,"duplicate, redirected",
+111,TC11:Activities,/mediawiki/index.php/TC11:Activities,/about/,"duplicate, redirected",
+115,TC11:Databases,/mediawiki/index.php/TC11:Databases,/datasets/,"duplicate, redirected",
+118,TC11:ICDAR2003 Award Ceremony,/mediawiki/index.php/TC11:ICDAR2003_Award_Ceremony,/events/archive/icdar2003-award-ceremony/,"duplicate, redirected",
+112,TC11:Newsletter Archive,/mediawiki/index.php/TC11:Newsletter_Archive,/newsletters/,"duplicate, redirected",
+116,TC11:Newsletter Archive - Discussion on quality control & IAPR,/mediawiki/index.php/TC11:Newsletter_Archive_-_Discussion_on_quality_control_&_IAPR,/newsletters/opinion-corner-2010/,"duplicate, redirected",
+119,TC11:Reading Systems,/mediawiki/index.php/TC11:Reading_Systems,/,"duplicate, redirected",
+113,TC11:Research Areas,/mediawiki/index.php/TC11:Research_Areas,/about/research-areas/,"duplicate, redirected",
+114,TC11:Software,/mediawiki/index.php/TC11:Software,/software/,"duplicate, redirected",
+117,TC11:Software Algoval,/mediawiki/index.php/TC11:Software_Algoval,/software/algoval/,"duplicate, redirected",
+100,TC11:Tmp,/mediawiki/index.php/TC11:Tmp,/events/archive/icdar2003-award-ceremony/,"duplicate, redirected",
+393,Test for ArticleComments,/mediawiki/index.php/Test_for_ArticleComments,,not migrated,
+392,Test for JSKitRating,/mediawiki/index.php/Test_for_JSKitRating,,not migrated,
+394,Test2,/mediawiki/index.php/Test2,,not migrated,
+271,Text and Non-Text Distinction in Online Handwritten Documents,/mediawiki/index.php/Text_and_Non-Text_Distinction_in_Online_Handwritten_Documents,/datasets/iamondo-text-non-text-distinction/,migrated,content/datasets/iamondo-text-non-text-distinction.md
+353,Text Recognition in Natural Scenes,/mediawiki/index.php/Text_Recognition_in_Natural_Scenes,/datasets/natural-scene-text-recognition/,migrated,content/datasets/natural-scene-text-recognition.md
+287,The DocLab Dataset for Evaluating Table Interpretation Methods,/mediawiki/index.php/The_DocLab_Dataset_for_Evaluating_Table_Interpretation_Methods,/datasets/doclab-tables/,migrated,content/datasets/doclab-tables.md
+375,The Street View House Numbers (SVHN) Dataset,/mediawiki/index.php/The_Street_View_House_Numbers_(SVHN)_Dataset,/datasets/svhn/,migrated,content/datasets/svhn.md
+409,The Street View Text Dataset,/mediawiki/index.php/The_Street_View_Text_Dataset,/datasets/street-view-text/,migrated,content/datasets/street-view-text.md
+288,Wang Notation for the DocLab Table Dataset,/mediawiki/index.php/Wang_Notation_for_the_DocLab_Table_Dataset,/datasets/doclab-wang-notation/,migrated,content/datasets/doclab-wang-notation.md
+451,Writer Identification and Word Spotting for the CVL Database,/mediawiki/index.php/Writer_Identification_and_Word_Spotting_for_the_CVL_Database,/datasets/cvl-writer-identification-word-spotting/,migrated,content/datasets/cvl-writer-identification-word-spotting.md

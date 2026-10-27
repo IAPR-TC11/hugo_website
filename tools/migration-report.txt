@@ -10,75 +10,74 @@
 == files (1)
    426 uploads copied to static/mediawiki/images/
 
-== converted (179)
-     22 resources/datasets/_index.md  <-  Datasets
+== converted (178)
+     22 datasets/_index.md  <-  Datasets
      33 events/archive/iwfhr-1.md  <-  First International Workshop on Frontiers in Handwriting Recognition (IWFHR-1)
      39 about/research-areas.md  <-  Research Areas
      40 newsletters/_index.md (pre-2017 list)  <-  Newsletter Archive
-     41 resources/software/algoval.md  <-  Software - Algoval
+     41 software/algoval.md  <-  Software - Algoval
      90 newsletters/opinion-corner-2010.md  <-  Newsletter Archive - Discussion on quality control & IAPR
      92 events/archive/icdar2003-award-ceremony.md  <-  ICDAR2003 Award Ceremony
     102 events/archive/icdar2003-photos.md  <-  ICDAR2003 Photos
     230 events/history.md  <-  Conferences
     232 resources/projects.md  <-  Projects
     233 resources/forums.md  <-  Forums
-    236 resources/datasets/legacy/das2010-special-session.md  <-  DAS2010 Special Session on Contributed Datasets
-    252 resources/software/_index.md  <-  Software
-    253 resources/datasets/legacy/harbin-institute-of-technology-opening-recognition-corpus-for-chinese-characters.md  <-  Harbin Institute of Technology Opening Recognition Corpus for Chinese Characters (HIT-OR3C)
-    254 resources/datasets/legacy/handwriting-recognition-for-chinese-characters.md  <-  Handwriting recognition for Chinese characters
-    258 resources/datasets/legacy/ibn-sina-a-database-for-research-on-processing-and-understanding-of-arabic-manus.md  <-  IBN SINA: A database for research on processing and understanding of Arabic manuscripts images
-    261 resources/datasets/legacy/character-discovery-in-the-sub-word-shapes.md  <-  Character discovery in the sub-word shapes
-    269 resources/datasets/legacy/iam-online-document-database-iamondo-database.md  <-  IAM Online Document Database (IAMonDo-database)
-    270 resources/datasets/legacy/iamondo-hierarchical-layout-and-full-transcription.md  <-  IAMonDo - Hierarchical Layout and Full Transcription
-    271 resources/datasets/legacy/text-and-non-text-distinction-in-online-handwritten-documents.md  <-  Text and Non-Text Distinction in Online Handwritten Documents
-    272 resources/datasets/legacy/hierarchical-layout-and-full-transcription.md  <-  Hierarchical Layout and Full Transcription
-    276 resources/datasets/legacy/chem-infty-dataset-a-ground-truthed-dataset-of-chemical-structure-images.md  <-  Chem-Infty Dataset: A ground-truthed dataset of Chemical Structure Images
-    277 resources/datasets/legacy/cheminfty-chemical-structure-gt.md  <-  ChemInfty - Chemical Structure GT
-    278 resources/datasets/legacy/table-ground-truth-for-the-uw3-and-unlv-datasets.md  <-  Table Ground Truth for the UW3 and UNLV datasets
-    281 resources/datasets/legacy/benchmarking-of-table-structure-recognition-algorithms.md  <-  Benchmarking of Table Structure Recognition Algorithms
-    287 resources/datasets/legacy/the-doclab-dataset-for-evaluating-table-interpretation-methods.md  <-  The DocLab Dataset for Evaluating Table Interpretation Methods
-    288 resources/datasets/legacy/wang-notation-for-the-doclab-table-dataset.md  <-  Wang Notation for the DocLab Table Dataset
-    289 resources/datasets/legacy/evaluating-web-table-interpretation-methods.md  <-  Evaluating Web-Table Interpretation Methods
-    295 resources/datasets/legacy/devanagari-character-dataset.md  <-  Devanagari Character Dataset
-    296 resources/datasets/legacy/on-line-character-recognition-of-devanagari.md  <-  On-line Character Recognition of Devanagari
-    297 resources/datasets/legacy/by-venue.md  <-  Datasets per Journal / Conference
-    301 resources/datasets/legacy/kaist-scene-text-database.md  <-  KAIST Scene Text Database
-    302 resources/datasets/legacy/kaist-scene-text-ground-truth-text-location-segmantation-and-recognition.md  <-  KAIST Scene Text Ground Truth (text location, segmantation and recognition)
-    305 resources/datasets/legacy/scene-text-localisation-in-the-kaist-dataset.md  <-  Scene Text Localisation in the KAIST Dataset
-    306 resources/datasets/legacy/scene-text-segmentation-in-the-kaist-dataset.md  <-  Scene Text Segmentation in the KAIST Dataset
-    307 resources/datasets/legacy/_index.md  <-  Datasets List
-    324 resources/datasets/legacy/icdar-2005-robust-reading-competitions.md  <-  ICDAR 2005 Robust Reading Competitions
-    328 resources/datasets/legacy/icdar-2003-robust-reading-competitions.md  <-  ICDAR 2003 Robust Reading Competitions
-    333 resources/datasets/legacy/braille-dataset-shiraz-university.md  <-  Braille Dataset - Shiraz University
+    236 datasets/das2010-special-session.md  <-  DAS2010 Special Session on Contributed Datasets
+    252 software/_index.md  <-  Software
+    253 datasets/hit-or3c.md  <-  Harbin Institute of Technology Opening Recognition Corpus for Chinese Characters (HIT-OR3C)
+    254 datasets/hit-or3c-handwriting-recognition.md  <-  Handwriting recognition for Chinese characters
+    258 datasets/ibn-sina.md  <-  IBN SINA: A database for research on processing and understanding of Arabic manuscripts images
+    261 datasets/subword-character-discovery.md  <-  Character discovery in the sub-word shapes
+    269 datasets/iamondo.md  <-  IAM Online Document Database (IAMonDo-database)
+    270 datasets/iamondo-layout-transcription.md  <-  IAMonDo - Hierarchical Layout and Full Transcription
+    271 datasets/iamondo-text-non-text-distinction.md  <-  Text and Non-Text Distinction in Online Handwritten Documents
+    276 datasets/cheminfty.md  <-  Chem-Infty Dataset: A ground-truthed dataset of Chemical Structure Images
+    277 datasets/cheminfty-ground-truth.md  <-  ChemInfty - Chemical Structure GT
+    278 datasets/uw3-unlv-table-ground-truth.md  <-  Table Ground Truth for the UW3 and UNLV datasets
+    281 datasets/table-structure-recognition-benchmark.md  <-  Benchmarking of Table Structure Recognition Algorithms
+    287 datasets/doclab-tables.md  <-  The DocLab Dataset for Evaluating Table Interpretation Methods
+    288 datasets/doclab-wang-notation.md  <-  Wang Notation for the DocLab Table Dataset
+    289 datasets/web-table-interpretation.md  <-  Evaluating Web-Table Interpretation Methods
+    295 datasets/devanagari-characters.md  <-  Devanagari Character Dataset
+    296 datasets/devanagari-online-recognition.md  <-  On-line Character Recognition of Devanagari
+    297 datasets/by-venue.md  <-  Datasets per Journal / Conference
+    301 datasets/kaist-scene-text.md  <-  KAIST Scene Text Database
+    302 datasets/kaist-scene-text-ground-truth.md  <-  KAIST Scene Text Ground Truth (text location, segmantation and recognition)
+    305 datasets/kaist-scene-text-localisation.md  <-  Scene Text Localisation in the KAIST Dataset
+    306 datasets/kaist-scene-text-segmentation.md  <-  Scene Text Segmentation in the KAIST Dataset
+    307 datasets/by-topic.md  <-  Datasets List
+    324 datasets/icdar-2005-robust-reading.md  <-  ICDAR 2005 Robust Reading Competitions
+    328 datasets/icdar-2003-robust-reading.md  <-  ICDAR 2003 Robust Reading Competitions
+    333 datasets/shiraz-braille.md  <-  Braille Dataset - Shiraz University
     337 events/archive/icdar2015-hosting-bids.md  <-  Bids to Host ICDAR2015
     344 events/archive/icdar2011-doctoral-consortium.md  <-  ICDAR2011 Doctoral Consortium
-    348 resources/datasets/legacy/letter-block-recognition-in-arabic.md  <-  Letter-block Recognition in Arabic
-    352 resources/datasets/legacy/neocr-natural-environment-ocr-dataset.md  <-  NEOCR: Natural Environment OCR Dataset
-    353 resources/datasets/legacy/text-recognition-in-natural-scenes.md  <-  Text Recognition in Natural Scenes
-    375 resources/datasets/legacy/the-street-view-house-numbers-svhn-dataset.md  <-  The Street View House Numbers (SVHN) Dataset
-    383 resources/datasets/legacy/icdar-2009-signature-verification-competition-sigcomp2009.md  <-  ICDAR 2009 Signature Verification Competition (SigComp2009)
-    385 resources/datasets/legacy/icdar-2011-signature-verification-competition-sigcomp2011.md  <-  ICDAR 2011 Signature Verification Competition (SigComp2011)
+    348 datasets/arabic-letter-block-recognition.md  <-  Letter-block Recognition in Arabic
+    352 datasets/neocr.md  <-  NEOCR: Natural Environment OCR Dataset
+    353 datasets/natural-scene-text-recognition.md  <-  Text Recognition in Natural Scenes
+    375 datasets/svhn.md  <-  The Street View House Numbers (SVHN) Dataset
+    383 datasets/sigcomp-2009.md  <-  ICDAR 2009 Signature Verification Competition (SigComp2009)
+    385 datasets/sigcomp-2011.md  <-  ICDAR 2011 Signature Verification Competition (SigComp2011)
     389 events/das-discussions/_index.md  <-  DAS-Discussion:Index
     390 events/das-discussions/information-extraction-2010.md  <-  DAS-Discussion:Information Extraction
     391 events/das-discussions/camera-based-dia.md  <-  DAS-Discussion:Camera-Based DIA
     396 events/das-discussions/datasets-and-benchmarks.md  <-  DAS-Discussion:Datasets and Benchmarks
-    399 resources/datasets/legacy/icfhr-2010-signature-verification-competition-4nsigcomp2010.md  <-  ICFHR 2010 Signature Verification Competition (4NSigComp2010)
-    400 resources/datasets/legacy/icfhr-2012-signature-verification-competition-4nsigcomp2012.md  <-  ICFHR 2012 Signature Verification Competition (4NSigComp2012)
-    409 resources/datasets/legacy/the-street-view-text-dataset.md  <-  The Street View Text Dataset
-    416 resources/datasets/legacy/msra-text-detection-500-database-msra-td500.md  <-  MSRA Text Detection 500 Database (MSRA-TD500)
-    418 resources/datasets/legacy/crohme-competition-on-recognition-of-online-handwritten-mathematical-expressions.md  <-  CROHME: Competition on Recognition of Online Handwritten Mathematical Expressions
-    435 resources/datasets/legacy/lrde-document-binarization-dataset-lrde-dbd.md  <-  LRDE Document Binarization Dataset (LRDE DBD)
-    436 resources/datasets/legacy/ground-truth-for-lrde-dbd-text-line-localization.md  <-  Ground Truth for LRDE DBD text line localization
-    438 resources/datasets/legacy/persian-heritage-image-binarization-dataset-phibd-2012.md  <-  Persian Heritage Image Binarization Dataset (PHIBD 2012)
-    440 resources/datasets/legacy/binarized-images-for-phibd-2012-dataset.md  <-  Binarized images for PHIBD 2012 dataset
-    441 resources/datasets/legacy/binarization-of-phibd-2012-dataset.md  <-  Binarization of PHIBD 2012 dataset
-    442 resources/datasets/legacy/ground-truth-for-lrde-dbd-binarization.md  <-  Ground Truth for LRDE DBD binarization
-    443 resources/datasets/legacy/document-binarization-evaluation-for-lrde-dbd.md  <-  Document Binarization Evaluation for LRDE DBD
-    444 resources/datasets/legacy/ocr-evaluation-for-lrde-dbd.md  <-  OCR Evaluation for LRDE DBD
-    445 resources/datasets/legacy/ground-truth-for-lrde-dbd-ocr.md  <-  Ground Truth for LRDE DBD OCR
-    449 resources/datasets/legacy/cvl-database.md  <-  CVL-Database
-    450 resources/datasets/legacy/bounding-boxes-ids-and-transcription-for-the-cvl-database.md  <-  Bounding Boxes, IDs, and Transcription for the CVL Database
-    451 resources/datasets/legacy/writer-identification-and-word-spotting-for-the-cvl-database.md  <-  Writer Identification and Word Spotting for the CVL Database
+    399 datasets/4nsigcomp-2010.md  <-  ICFHR 2010 Signature Verification Competition (4NSigComp2010)
+    400 datasets/4nsigcomp-2012.md  <-  ICFHR 2012 Signature Verification Competition (4NSigComp2012)
+    409 datasets/street-view-text.md  <-  The Street View Text Dataset
+    416 datasets/msra-td500.md  <-  MSRA Text Detection 500 Database (MSRA-TD500)
+    418 datasets/crohme.md  <-  CROHME: Competition on Recognition of Online Handwritten Mathematical Expressions
+    435 datasets/lrde-dbd.md  <-  LRDE Document Binarization Dataset (LRDE DBD)
+    436 datasets/lrde-dbd-text-line-ground-truth.md  <-  Ground Truth for LRDE DBD text line localization
+    438 datasets/phibd-2012.md  <-  Persian Heritage Image Binarization Dataset (PHIBD 2012)
+    440 datasets/phibd-2012-binarized-images.md  <-  Binarized images for PHIBD 2012 dataset
+    441 datasets/phibd-2012-binarization.md  <-  Binarization of PHIBD 2012 dataset
+    442 datasets/lrde-dbd-binarization-ground-truth.md  <-  Ground Truth for LRDE DBD binarization
+    443 datasets/lrde-dbd-binarization-evaluation.md  <-  Document Binarization Evaluation for LRDE DBD
+    444 datasets/lrde-dbd-ocr-evaluation.md  <-  OCR Evaluation for LRDE DBD
+    445 datasets/lrde-dbd-ocr-ground-truth.md  <-  Ground Truth for LRDE DBD OCR
+    449 datasets/cvl-database.md  <-  CVL-Database
+    450 datasets/cvl-database-ground-truth.md  <-  Bounding Boxes, IDs, and Transcription for the CVL Database
+    451 datasets/cvl-writer-identification-word-spotting.md  <-  Writer Identification and Word Spotting for the CVL Database
     471 events/das-discussions/datasets-benchmarks-competition-continuity.md  <-  DAS-Discussion:Datasets, Benchmarks, Competition, and Continuity of Research
     472 events/das-discussions/das-2024.md  <-  DAS-Discussion:DAS 2024
     473 events/das-discussions/information-extraction-2014.md  <-  DAS-Discussion:Information Extraction (2014)
@@ -191,7 +190,11 @@
     777 newsletters/2026-08.md  <-  IAPR TC11 Newsletter 2026 08
     780 newsletters/2026-09.md  <-  IAPR TC11 Newsletter 2026 09
 
-== skipped main-namespace pages (duplicate / redirect) (20)
+== wiki titles without a redirect (unsafe characters in URL) (2)
+   Newsletter Archive - Discussion on quality control & IAPR
+   TC11:Newsletter Archive - Discussion on quality control & IAPR
+
+== skipped main-namespace pages (duplicate / redirect) (21)
    10 IAPR-TC11:Reading Systems
    21 Softwares
    216 Databases
@@ -199,6 +202,7 @@
    243 Logo
    245 Datasets (old page)
    246 Datasets old
+   272 Hierarchical Layout and Full Transcription
    284 GoogleSearch
    285 Search
    320 IAPR-TC11:What's New?

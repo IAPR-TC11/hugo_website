@@ -64,23 +64,94 @@ PAGE_MAP = {
     472: ("events/das-discussions/das-2024.md", "DAS 2024"),
     473: ("events/das-discussions/information-extraction-2014.md", "Information Extraction (2014)"),
     502: ("events/das-discussions/systems-that-improve-with-use-2016.md", "Systems that Improve with Use (2016)"),
-    # Resources
-    22: ("resources/datasets/_index.md", "Datasets"),
-    307: ("resources/datasets/legacy/_index.md", "Legacy Dataset Archive"),
-    297: ("resources/datasets/legacy/by-venue.md", "Legacy Datasets by Journal / Conference"),
-    236: ("resources/datasets/legacy/das2010-special-session.md", "DAS 2010 Special Session on Contributed Datasets"),
-    252: ("resources/software/_index.md", "Software"),
-    41: ("resources/software/algoval.md", "Algoval"),
+    # Datasets and software are top-level sections (/datasets/, /software/): they are what people
+    # search for most. See docs/MIGRATION.md, "URL scheme", before changing any of these paths.
+    22: ("datasets/_index.md", "Datasets"),
+    307: ("datasets/by-topic.md", "Legacy Datasets by Topic"),
+    297: ("datasets/by-venue.md", "Legacy Datasets by Journal / Conference"),
+    236: ("datasets/das2010-special-session.md", "DAS 2010 Special Session on Contributed Datasets"),
+    252: ("software/_index.md", "Software"),
+    41: ("software/algoval.md", "Algoval"),
     232: ("resources/projects.md", "Projects"),
     233: ("resources/forums.md", "Forums"),
 }
 
-LEGACY_DATASETS = [
-    281, 441, 440, 450, 333, 418, 449, 261, 276, 277, 295, 443, 289, 445, 442,
-    436, 254, 253, 272, 269, 270, 258, 328, 324, 383, 385, 399, 400, 301, 302,
-    435, 348, 416, 352, 444, 296, 438, 305, 306, 353, 271, 287, 375, 409, 288,
-    451, 278,
-]
+# Legacy dataset pages: pageid -> (short URL slug, kind, title override or None).
+# Slugs are hand-picked from the dataset's own name/acronym, so they stay short and match what
+# people search for. kind is one of: dataset, competition, ground-truth, task.
+# Pages of kind dataset/competition get schema.org Dataset markup.
+DATASETS = {
+    253: ("hit-or3c", "dataset", None),
+    258: ("ibn-sina", "dataset", None),
+    269: ("iamondo", "dataset", None),
+    276: ("cheminfty", "dataset", None),
+    287: ("doclab-tables", "dataset", None),
+    295: ("devanagari-characters", "dataset", None),
+    301: ("kaist-scene-text", "dataset", None),
+    333: ("shiraz-braille", "dataset", None),
+    352: ("neocr", "dataset", None),
+    375: ("svhn", "dataset", None),
+    409: ("street-view-text", "dataset", None),
+    416: ("msra-td500", "dataset", None),
+    435: ("lrde-dbd", "dataset", None),
+    438: ("phibd-2012", "dataset", None),
+    449: ("cvl-database", "dataset", "CVL Database: Writer Retrieval, Writer Identification and Word Spotting"),
+    324: ("icdar-2005-robust-reading", "competition", None),
+    328: ("icdar-2003-robust-reading", "competition", None),
+    383: ("sigcomp-2009", "competition", None),
+    385: ("sigcomp-2011", "competition", None),
+    399: ("4nsigcomp-2010", "competition", None),
+    400: ("4nsigcomp-2012", "competition", None),
+    418: ("crohme", "competition", None),
+    270: ("iamondo-layout-transcription", "ground-truth", "IAMonDo: Hierarchical Layout and Full Transcription"),
+    277: ("cheminfty-ground-truth", "ground-truth", "ChemInfty: Chemical Structure Ground Truth"),
+    278: ("uw3-unlv-table-ground-truth", "ground-truth", None),
+    288: ("doclab-wang-notation", "ground-truth", None),
+    302: ("kaist-scene-text-ground-truth", "ground-truth",
+          "KAIST Scene Text Ground Truth (Text Location, Segmentation and Recognition)"),
+    436: ("lrde-dbd-text-line-ground-truth", "ground-truth", None),
+    440: ("phibd-2012-binarized-images", "ground-truth", None),
+    442: ("lrde-dbd-binarization-ground-truth", "ground-truth", None),
+    445: ("lrde-dbd-ocr-ground-truth", "ground-truth", None),
+    450: ("cvl-database-ground-truth", "ground-truth", None),
+    254: ("hit-or3c-handwriting-recognition", "task", "Chinese Handwriting Recognition (HIT-OR3C)"),
+    261: ("subword-character-discovery", "task", None),
+    271: ("iamondo-text-non-text-distinction", "task", None),
+    281: ("table-structure-recognition-benchmark", "task", None),
+    289: ("web-table-interpretation", "task", None),
+    296: ("devanagari-online-recognition", "task", None),
+    305: ("kaist-scene-text-localisation", "task", None),
+    306: ("kaist-scene-text-segmentation", "task", None),
+    348: ("arabic-letter-block-recognition", "task", None),
+    353: ("natural-scene-text-recognition", "task", None),
+    441: ("phibd-2012-binarization", "task", None),
+    443: ("lrde-dbd-binarization-evaluation", "task", None),
+    444: ("lrde-dbd-ocr-evaluation", "task", None),
+    451: ("cvl-writer-identification-word-spotting", "task", None),
+}
+
+# Hand-written meta descriptions for key pages where the first paragraph is a poor summary
+# (a notice, an image caption, "click here"...). Other pages get one generated from their text.
+DESCRIPTIONS = {
+    22: "How to share datasets with the document analysis community through IAPR TC11, and the archive "
+        "of datasets, ground truth and benchmark tasks from the TC11 wiki.",
+    307: "Legacy TC11 datasets for document analysis and recognition, by topic: scene text, machine-printed, "
+         "graphical, mixed-content and handwritten documents, plus software and tools.",
+    297: "Legacy TC11 datasets for document analysis and recognition, grouped by the journal or conference "
+         "where they first appeared.",
+    236: "Datasets contributed to the DAS 2010 special session, the start of the TC11 dataset repository.",
+    230: "History of ICDAR, ICFHR, IWFHR and DAS: past editions, winning bids to host them, and the guidelines "
+         "for organising and bidding.",
+    252: "Software for on-line and off-line handwriting recognition, OCR, pattern classification, information "
+         "retrieval, linguistic post-processing and benchmarking.",
+    39: "Research and engineering areas covered by IAPR TC11: document image processing, pen-based signal "
+        "processing, character and handwriting recognition, document analysis and understanding.",
+    389: "Reports of the discussion groups held at every DAS workshop (Document Analysis Systems) since 2010.",
+    481: "Guidelines for organising and bidding to host the IAPR TC10/TC11 Summer School on Document Analysis.",
+    418: "CROHME, the Competition on Recognition of Online Handwritten Mathematical Expressions: more than "
+         "10,000 handwritten expressions with ground truth.",
+    281: "Benchmark task for table spotting and table structure recognition on the UW3 and UNLV datasets.",
+}
 
 # Duplicates, redirects and old copies: links to these go to the canonical page.
 LINK_ALIASES = {
@@ -88,17 +159,13 @@ LINK_ALIASES = {
     320: "/newsletters/", 40: "/newsletters/", 112: "/newsletters/",
     216: 22, 115: 22, 245: 307, 246: 307, 21: 252, 114: 252, 113: 39,
     116: 90, 117: 41, 118: 92, 100: 92, 386: 385, 522: 523,
+    272: 270,  # "Hierarchical Layout and Full Transcription": identical copy of the IAMonDo page
     229: "/resources/", 284: None, 285: None,
 }
 
 NEWSLETTER_EXCLUDE = {40, 90, 563, 514}  # archive index, opinion page, raw txt dump, empty page
 ARCHIVE_PAGE = 40
 OLD_ISSUES_FROM_YEAR = 2016  # archive-page sections from this year down are kept as the "earlier issues" list
-
-
-def slugify(s):
-    s = re.sub(r"[^\w\s-]", "", s.lower().replace("&", "and"))
-    return re.sub(r"[\s_-]+", "-", s).strip("-")[:80]
 
 
 def fix_wiki_date(s):
@@ -138,6 +205,9 @@ page_file_pages = {pid: file_title_to_name.get(p["title"])
                    for pid, p in pages.items() if p["ns"] == 6}
 
 report = defaultdict(list)
+GENERATED = []  # content paths written by this run (saved to tools/generated-files.txt)
+GENERATED_LIST = ROOT / "tools" / "generated-files.txt"
+URL_MAP = ROOT / "docs" / "url-map.csv"
 
 
 def load(pid):
@@ -183,8 +253,26 @@ for key, cands in issue_groups.items():
     PAGE_MAP[cands[0][1]] = (f"newsletters/{key[0]}-{key[1]:02d}.md",
                              f"Newsletter, {MONTHS[key[1] - 1]} {key[0]}")
 
-for pid in LEGACY_DATASETS:
-    PAGE_MAP[pid] = (f"resources/datasets/legacy/{slugify(pages[pid]['title'])}.md", None)
+for pid, (slug, kind, title) in DATASETS.items():
+    PAGE_MAP[pid] = (f"datasets/{slug}.md", title)
+
+# Wiki titles that should redirect to each migrated page: its own title plus its duplicates.
+redirect_titles = defaultdict(list)
+
+
+def canonical_pid(pid):
+    seen = set()
+    while pid in LINK_ALIASES and isinstance(LINK_ALIASES[pid], int) and pid not in seen:
+        seen.add(pid)
+        pid = LINK_ALIASES[pid]
+    return pid
+
+
+for pid, p in pages.items():
+    if p["ns"] in (0, 4):
+        target = canonical_pid(pid)
+        if target in PAGE_MAP:
+            redirect_titles[target].append(p["title"])
 
 
 def url_for_path(path):
@@ -463,19 +551,99 @@ def convert(pid, extra_front=None, body_filter=None):
 
     old_title = pages[pid]["title"]
     front = {"title": title or old_title}
+    if pid in DATASETS:
+        front["kind"] = DATASETS[pid][1]
+        front["legacy"] = True
+    if path.startswith("newsletters/20"):
+        front["description"] = newsletter_description(body, extra_front["date"])
+    else:
+        desc = DESCRIPTIONS.get(pid) or page_description(body)
+        if desc:
+            front["description"] = desc
+    kw = page_keywords(body)
+    if kw:
+        front["keywords"] = kw
     front.update(meta)
     if extra_front:
         front.update(extra_front)
     front["wiki_title"] = old_title
-    alias = "/mediawiki/index.php/" + old_title.replace(" ", "_")
-    if re.fullmatch(r"[/A-Za-z0-9_\-.,():]+", alias):
-        front["aliases"] = [alias]
+    aliases = wiki_aliases(redirect_titles.get(pid, [old_title]))
+    if aliases:
+        front["aliases"] = aliases
 
     out = CONTENT / path
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text("---\n" + yaml.safe_dump(front, sort_keys=False, allow_unicode=True) + "---\n\n"
+    out.write_text("---\n" + yaml.safe_dump(front, sort_keys=False, allow_unicode=True, width=1000) + "---\n\n"
                    + to_markdown(body), encoding="utf-8")
+    GENERATED.append(path)
     report["converted"].append(f"{pid:4} {path}  <-  {old_title}")
+
+
+def wiki_aliases(titles):
+    """Old wiki URLs (/mediawiki/index.php/Title_With_Underscores) that redirect to this page.
+    A '/' in a title was a path separator in the old URLs too, so it becomes a sub-folder here.
+    Titles with characters whose URL encoding static hosting cannot match ('?', '&', ...) are skipped
+    and listed in the migration report."""
+    out = []
+    for t in sorted(set(titles)):
+        alias = "/mediawiki/index.php/" + t.replace(" ", "_")
+        if re.fullmatch(r"[/A-Za-z0-9_\-.,():']+", alias):
+            out.append(alias)
+        else:
+            report["wiki titles without a redirect (unsafe characters in URL)"].append(t)
+    return out
+
+
+def _plain(el):
+    return re.sub(r"\s+", " ", el.get_text(" ")).replace(" ,", ",").replace(" .", ".").strip()
+
+
+def _shorten(text, limit=155):
+    text = text.strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0].rstrip(",;:-–")
+    return cut + "…"
+
+
+def _section_text(body, heading):
+    for h in body.find_all(["h1", "h2", "h3", "h4"]):
+        if _plain(h).lower() == heading:
+            parts = []
+            for sib in h.find_next_siblings():
+                if sib.name in ("h1", "h2", "h3", "h4"):
+                    break
+                parts.append(_plain(sib))
+            return " ".join(p for p in parts if p)
+    return ""
+
+
+def page_description(body):
+    """Meta description: the page's 'Description' section if it has one, else its first real paragraph."""
+    text = _section_text(body, "description")
+    if len(text) < 40:
+        text = ""
+        for p in body.find_all("p"):
+            t = _plain(p)
+            if len(t) >= 60:
+                text = t
+                break
+    return _shorten(text) if text else None
+
+
+def page_keywords(body):
+    text = _section_text(body, "keywords")
+    if not text or len(text) > 300:
+        return None
+    return [k.strip(" .") for k in re.split(r"[,;]", text) if k.strip(" .")]
+
+
+def newsletter_description(body, date):
+    y, m = int(date[:4]), int(date[5:7])
+    topics = [_plain(h) for h in body.find_all("h2")]
+    topics = [t for t in topics if t and t.lower() not in ("message from the editor", "table of contents")]
+    lead = f"IAPR TC11 newsletter, {MONTHS[m - 1]} {y}"
+    return _shorten(lead + (": " + "; ".join(topics) if topics else "."))
 
 
 def strip_newsletter_header(body):
@@ -518,7 +686,7 @@ def build_newsletter_index():
     front = {
         "title": "Newsletters",
         "description": "The monthly TC11 newsletter: deadlines, calls for papers, events and community news.",
-        "aliases": ["/mediawiki/index.php/Newsletter_Archive"],
+        "aliases": ["/mediawiki/index.php/Newsletter_Archive", "/mediawiki/index.php/TC11:Newsletter_Archive"],
     }
     (CONTENT / "newsletters").mkdir(parents=True, exist_ok=True)
     (CONTENT / "newsletters" / "_index.md").write_text(
@@ -526,6 +694,7 @@ def build_newsletter_index():
         + "## Earlier issues (2000–2016) {#earlier}\n\n"
         + "Issues before 2017 were distributed as plain-text email and are kept in that form.\n\n"
         + to_markdown(keep), encoding="utf-8")
+    GENERATED.append("newsletters/_index.md")
     report["converted"].append(f"{ARCHIVE_PAGE:4} newsletters/_index.md (pre-2017 list)  <-  Newsletter Archive")
 
 
@@ -542,7 +711,44 @@ def copy_files():
     report["files"].append(f"{n} uploads copied to static/mediawiki/images/")
 
 
+def remove_previous_output():
+    """Delete what the previous run generated, so pages whose path changed leave no stale copy.
+    Hand-written pages are never in this list."""
+    if not GENERATED_LIST.exists():
+        return
+    for rel in GENERATED_LIST.read_text().split():
+        f = CONTENT / rel
+        if f.exists():
+            f.unlink()
+    for d in sorted(CONTENT.rglob("*"), reverse=True):
+        if d.is_dir() and not any(d.iterdir()):
+            d.rmdir()
+
+
+def write_url_map():
+    """docs/url-map.csv: every main-namespace wiki page, its old URL, and where it lives now."""
+    import csv
+    URL_MAP.parent.mkdir(parents=True, exist_ok=True)
+    with URL_MAP.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["pageid", "wiki_title", "old_url", "new_url", "status", "content_file"])
+        for pid, p in sorted(pages.items(), key=lambda kv: kv[1]["title"].lower()):
+            if p["ns"] not in (0, 4):
+                continue
+            old = "/mediawiki/index.php/" + p["title"].replace(" ", "_")
+            if pid in PAGE_MAP:
+                status, new, src = "migrated", url_for_page(pid), "content/" + PAGE_MAP[pid][0]
+            elif pid in LINK_ALIASES:
+                new = url_for_page(pid)
+                status = "duplicate, redirected" if new else "dropped"
+                src = ""
+            else:
+                status, new, src = "not migrated", "", ""
+            w.writerow([pid, p["title"], old, new or "", status, src])
+
+
 def main():
+    remove_previous_output()
     copy_files()
     for pid in sorted(PAGE_MAP):
         path = PAGE_MAP[pid][0]
@@ -560,6 +766,8 @@ def main():
         else:
             convert(pid)
     build_newsletter_index()
+    GENERATED_LIST.write_text("\n".join(sorted(GENERATED)) + "\n", encoding="utf-8")
+    write_url_map()
 
     content_ids = {pid for pid, p in pages.items() if p["ns"] == 0}
     for pid in sorted(content_ids - set(PAGE_MAP)):

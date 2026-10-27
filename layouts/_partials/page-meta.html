@@ -1,9 +1,9 @@
 {{/* Notices and dates shown under a page title */}}
-{{ if hasPrefix .RelPermalink "/resources/datasets/legacy/" }}
+{{ if .Params.legacy }}
   <p class="notice">
-    This page is part of the <a href="{{ "/resources/datasets/legacy/" | relURL }}">legacy dataset archive</a>
-    migrated from the old TC11 wiki and is no longer updated. Current datasets are hosted at
-    <a href="{{ site.Params.datasetsPortal }}">{{ strings.TrimPrefix "https://" site.Params.datasetsPortal }}</a>.
+    This page is part of the legacy dataset archive migrated from the old TC11 wiki and is no longer
+    updated. Current datasets are hosted on the
+    <a href="{{ site.Params.datasetsPortal }}">TC11 datasets portal</a>.
   </p>
 {{ end }}
 {{ if or .Params.created .Params.lastmod }}

@@ -4,6 +4,7 @@ description: 'The monthly TC11 newsletter: deadlines, calls for papers, events a
   community news.'
 aliases:
 - /mediawiki/index.php/Newsletter_Archive
+- /mediawiki/index.php/TC11:Newsletter_Archive
 ---
 
 ## Earlier issues (2000–2016) {#earlier}

@@ -1,0 +1,36 @@
+{{ define "main" }}
+<div class="wrap">
+  <article class="prose wide">
+    <h1>{{ .Title }}</h1>
+    {{ partial "page-meta.html" . }}
+    {{ .Content }}
+
+    <h2 id="archive">Legacy dataset archive</h2>
+    <p>
+      Pages migrated from the old TC11 wiki. They are no longer updated; current datasets are on the
+      <a href="{{ site.Params.datasetsPortal }}">TC11 datasets portal</a>. Browse them
+      <a href="{{ "/datasets/by-topic/" | relURL }}">by topic</a> or
+      <a href="{{ "/datasets/by-venue/" | relURL }}">by journal / conference</a>.
+    </p>
+    {{ $groups := slice
+      (dict "kind" "dataset" "title" "Datasets")
+      (dict "kind" "competition" "title" "Competitions")
+      (dict "kind" "ground-truth" "title" "Ground truth")
+      (dict "kind" "task" "title" "Benchmark tasks")
+    }}
+    {{ range $groups }}
+      {{ $group := . }}
+      {{ with where $.RegularPages "Params.kind" .kind }}
+        <h3 id="{{ $group.kind }}">{{ $group.title }}</h3>
+        <ul class="columns">
+          {{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+        </ul>
+      {{ end }}
+    {{ end }}
+    {{ with where (where .RegularPages "Params.kind" "==" nil) "RelPermalink" "not in" (slice "/datasets/by-topic/" "/datasets/by-venue/") }}
+      <h3 id="other">Other</h3>
+      <ul>{{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}</ul>
+    {{ end }}
+  </article>
+</div>
+{{ end }}

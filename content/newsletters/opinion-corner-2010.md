@@ -1,5 +1,6 @@
 ---
 title: 'Opinion Corner: Conference Quality Control (2010)'
+description: 'The abbreviation FFT in the title refers in this case, not to the useful Fast-Fourier Transform but to: Food For Thought. The upcoming conference season…'
 lastmod: '2010-04-17'
 wiki_title: Newsletter Archive - Discussion on quality control & IAPR
 ---
