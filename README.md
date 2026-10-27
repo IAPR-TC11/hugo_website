@@ -56,13 +56,13 @@ Give every new page a `description:` in its front matter. See [docs/SEO.md](docs
 
 ```sh
 brew install hugo      # once
-hugo server --baseURL http://localhost:1313/   # then open http://localhost:1313
+hugo server -M --baseURL http://localhost:1313/   # then open http://localhost:1313
 ```
 
-Passing `--baseURL` explicitly matters: the site rewrites every link to the configured address, and
-if the preview server ever falls back to the production address (it can after `hugo.toml` changes),
-the local preview loses its styles and its links point to the live site. If that happens, stop the
-server (Ctrl+C) and start it again.
+`-M` (`--renderToMemory`) matters: without it, this Hugo version serves the preview from the `public/`
+folder, so running `hugo` (a production build) or deleting `public/` while the preview is running
+breaks it. The preview then shows "Page Not Found", or loses its styles because its links point to
+the production address.
 
 ## Publishing
 
