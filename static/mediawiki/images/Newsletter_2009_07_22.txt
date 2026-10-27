@@ -1,0 +1,351 @@
+============================================================================
+
+IAPR TC11 Newsletter
+July 2009
+http://www.iapr-tc11.org
+
+============================================================================
+
+Message from the TC11 Chair and Vice Chair
+
+Invitation to Attend the Joint TC10/TC11 Meeting at ICDAR 2009
+
+Calls for Papers
+- Ninth International Workshop on Document Analysis Systems
+- 12th International Conference on Frontiers in Handwriting Recognition
+- 25th ACM Symposium on Applied Computing, Document Engineering Track
+
+Other Announcements
+- ICPR 2010 Call for Contests
+- ICDAR 1991 Proceedings Online
+
+Job Opportunities
+- Post-Doc and/or Visiting Researcher in Document Image Analysis
+
+============================================================================
+
+
+============================================================================
+
+Message from the TC11 Chair and Vice Chair
+
+Welcome to the July edition of our TC11 newsletter. Below you will find our
+standard reminders of upcoming Calls for Papers and other news of interest to
+the community. As always, please let us know about other events and
+developments that may be of interest to members of IAPR TC11.
+
+We look forward to seeing many of you at ICDAR 2013 in Barcelona next week, as
+well as at the workshops leading up to ICDAR. Please note that the Joint
+TC10/TC11 meeting will take place on Tuesday, July 28 from 13:30-14:30 in Room
+Llui's Vives II at the conference site. In addition to hearing reports from the
+leadership of TC10 and TC11, we will discuss and vote on a hosting proposal
+for ICDAR 2013. All members of TC11 are encouraged to attend this important
+meeting.
+
+With warm regards,
+
+Prof. Daniel Lopresti, IAPR-TC11 Chair
+lopresti@cse.lehigh.edu
+
+Prof. Koichi Kise, IAPR-TC11 Vice Chair
+kise@cs.osakafu-u.ac.jp
+
+Prof. Masa Iwamura, IAPR-TC11 Webmaster
+masa@cs.osakafu-u.ac.jp
+
+Dr. Dimos Karatzas, IAPR-TC11 Dataset Curator
+dimos@cvc.uab.es
+
+Prof. Gernot Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@tu-dortmund.de
+
+============================================================================
+
+
+============================================================================
+
+***** Invitation to Attend the Joint TC10/TC11 Meeting at ICDAR 2009 *****
+
+All members of IAPR TC11 are invited to attend the Joint TC10/TC11 Meeting
+which will take place on Tuesday, July 28 from 13:30-14:30 in Room Llui's Vives
+II at the ICDAR conference site. You may take your lunch and bring it into the
+room in order to attend the meeting. In addition to hearing reports from the
+leadership of TC10 and TC11, we will discuss and vote on a hosting proposal
+for ICDAR 2013.
+
+All members of TC11 are encouraged to attend this important meeting. Please
+refer to the onsite conference program for any last minute changes to the
+meeting time and location.
+
+============================================================================
+
+
+============================================================================
+
+***** CALL FOR PAPERS *****
+
+Ninth IAPR International Workshop on Document Analysis System (DAS)
+June 9-11, 2010, Cambridge, MA, USA
+
+The Ninth IAPR International Workshop on Document Analysis Systems will build
+on the tradition established by past DAS workshops held in Kaiserslautern,
+Germany (1994), Malvern, PA (1996), Nagano, Japan (1998), Rio de Janeiro,
+Brazil (2000), Princeton, NJ (2002), Florence, Italy (2004), Nelson, New
+Zealand (2006), and Nara, Japan (2008).
+
+DAS is a 100% participation, single-track workshop with guest speakers, oral,
+poster, and demo sessions, working group discussions, and a banquet. The
+workshop proceedings will be published by IEEE or ACM (TBD). After the
+workshop, selected papers will be chosen for a special followup issue of the
+International Journal on Document Analysis and Recognition (IJDAR).
+
+The topics of interest include, but are not limited to:
+* Working document image analysis (DIA) systems
+* Algorithms for graphics recognition
+* Analysis methods for historic documents
+* DIA for digital libraries
+* Camera-based document image analysis
+* Document analysis for the Internet
+* Methodologies for performance evaluation
+* Page layout analysis
+* Information extraction from document images
+* Multilingual document analysis
+* Document databases / retrieval systems
+* Forensic document analysis
+* Authoring, annotation, and presentation systems
+
+We solicit original and unpublished contributions. Full papers must be
+accompanied by an abstract summarizing the contribution the paper makes to the
+field. Maximum full paper length is 8 pages in two-column format. Accepted
+papers will be included in the official proceedings.
+
+Authors are also invited to submit short (poster) papers for less developed
+and/or late-breaking results and for demo presentations. Short papers should
+be at most 4 pages in the same format.
+
+Additional details can be found at
+http://cubs.buffalo.edu/DAS2010/
+
+IMPORTANT DATES (tentative)
+Full Paper Submission: December 1, 2009
+Short Paper Submission: January 1, 2010
+Notification of Acceptance: February 1, 2010
+Camera-Ready Papers Due: April 1, 2010
+
+============================================================================
+
+
+============================================================================
+
+***** CALL FOR PAPERS *****
+
+12th International Conference on Frontiers in Handwriting Recognition (ICFHR)
+November 16-18, 2010, Kolkata, India
+
+We are pleased to announce the 12th International Conference on Frontiers in
+Handwriting Recognition (ICFHR) to be held at Kolkata, the cultural capital of
+India. There had been ten successful International Workshops on Frontiers in
+Handwriting Recognition (IWFHR) since 1990 held around the world. ICFHR was
+first organized at Montreal, Canada in 2008 with its natural promotion from
+IWFHR. This conference provides a forum for researchers in on-line and off-
+line handwriting recognition, pen-based interface systems, historical
+manuscript analysis, writer identification and authentication etc. The
+program committee invites the submission of papers for consideration of
+presentation in the Conference. The authors of accepted papers will be
+invited to present their work in the form of oral presentations or posters.
+The language of all papers and presentations will be only English. All
+accepted papers will be published in the Conference proceedings and extended
+version of selected papers may be published in an International journal.
+
+The topics of interest include, but not limited to:
+
+* Handwriting Recognition Techniques
+* Preprocessing and Segmentation Techniques
+* Classifiers and their Combinations
+* Multiple Sources and Multiple Experts
+* Innovative Approaches in Handwriting Recognition
+* Soft Computing for Handwriting Processing and Understanding
+* Systems and Architectures
+* Error Reduction and Performance Enhancement
+* Writer Verification and Identification
+* Motor Models for Writing and Drawing
+* Human Reading Models and Psychological Aspects
+* Document and Image Retrieval Techniques
+* Handwritten Annotations in Documents
+* Forensic Studies and Security Issues
+* Multimedia Systems
+* Color Information Utilization
+* WWW Applications
+* PDA and Remote Applications
+
+Additional details can be found at
+http://www.isical.ac.in/~icfhr2010/index1.html
+
+IMPORTANT DATES
+Paper submission: February 15, 2010
+Acceptance notification: May 31, 2010
+Camera Ready paper due: June 23, 2010
+
+============================================================================
+
+
+============================================================================
+
+***** CALL FOR PAPERS *****
+
+25th ACM Symposium on Applied Computing
+Document Engineering Track
+22 -- 26 March 2010, Sierre, Switzerland
+
+For the past twenty-four years, the ACM Symposium on Applied Computing has
+been a primary gathering forum for applied computer scientists, computer
+engineers, software engineers, and application developers from around the
+world. SAC 2010 is sponsored by the ACM Special Interest Group on Applied
+Computing (SIGAPP), and is hosted by University of Applied Sciences, Western
+Switzerland (HES-SO) and Ecole Polytechnique fe'de'rale de Lausanne (EPFL),
+Switzerland.
+
+Document Engineering is the branch of computer science that investigates
+systems for documents in any form and in all media. Document engineering is
+concerned with principles, tools and processes that improve our ability to
+create, manage, store, compact, access and maintain documents. The fields of
+document recognition and retrieval have grown rapidly in recent years. This
+development has been fueled by the emergence of new application areas such as
+the World Wide Web (WWW), digital libraries, and video- and camera-based OCR.
+The use of OCR is spreading from high-volume, niche domains to more general
+tasks, including the processing of noisy "real-world" documents, photocopies,
+and faxes.
+
+Additional details can be found at
+http://www.telematica.ee.ufpe.br/sac2010/index.htm
+
+IMPORTANT DUE DATES
+08 Sep 2009: Paper submissions
+19 Oct 2009: Author notification
+02 Nov 2009: Camera-Ready Copy
+
+============================================================================
+
+
+============================================================================
+
+ICPR 2010 - Call for Contests
+http://www.icpr2010.org
+
+The ICPR 2010 Contest Chairs invite contest proposals for the 20th IAPR
+International Conference on Pattern Recognition (ICPR 2010) that will be
+held in Istanbul, Turkey during August 23-26, 2010.
+
+The ICPR 2010 contests will provide a setting where participants will
+have the opportunity to evaluate their algorithms using publicly
+available datasets and standard performance assessment methodologies,
+publish their results in the proceedings of an internationally acclaimed
+conference, and discuss technical topics in an atmosphere that fosters
+active exchange of ideas. Members from all segments of the pattern
+recognition community are invited to submit contest proposals for
+review.
+
+Each proposal will be assessed for its scientific content, proposed
+structure and overall relevance. Contest organizers will be responsible
+for the infrastructure of the contest (including provision of data and
+evaluation of results), inviting participants and ensuring their
+participation, and preparing an overview paper of the results.
+Furthermore, individual results of the contests can be presented at
+separate workshops at ICPR 2010 provided that these workshops do not
+divert papers from the main conference.
+
+Submission Requirements:
+
+Researchers interested in organizing a contest as part of the ICPR 2010
+Conference are kindly invited to send the following information to the
+Contest Chairs by *Friday, August 28* at the latest:
+
+* Names and contact information of organizers
+* Title of the contest
+* Short description of the contest explaining its necessity,
+potential, relevance and timeliness
+* Short description of the data and the performance evaluation
+methodology that will be used in the contest
+* Short biographies of the organizers depicting their expertise in
+the field of the contest
+* Expected number of participation in the proposed contest
+* Any special request concerning practical arrangements, such as
+infrastructure, equipment, connectivity, etc. (Contest Chairs
+cannot guarantee satisfaction of these requests)
+
+Important Dates:
+
+August 28, 2009 Deadline for submission of proposals
+September 28, 2009 Acceptance notification
+April 30, 2010 Deadline for the overview paper of the contest
+August 23, 2010 ICPR 2010 in Istanbul
+
+Contest Chairs:
+
+Asst. Prof. Selim Aksoy
+Department of Computer Engineering
+Bilkent University
+E-mail: saksoy AT cs.bilkent.edu.tr
+
+Assoc. Prof. Zehra Cataltepe
+Department of Computer Engineering
+Istanbul Technical University
+E-mail: cataltepe AT itu.edu.tr
+
+Dr. Devrim Unay
+Department of Electronics Engineering
+Sabanci University
+E-mail: unay AT sabanciuniv.edu
+
+============================================================================
+
+
+============================================================================
+
+ICDAR 1991, held in Saint-Malo, France, was the first meeting in what has
+become a long series of successful conferences and hence is of historic
+importance to the community. We are pleased to announce that the proceedings
+for ICDAR 1991 are now available online at the following URL:
+www.primaresearch.org/ICDAR1991
+
+Thanks to Apostolos Antonacopoulos for providing this resource.
+
+============================================================================
+
+
+============================================================================
+
+***** Job Opportunity *****
+
+Post-Doc and/or Visiting Researcher Positions Available
+
+Department of Computer Science and Engineering
+Lehigh University
+Bethlehem, PA 18015, USA
+
+We anticipate having one or more positions for post-docs and/or visiting
+researchers opening soon. We seek individuals with a demonstrated record of
+success in one or more areas of document image analysis, including layout
+analysis and offline handwriting recognition. These positions could start as
+soon as September 2009 and will extend through December 2010.
+
+Lehigh is a mid-sized private university located in a beautiful setting in the
+northeastern United States. We are less than two hours from New York and
+Philadelphia by car, and three hours from Washington, DC.
+
+For more information, please contact Professor Henry Baird
+(baird@cse.lehigh.edu) or Professor Dan Lopresti (lopresti@cse.lehigh.edu).
+
+============================================================================
+
+
+============================================================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================
+

@@ -1,0 +1,62 @@
+		         IAPR TC11 Newsletter
+		          September 20, 2006
+
+                   http://www.iapr-tc11.org
+
+
+Announcements
+=======================================================================
+- Call for Participation: IWFHR2006
+- Call for Papers: ICDAR2007
+- Open source release: Lipi Toolkit for handwriting recognition
+=======================================================================
+
+-----------------------------------------------------------------------
+
+		    Call For Participation
+		          IWFHR 2006
+10th International Workshop on Frontiers in Handwriting Recognition
+      	    October 23 -- 26, 2006
+		         La Baule, France
+
+http://www.irisa.fr/manifestations/2006/IWFHR/index.htm
+
+***Registration before September 23: Early registration fees***
+
+
+
+-------------------------------------------------------------------------
+
+		    Call For Papers
+		       ICDAR2007
+		 September 23 -- 26, 2007
+		     Curitiba, Brazil
+		     
+          Paper submission deadline: January 15, 2007
+	       http://www.icdar2007.org/index.html
+
+--------------------------------------------------------------------------
+
+
+		Open Source Release Announcement
+		          Lipi Toolkit
+
+HP Labs India is happy to announce the release into open source of Lipi
+Toolkit, a toolkit for building online handwriting recognition engines.
+Version 1.0 supports recognition of isolated online handwritten
+characters/shapes. More details and download instructions are available
+at http://www.hpl.hp.com/india/lipitk.
+
+---------------------------------------------------------------------------
+
+
+
+
+Dr. Jianying Hu, IAPR-TC11 Chair
+jyhu@us.ibm.com
+
+Dr. Apostolos Antonacopoulos, IAPR-TC11 Vice Chair
+A.Antonacopoulos@salford.ac.uk
+
+
+=

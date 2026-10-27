@@ -1,0 +1,77 @@
+BCC: kasturi@cse.psu.edu
+
+Date: Sat, 11 Nov 2000 14:35:48 +0000
+
+From: Lambert Schomaker 
+
+To: tc-11
+
+Subject: Newsletter TC11/2000#02
+
+
+
+Dear TC-11 community,
+
+
+
+(1) I would like to attract your attention to the following
+
+    site: http://hwr.nici.kun.nl/iapr/tc-11/software.html
+
+    which contains links to free source code related to our
+
+    work. If you have additions, I would be most happy to 
+
+    incorporate them.
+
+
+
+(2) Similarly, the following page gives an overview on our
+
+    field: http://hwr.nici.kun.nl/iapr/tc-11/research-areas.html
+
+    If you have comments on the content or organization of this 
+
+    page, please do not hesitate to contact me.
+
+
+
+(3) And now we come to the most important aspect of this email.
+
+    Upon receiving the TC-11 web site, I was happy to see that
+
+    under a previous reign, the TC-11 title was changed from:
+
+    "Applications in Text Processing", into
+
+    "Theories and Applications in Text Processing". In order to
+
+    consolidate this development formally, I would like to 
+
+    perform an opinion poll. Text, including the formal request
+
+    letter and voting buttons can be found here: 
+
+
+
+              http://hwr.nici.kun.nl/iapr/tc-11/poll/ (closed)
+
+                                                     (results)
+
+
+
+    The box will be open until Wednesday Nov. 15th, 19:00h GMT.
+
+
+
+Looking forward to your reactions,
+
+best regards,
+
+
+
+Lambert Schomaker
+
+Chairman of TC-11
+
+

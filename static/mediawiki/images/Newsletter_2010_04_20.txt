@@ -1,0 +1,151 @@
+============================================================================
+
+                       IAPR TC11 Newsletter
+                            April 2010
+                     http://www.iapr-tc11.org
+
+========== Contents ========================================================
+
+* Message from the Editor
+
+* Dates 'n' Deadlines
+  - BMVC 2010, April 30, 2010
+
+* IJDAR Contents Telegram (Volume 13 Number 1)
+
+* Call for Participation
+  - Additional competitions in conjunction with ICFHR 2010
+
+* Call for Contributions
+
+============================================================================
+
+
+========== Message from the Editor =========================================
+
+Welcome to the April edition of our TC11 newsletter. It is a pleasure for me
+to announce that the TC-11 web site has been thoroughly renovated - thanks to
+our Webmaster Masakazu Iwamura. See the new look for yourself at
+
+	http://www.iapr-tc11.org/
+
+and feel free to send us your comments and suggestions.
+
+This newsletter also brings to you a new type of content, namely the IJDAR
+Contents Telegram (kindly provided by Simone Mariani). It is intended as a
+brief notification about the contents of current IJDAR issues. As this is a
+new feature of our newsletter, please let me know whether you find this
+service useful.
+
+Furthermore, you will find below the deadlines for upcoming conferences
+and an announcement of additional competitions to be held in conjunction
+with ICFHR 2010 in Kolkata.
+
+Best regards,
+
+Gernot A. Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@udo.edu
+
+============================================================================
+
+
+========== Dates 'n' Deadlines =============================================
+
+Event/Location/Web:	Event Date:		Deadline (paper submission):
+----------------------------------------------------------------------------
+* BMVC 2010, Aberystwyth, UK	August 30-September 2	April 30, 2010
+  (http://bmvc10.dcs.aber.ac.uk)
+
+* DDR 2011, San Francisco	January 23-27		June 28, 2010
+  (http://www.cs.iit.edu/~drr2011/)
+
+* ICDAR 2011, Bejing		September 18-21		March 1, 2011
+  (http://www.icdar2011.org/)
+
+============================================================================
+
+
+========== IJDAR Contents Telegram =========================================
+
+Table of contents for International Journal on Document Analysis and Recognition (IJDAR)
+Volume 13 Number 1 (http://www.springerlink.com/content/m7531h7688jh)
+
+Historical document enhancement using LUT classification
+Authors    Tayo Obafemi-Ajayi, Gady Agam & Ophir Frieder
+DOI        10.1007/s10032-009-0099-3
+Page       1 - 17	
+
+Optical recognition of music symbols
+Authors    A. Rebelo, G. Capela & Jaime S. Cardoso
+DOI        10.1007/s10032-009-0100-1
+Page       19 - 31	
+
+Improving performance of HMM-based off-line signature verification systems through a multi-hypothesis approach
+Authors    Luana Batista, Eric Granger & Robert Sabourin
+DOI        10.1007/s10032-009-0101-0
+Page       33 - 47	
+
+Generation and use of handwritten CAPTCHAs
+Authors    A. Rusu, A. Thomas & V. Govindaraju
+DOI        10.1007/s10032-009-0102-z
+Page       49 - 64	
+
+A Bayesian network for combining descriptors: application to symbol recognition
+Authors    Sabine Barrat & Salvatore Tabbone
+DOI        10.1007/s10032-009-0103-y
+Page       65 - 75	
+
+============================================================================
+
+
+========== Call for Participation ==========================================
+
+                                 ICFHR 2010
+                               Kolkata, INDIA
+                            November 16-18, 2010
+                http://www.isical.ac.in/~icfhr2010/competitions.html
+
+Following 5 new competitions (in addition to the 3 competitions announced 
+earlier) have recently been declared in connection with the ICFHR 2010. 
+For details please visit the Competition Page of ICFHR 2010 website.
+
+1.  Quantitative Evaluation of Binarization Algorithms of Images of 
+Historical Documents with Bleeding Noise Competition
+
+2. Handwriting Segmentation Competition
+
+3. Handwritten Historical Document Recognition Competition
+
+4. On-Line Arabic Handwriting Recognition Competition
+
+5. H-DIBCO 2010 - Handwritten Document Image Binarization Competition
+
+Conference Secretariat
+ICFHR 2010
+
+============================================================================
+
+
+========== Call for Contributions ==========================================
+
+This newsletter needs your support in order to provide useful information
+to the TC11 community. Therefore, please contribute relevant news by sending
+a short notice to the newsletter editor Gernot A. Fink <Gernot.Fink@udo.edu>.
+
+Such news could be the obvious announcements of confereces and workshops,
+job opportunities, reports on past conferences, book reviews, or anything
+that might be of interest to a wider audience involved in the construction of
+reading systems.
+
+============================================================================
+
+
+========== Subscription Information ========================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To 
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================

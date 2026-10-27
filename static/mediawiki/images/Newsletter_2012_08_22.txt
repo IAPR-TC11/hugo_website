@@ -1,0 +1,229 @@
+============================================================================
+
+                       IAPR TC-11 Newsletter
+                           August 2012
+                     http://www.iapr-tc11.org
+
+========== Contents ========================================================
+
+* Message from the Editor
+
+* Dates 'n' Deadlines
+  - ICFHR 2016, [in a nice place], September 10, 2012 (proposal for hosting)
+  - ICDAR 2013, Washington, USA, February 1, 2013
+
+* Call for Hosting Proposals:
+  - Int. Conf. on Frontiers in Handwriting Recognition (ICFHR) 2016
+
+* Call for Participation:
+  - Workshop "Historical Documents in the Digital Age", October 25-26,
+	University of Rouen
+
+* Call for Contributions
+
+============================================================================
+
+
+========== Message from the Editor =========================================
+
+Welcome to the August edition of our TC-11 newsletter. With this edition
+I would like to draw your attention to the call for submitting proposals
+for hosting ICFHR 2016, one of the major events organized by the TC-11
+community. As you may know, the decision about bids for hosting ICFHR 2016
+will be taken by a vote of the attendants of ICFHR 2012 during a special
+session.  Therefore, if you are interested in organizing ICFHR in four years
+from now, please submit your proposal and prepare a nice presentation for
+convincing the TC-11 community gathering in Bari in September.
+Furthermore, you will find below a Call for Participation for a workshop
+on "Historical Documents in the Digital Age" that will be held at the
+University of Rouen in October.
+
+Looking forward to meeting you in Bari!
+
+Gernot A. Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@udo.edu
+
+============================================================================
+
+
+========== Dates 'n' Deadlines =============================================
+
+Event/Location/Web:		Event Date:	Deadline (paper submission):
+----------------------------------------------------------------------------
+* ICFHR 2014, [in a nice place]				September 10
+							(proposal for hosting)
+
+* ICDAR 2013, Washington, USA		August 25-28, 2013	February 1, 2013
+  (http://www.icdar2013.org/)
+
+	- Workshop proposals:					November 1, 2012
+	- Tutorial proposals:					November 1, 2012
+	- Competition proposals:				November 1, 2012
+
+* ACPR 2013, Okinawa, Japan		November 5-8, 2013	June 10, 2013
+  (http://www.am.sanken.osaka-u.ac.jp/ACPR2013/)
+
+============================================================================
+
+
+========== Call for Hosting Proposals: ICFHR 2016 ==========================
+
+Call for Hosting Proposals for ICFHR 2016
+-----------------------------------------
+
+Continuing a long tradition, the international research community plans
+to gather in Bari, Italy for the 13th International Conference on
+Frontiers in Handwriting Recognition on September 18-20, 2012
+(http://www.icfhr2012.uniba.it/). In keeping with the practice of
+the community, proposals are now being solicited for hosting ICFHR 2016,
+the 15th International Conference on Frontiers in Handwriting Recognition.
+
+ICFHR is the premier event for identifying, encouraging, and exchanging
+ideas in handwriting recognition research, as well as for promoting
+novel applications at the frontiers of this important field. The
+single-track conference brings together leading researchers and
+practitioners in on-line and off-line handwriting recognition. Formerly
+known as IWFHR, past meetings have been held around the world in
+Montreal, Chateau de Bonas, Taipei, Colchester, Taejon, Amsterdam,
+Niagara-on-the-Lake, Tokyo, La Baule, and Kolkata. The 14th International
+Conference on Frontiers in Handwriting Recognition, ICFHR 2014, is
+scheduled to be held in Crete, Greece.
+
+Individuals and groups who are interested in handwriting recognition
+research are invited to submit proposals for organizing and hosting
+ICFHR 2016. Because the next two conferences will be held at locations
+in Europe, proposals from Asia and the Americas are strongly encouraged.
+
+Proposals should be sent to:
+
+     Dan Lopresti, TC-11 Chair, lopresti@cse.lehigh.edu
+     Koichi Kise, TC-11 Vice Chair, kise@cs.osakafu-u.ac.jp
+
+The deadline for submitting written proposals is Monday, September 10.
+
+Feedback will be provided and selected proposers will be invited to make
+brief presentations to the community during a special session at ICFHR 2012
+in Bari. A vote by the members of the community in attendance will then be
+taken to determine the winning bid. The special session is scheduled in the
+main lecture room "Apulia" from 15.00 to 16.00 on September 19.
+The winning bid will be announced at the conference banquet later that 
+same evening.
+
+Questions concerning the proposal process can be addressed to
+Dan Lopresti and Koichi Kise.
+
+============================================================================
+
+
+========== Call for Participation: =========================================
+
+	Historical Documents in the Digital Age
+
+	25th-26th october 2012 - University of Rouen
+
+	http://hdda2012.sciencesconf.org/
+
+*******************************************************
+
+**Purpose
+
+The aim of the Workshop is to bring together those whose professional work
+involves the study of historical documents or who have a responsibility for
+increasing their accessibility, with technologists developing techniques to
+support the analysis and management of digital documents. The Workshop will
+encourage a greater understanding of how these two communities can work
+productively together and how crossing the traditional disciplinary boundaries
+can create opportunities for supporting better historical research while also
+increasing the general public 's awareness of their rich cultural heritage.
+
+This workshop should be interesting for:
+       * Historians and others interested in sharing their experiences of
+	 document analysis with scientists developing computer-based tools to
+	 support such activities.
+       * Those who have a responsibility for preserving and managing historical
+	 documents and making them available both to specialists using them for
+	 research and detailed study, and the general public seeking to benefit
+	 from the rich cultural legacy embodied by such documents.
+       * Scientists and engineers developing advanced technologies in areas
+	 such as image processing, pattern recognition and digital media
+	 engineering relevant to document analysis.
+
+The workshop will provide an opportunity for a diverse range of researchers and
+other professionals, including end users, to share experiences and explore
+ideas at the crossroads of traditional disciplinary boundaries, otherwise
+barriers to rapid progress in improving the accessibility of documents which
+can contribute so fundamentally to an understanding of our cultural heritage.
+
+For each session of the workshop, we invited european specialists of the field
+to share their experience of the domain, as an opening for an open debate with
+all attendants. The workshop is opened to all, we only require those wishing to
+attend to freely register on the website starting September 15th in order to
+manage the logistical constraints of the venue. The languages of the workshop
+will be French and English, with simultaneous translation provided.
+
+
+**Themes
+
+Session 1: Libraries and archives in the Digital Age
+
+Session 2: Digital tools for  annotating and indexing
+
+Session 3: Digital paleography
+
+Session 4: ICT in Cultural Heritage
+
+Session 5: Digital Humanities: present and future
+
+
+**Invited speakers
+       * Mathieu Bonicel, BNF.
+       * Thierry Claerr, Ministe`re de la Culture.
+       * Ve'ronique Eglin, LIRIS.
+       * Oliver Hitchcock, VirtuaSENSE.
+       * Clive Izard, British Library.
+       * Franck Lebourgeois, LIRIS.
+       * Jean-Franc,ois Moufflet, Archives de France.
+       * Marc,al Rusin~ol, Centre de Visio' per Computador Barcelona
+       * Marc Smith, E'cole des Chartes.
+       * Dominique Stutzmann, IRHT
+       * Melissa Terras, University College London
+       * Clotilde Vaissaire-Agard, CF2ID
+       * Alison Wiggins, University of Glasgow.
+
+
+**Organizing committee
+
+The workshop is organized by the InterReg IVa DocExplore project
+(www.docexplore.eu), a collaboration between computer scientists, historians
+and archivists, on both sides of the Channel, to build a software suite. This
+suite is aimed at both historians and librarians, providing transcription and
+multimedia annotation functionalities, from which interactive books can be
+produced to reach a broader audience.
+
+
+============================================================================
+
+
+========== Call for Contributions ==========================================
+
+This newsletter needs your support in order to provide useful information
+to the TC11 community. Therefore, please contribute relevant news by sending
+a short notice to the newsletter editor Gernot A. Fink <Gernot.Fink@udo.edu>.
+
+Such news could be the obvious announcements of conferences and workshops,
+job opportunities, reports on past conferences, book reviews, or anything
+that might be of interest to a wider audience involved in the construction of
+reading systems.
+
+============================================================================
+
+
+========== Subscription Information ========================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To 
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================

@@ -1,0 +1,13 @@
+# Source backup of the old MediaWiki site (155 MB; kept locally, not versioned)
+TC11-offline/
+
+# Local tooling
+.venv/
+__pycache__/
+
+# Hugo build output
+public/
+resources/_gen/
+.hugo_build.lock
+
+.DS_Store

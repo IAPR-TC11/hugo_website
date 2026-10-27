@@ -1,0 +1,32 @@
+
+
+# IAPR TC-11 (Reading Systems) Newsletter 
+
+## August, 2018
+
+**Online, phone-friendly version:** [August 2018 Newsletter](<http://www.iapr-tc11.org/mediawiki/index.php?title=IAPR_TC11_Newsletter_2018_8)   
+**TC-11:** [TC-11 Homepage](http://www.iapr-tc11.org) &nbsp;&nbsp;  **Twitter:** [iapr_tc11](https://twitter.com/iapr_tc11)
+
+### TABLE OF CONTENTS
+
+- Message from the Editor 
+- Report: ICFHR 2018 (Niagara Falls, USA)
+- Report: The 2nd IAPR TC10/TC11 Summer School (La Rochelle, France; repost) 
+- Dates and Deadlines
+    - Deadlines
+    - Upcoming Conferences and Events
+- Calls for Papers
+    - ICDAR-IJDAR Journal Track (New for ICDAR 2019)
+      - Format
+      - Procedure and Deadlines
+      - Q&A
+    - CFP: International Workshop on Robust Reading (IWRR - repost)
+- IJDAR
+    - IJDAR: Latest Issue (Vol. 21, Issue 3)
+      - Special Issue on Deep Learning for Document Analysis and Recognition
+    - IJDAR Discount for IAPR Members (repost)
+- Datasets (repost)
+- Careers
+    - IRISA/INSA Rennes (France): Research Engineer/PostDoc Position (3 Years - repost)
+    - Student Industrial Internship Opportunities (IAPR - repost)
+

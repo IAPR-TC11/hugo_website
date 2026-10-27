@@ -1,0 +1,23 @@
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="{{ "/" | relURL }}">
+      <span class="brand-mark" aria-hidden="true">TC11</span>
+      <span class="brand-text">
+        <span class="brand-name">IAPR TC11</span>
+        <span class="brand-sub">{{ site.Params.subtitle }}</span>
+      </span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        {{ $current := . }}
+        {{ range site.Menus.main }}
+          {{ $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }}
+          {{ with .Page }}{{ if and (not $active) (hasPrefix $current.RelPermalink .RelPermalink) }}{{ $active = true }}{{ end }}{{ end }}
+          {{/* "Datasets" lives under Resources; don't light up both */}}
+          {{ if and $active (eq .Name "Resources") (hasPrefix $current.RelPermalink "/resources/datasets/") }}{{ $active = false }}{{ end }}
+          <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+  </div>
+</header>

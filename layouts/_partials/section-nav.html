@@ -1,0 +1,18 @@
+{{/* Sibling pages, for small sections only (large archives have their own index) */}}
+{{ $section := .CurrentSection }}
+{{ if .IsSection }}{{ $section = . }}{{ end }}
+{{ $pages := $section.RegularPages }}
+{{ $subs := $section.Sections }}
+{{ if and (not $section.IsHome) (le (len $pages) 15) (or $pages $subs) }}
+  <aside class="section-nav" aria-label="In this section">
+    <p class="section-nav-title"><a href="{{ $section.RelPermalink }}">{{ $section.LinkTitle }}</a></p>
+    <ul>
+      {{ range $pages.ByWeight }}
+        <li><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $.RelPermalink }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a></li>
+      {{ end }}
+      {{ range $subs.ByWeight }}
+        <li><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $.RelPermalink }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a></li>
+      {{ end }}
+    </ul>
+  </aside>
+{{ end }}

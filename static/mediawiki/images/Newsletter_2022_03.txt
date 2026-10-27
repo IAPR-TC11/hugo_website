@@ -1,0 +1,240 @@
+
+
+# IAPR TC-11 (Reading Systems) Newsletter 
+
+## March, 2022
+
+**Online, phone-friendly version:** [March 2022 Newsletter](http://www.iapr-tc11.org/mediawiki/index.php?title=IAPR_TC11_Newsletter_2022_03)   
+**TC-11:** [TC-11 Homepage](http://www.iapr-tc11.org) &nbsp;&nbsp;  **Twitter:** [iapr_tc11](https://twitter.com/iapr_tc11)
+
+### TABLE OF CONTENTS
+
+- Message from the Editor  
+- Dates and Deadlines
+    - Deadlines
+    - Upcoming Conferences and Events
+- Conferences
+    - Call for Papers: 20th Conference of the International Graphonomics Society (IGS 2021) *(extended deadline)*
+    - Call for Papers: ICFHR - IJDAR Special Edition *(extended deadline)*
+- Datasets
+    - TC11 Datasets Repository *(repost)*
+
+Message from the Editor
+=======================
+
+Dear TC11 members,
+
+Unfortunately, the ICDAR conference has been targeted by the predatory
+WASET publisher. The name of ICDAR has been used to promote a conference
+taking place in Jerusalem, Israel, in November 2022, with a paper
+submission deadline on March 15. **Please be aware that this is not a
+real ICDAR conference**. In fact, there is no ICDAR conference in 2022.
+The next real conferences are ICDAR 2023 in San José, USA, and ICDAR
+2024 in Athens, Greece (see section *Upcoming Conferences and Events* in
+the newsletter).
+
+Regarding upcoming deadlines, please note the extended deadline for
+submitting to the [ICFHR 2022 journal
+track](http://icfhr2022.org/call-for-journal.php) (March 15) and the
+final deadline extension for [IGS 2021]() (March 25).
+
+**Andreas Fischer, TC11 Communications Officer**  
+( <andreas.fischer@hefr.ch> )
+
+**Join us!** If you are not already a member of the TC11 community,
+please consider joining the [TC11 mailing
+list](https://www.jiscmail.ac.uk/cgi-bin/webadmin?SUBED1=iapr-tc11&A=1).
+**Follow us on Twitter (iapr_tc11):** <https://twitter.com/iapr_tc11>
+
+Dates and Deadlines
+===================
+
+Deadlines
+---------
+
+**2022**
+
+-   **March 15** Journal track paper submission [ICFHR
+    2022](http://icfhr2022.org/)
+-   **March 25** Paper submission [IGS
+    2021](https://www.graphonomics.net/igs2021)
+-   **May 22** Paper abstract submission [ICFHR
+    2022](http://icfhr2022.org/)
+
+Upcoming Conferences and Events
+-------------------------------
+
+**2022**
+
+-   [DAS 2022](https://das2022.univ-lr.fr/). La Rochelle, France (May
+    22-25, 2022)
+-   [IGS 2021](https://www.graphonomics.net/igs2021). Las Palmas de Gran
+    Canaria, Spain (June 7-9, 2022)
+-   [ICPR 2022](https://www.icpr2022.com). Montreal, Canada (August
+    21-25, 2022)
+-   [ICFHR 2022](http://icfhr2022.org/). Hyderabad, India
+    (December, 2022)
+
+**2023 and Later**
+
+-   [ICDAR 2023](https://icdar2023.org). San José, USA (August, 2023)
+-   ICDAR 2024. Athens, Greece (September, 2024)
+
+Conferences
+===========
+
+Call for Papers: 20th Conference of the International Graphonomics Society (IGS 2021) *(extended deadline)*
+-----------------------------------------------------------------------------------------------------------
+
+Conference Title: *Intertwining Graphonomics with Human Movements*
+Conference Venue: Museo Elder, Las Palmas de Gran Canaria, Spain  
+Conference Dates: **June 7-9, 2022 (On-site)**  
+Deadline for Submissions: **March 25, 2022 (final extension)**  
+Website: <https://www.graphonomics.net/igs2021>
+
+**Call for Papers**
+
+We are pleased to announce the twentieth edition of the biennial
+conference of the *International Graphonomics Society* that will take
+place from 7 to 9 June 2022 in the "Elder museum of science and
+technology" in Las Palmas de Gran Canaria, Spain. The overall objective
+of this conference is to provide a single track space of discussion
+about the graphonomic impact trends in other skilled human movements and
+vice versa. To this aim, IGS2021 is intended to be a stimulating
+conference to encourage research and discussion from an
+interdisciplinary point of view.
+
+**Topics of interest (but not limited to) are:**
+
+-   Neuroscience
+-   Handwriting generation, analysis and recognition
+-   Biometrics: writer identification and signature verification
+-   Symbol, Equation, Sketch and Drawing
+-   Human Computer Interaction
+-   Sports movements assessment
+-   Medical applications
+-   Forensic applications
+-   Cultural Heritage applications
+-   Large digital archives
+-   2D/3D Kinematics analysis
+-   Creativity, cognitive and brain-inspired art
+
+Authors are invited to submit original contributions. Guidelines for
+submission and camera ready format are available on the website:
+<https://www.graphonomics.net/igs2021>
+
+Call for Papers: ICFHR - IJDAR Special Edition *(extended deadline)*
+--------------------------------------------------------------------
+
+As part of ICFHR 2022, we introduce the ICFHR-IJDAR journal track
+similar to ICDAR-IJDAR journal tracks in ICDAR 2019 and 2021. This
+journal track would provide the benefit of rapid and timely turnaround
+of the scientific developments to the community offered by conferences
+while maintaining the rigor and discipline of the journal review. We
+would like to invite exceptional works from the field of handwriting
+recognition that extend significantly from a typical conference paper.
+
+**Author Guidelines**
+
+-   Survey papers and papers introducing new datasets are welcome
+-   Papers proposing tools will not be accepted. They should be
+    submitted in conference
+-   Papers should be well written, concise and clearly motivate the
+    problem and communicate the proposed solution
+-   Papers should be comprehensive, complete and self contained. They
+    should not be understood only in association with other paper(s)
+-   Submissions accepted for this special edition will receive an oral
+    presentation in the conference
+-   Manuscripts should be limited to 20 pages (two columns, double
+    spaced and inclusive of figures), except for cases where the topic
+    warrants additional space. Authors proposing papers longer than 20
+    pages should provide detailed justification to the editors in the
+    cover letter for the submission. Editors will review requests on a
+    case by case basis.
+
+**Areas of Interest**
+
+The topics of interest are identical to the ICFHR conference, which are
+the following:
+
+-   Handwriting Recognition
+-   Cursive Script Recognition
+-   Symbol, Equation, Sketch and Drawing Recognition
+-   Handwritten Document Processing and Understanding
+-   Language Models in Handwriting Recognition
+-   Web-Based Applications
+-   Handwritten Databases and Digital Libraries
+-   Information Extraction & Retrieval
+-   Signature Recognition and Verification
+-   Recognition of Handwritten Graphical Documents
+-   Document Characterization
+-   Layout Analysis
+-   Form Processing
+-   Word Spotting
+-   Bank-Check Processing
+-   Historical Document Processing
+-   Forensic Studies and Security Issues
+-   Writer Verification and Identification
+-   Metrics and Evaluation
+-   Electronic Ink and Pen-Based Systems
+-   Other Offline and Online Applications
+-   Writing in the Air
+
+**Important Dates**
+
+The timeline for the activities is given below.
+
+    Mar 15, 2022  Initial submission deadline (extended)
+    May 15, 2022  Initial decisions     
+    Jun 15, 2022  Submission of revised journal papers
+    Aug 31, 2022  Final decisions   
+
+**Guest Editors**
+
+Alicia Fornés  
+Utkarsh Porwal  
+Faisal Shafait
+
+**ICFHR Conference Page - <http://icfhr2022.org/>**
+
+Datasets
+========
+
+TC11 Datasets Repository *(repost)*
+-----------------------------------
+
+TC11 maintains a collection of datasets that can be found online in the
+[TC11 Datasets
+Repository](http://www.iapr-tc11.org/mediawiki/index.php/Datasets).
+
+If you have new datasets (e.g., from competitions) that you wish to
+share with the research community, please use the [online upload
+form](http://tc11.cvc.uab.es/upload/). For questions and support, please
+contact the TC11 Dataset Curator (contact information is below).
+
+**Joseph Chazalon (TC11 Dataset Curator)**  
+( <joseph.chazalon@lrde.epita.fr> )
+
+Contributions and Subscriptions
+==================================
+
+**Call for Contributions:** To contribute news items, please send a
+short email to the editor, [Andreas Fischer](mailto:andreas.fischer@hefr.ch).
+Contributions might include conference and workshop announcements or 
+reports, career opportunities, book reviews, or anything else of interest 
+to the TC11 community. 
+
+**Subscription:** This newsletter is sent to subscribers of the IAPR
+TC11 mailing list. 
+
+To join the TC11 mailing list, please click on [this link](https://www.jiscmail.ac.uk/cgi-bin/webadmin?SUBED1=iapr-tc11&A=1).
+
+To manage your subscription, please visit the [mailing list homepage](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11).
+
+------------------------------------------------------------------------
+IAPR TC11 HOMEPAGE: [http://www.iapr-tc11.org](http://www.iapr-tc11.org)
+
+The IAPR is the International Association for Pattern Recognition.
+IAPR's Technical Committee No. 11 (TC11) includes researchers and
+practitioners working with Optical Character Recognition (OCR), and more
+generally the analysis and recognition of information in documents.

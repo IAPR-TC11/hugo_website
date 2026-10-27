@@ -1,0 +1,131 @@
+============================================================================
+
+                       IAPR TC11 Newsletter
+                           October 2010
+                     http://www.iapr-tc11.org
+
+========== Contents ========================================================
+
+* Message from the Editor
+
+* Dates 'n' Deadlines
+  - ICFHR 2014, [in a nice place], November 8, 2010 (proposal for hosting)
+  - ICDAR 2011, Beijing, March 1, 2011 (paper submission)
+
+* Call for Hosting Proposals:
+  - Int. Conf. on Frontiers in Handwriting Recognition (ICFHR) 2014
+
+* Call for Contributions
+
+============================================================================
+
+
+========== Message from the Editor =========================================
+
+Welcome to the October edition of our TC-11 newsletter. With this edition
+I would like to draw your attention to the open call for submitting
+proposals for hosting ICFHR 2014, one of the major events organized by
+the TC-11 community. As you may know, the decision about bids for hosting
+ICFHR 2014, which need to be submitted by November 8, will be taken by
+a vote of the attendants of ICFHR 2010 during a special session.
+Therefore, if you are interested in organizing ICFHR in four years from
+now, please submit your proposal and prepare a nice presentation for
+convincing the TC-11 community gathering in Kolkata in November.
+
+Best regards,
+
+Gernot A. Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@udo.edu
+
+============================================================================
+
+
+========== Dates 'n' Deadlines =============================================
+
+Event/Location/Web:	Event Date:		Deadline (paper submission):
+----------------------------------------------------------------------------
+* ICFHR 2014, [in a nice place]				November 8
+							(proposal for hosting)
+
+* ICDAR 2011, Beijing		September 18-21		March 1, 2011
+  (http://www.icdar2011.org/)
+
+	- Workshop proposals:		November 20, 2010
+	- Tutorial proposals:		January 20, 2011
+	- Competition proposals:	January 20, 2011
+
+
+============================================================================
+
+
+========== Call for Hosting Proposals: ICFHR 2014 ==========================
+
+Call for Hosting Proposals for ICFHR 2014
+-----------------------------------------
+
+Continuing a long tradition, the international research community plans
+to gather in Kolkata, India for the 12th International Conference on
+Frontiers in Handwriting Recognition on November 16-18, 2010
+(http://www.isical.ac.in/~icfhr2010/). In keeping with the practice of
+the community, proposals are now being solicited for hosting ICFHR 2014,
+the 14th International Conference on Frontiers in Handwriting Recognition.
+
+ICFHR is the premier event for identifying, encouraging, and exchanging
+ideas in handwriting recognition research, as well as for promoting
+novel applications at the frontiers of this important field. The
+single-track conference brings together leading researchers and
+practitioners in on-line and off-line handwriting recognition. Formerly
+known as IWFHR, past meetings have been held around the world in
+Montreal, Chateau de Bonas, Taipei, Colchester, Taejon, Amsterdam,
+Niagara-on-the-Lake, Tokyo, and La Baule. The 13th International
+Conference on Frontiers in Handwriting Recognition, ICFHR 2012, is
+scheduled to be held in Bari, Italy in September 2012.
+
+Individuals and groups who are interested in handwriting recognition
+research are invited to submit proposals for organizing and hosting
+ICFHR 2014. According to the normal rotation, the year 2014 would see
+the conference located somewhere in the Americas, but proposals from
+other locales are encouraged as well.
+
+Proposals should be sent to:
+
+	Dan Lopresti, TC-11 Chair, lopresti@cse.lehigh.edu
+	Koichi Kise, TC-11 Vice Chair, kise@cs.osakafu-u.ac.jp
+
+The deadline for submitting written proposals is Monday, November 8.
+
+Feedback will be provided and selected proposers will be invited to make
+brief presentations to the community during a special session at ICFHR
+2010 in Kolkata. A vote by the members of the community in attendance
+will then be taken to determine the winning bid. The special session is
+scheduled for late afternoon on Wednesday, November 17.
+
+Questions concerning the proposal process can be addressed to Dan
+Lopresti and Koichi Kise.
+
+============================================================================
+
+
+========== Call for Contributions ==========================================
+
+This newsletter needs your support in order to provide useful information
+to the TC11 community. Therefore, please contribute relevant news by sending
+a short notice to the newsletter editor Gernot A. Fink <Gernot.Fink@udo.edu>.
+
+Such news could be the obvious announcements of conferences and workshops,
+job opportunities, reports on past conferences, book reviews, or anything
+that might be of interest to a wider audience involved in the construction of
+reading systems.
+
+============================================================================
+
+
+========== Subscription Information ========================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To 
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================

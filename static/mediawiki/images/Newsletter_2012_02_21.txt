@@ -1,0 +1,168 @@
+============================================================================
+
+                       IAPR TC-11 Newsletter
+                            February 2012
+                     http://www.iapr-tc11.org
+
+========== Contents ========================================================
+
+* Message from the Editor
+
+* Dates 'n' Deadlines
+  - ICFHR 2012, Bari, Italy, February 28, 2012
+
+* Announcements:
+  - New dataset available from TC11 Web Site: ICDAR 2009 and 2011 "Signature
+    Verification Competition" datasets (SigComp2009 / SigComp2011)
+
+* Job Offers:
+   - Research Fellow in Document Image Analysis (H/F) at ITESOFT (repost)
+
+* Call for Contributions
+
+============================================================================
+
+
+========== Message from the Editor =========================================
+
+Welcome to the February edition of our TC-11 newsletter. This edition
+brings to you the announcement of two new datasets that are available
+through the TC-11 website, namely the ones used in the ICDAR 2009 and 2011
+Signature Verification Competitions.
+
+Gernot A. Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@udo.edu
+
+============================================================================
+
+
+========== Dates 'n' Deadlines =============================================
+
+Event/Location/Web:		Event Date:	Deadline (paper submission):
+----------------------------------------------------------------------------
+* ICFHR 2012, Bari, Italy		September 18-20, 2012	February 28
+  (http://www.icfhr2012.uniba.it)
+
+  - Call for Tutorial Proposals 				March 15
+
+* ICPR 2012, Tsukuba, Japan		November 11-15, 2012	March 31
+  (http://www.icpr2012.org)
+
+============================================================================
+
+
+========== Announcement: New dataset archived at TC11 Web Site  ============
+
+We are pleased to announce that the ICDAR 2009 and ICDAR 2011 "Signature
+Verification Competition" datasets (SigComp2009 / SigComp2011) are now
+available through the TC11 Web site.
+
+http://www.iapr-tc11.org/mediawiki/index.php/ICDAR_2009_Signature_Verification_Competition_(SigComp2009)
+
+http://www.iapr-tc11.org/mediawiki/index.php/ICDAR_2011_Signature_Verification_Competition_(SigComp2011)
+
+The collections contain online and offline signatures, and in the 2011
+version there is a subset of Dutch and a subset of Chinese signatures. Both
+authentic and forged signatures are available.
+
+We would like to remind you that the TC10 and TC11 welcome contributions of new
+datasets or other resources related to the community. Please check the TC11
+site on information about how to submit datasets for archiving.
+http://www.iapr-tc11.org/mediawiki/index.php/Datasets
+
+Dimosthenis Karatzas
+TC-11 Dataset Curator
+
+============================================================================
+
+
+========== Job Offer at ITESOFT (repost) ===================================
+
+	Research Fellow in Document Image Analysis (H/F)
+	------------------------------------------------
+
+Company:
+
+Founded in 1984, ITESOFT is a European software company specialising in the
+development of automatic information flows processing solutions, with sites in
+Germany, in the UK and in France. Thanks to its unique know-how of shape and
+character recognition technologies, ITESOFT is the leader in the French
+document capture and processing market, and number 3 in Europe, with more than
+600 clients and one billion documents processed every year. ITESOFT markets its
+products and solutions in France and internationally in all sectors.  In strong
+growth since its creation, its strengthened turnover 2010 reached 20.2 M# for a
+strength of 192 co-workers. ITESOFT has been listed on Euronext Paris since
+February 2001.
+We are seeking one research fellow position in the area of Document Image
+Analysis.
+
+Missions:
+
+The post is offered by the Research & Development Dept. at ITESOFT
+(www.itesoft.com), Aimargues, France, in the framework of a European Project
+IAPP - Marie Curie Actions (program ADAO) in partnership with the Computer
+Vision Center (www.cvc.uab.es), Barcelona, Spain.  The successful applicant
+will join a vibrant group of 6 researchers and will be expected to contribute
+to the research activities of the group in one or more of the following areas:
+Structural and Syntactic Pattern Recognition, Graphics Recognition, Handwriting
+Recognition and Colour / Perceptual DIA.
+The research activities will be developed in collaboration with the Document
+Analysis Group of the CVC (20 researchers). Short visits at the CVC during the
+project might be possible.
+
+Localisation: Aimargues (30)
+
+Duration: This position is available for a period of 12 months. The candidate
+will be expected to start between January 2012 and April 2012.
+
+Profile:
+
+A PhD degree in computer science, engineering, mathematics, physics or related
+discipline is required. Applicants will be expected to have a minimum of 4
+years research experience in at least one of the following areas: Pattern
+Recognition, Computer Vision, Document Image Analysis. Strong motivation to
+conduct research and own initiative will be highly valued. Good communication
+skills in English are required, while knowledge of French and Spanish or
+Catalan will be positively evaluated. A recent international experience is an
+asset, foreign candidature are appreciated.  Gross salary will be at the level
+of EUR 42 045, paid in 12 instalments. A travel allowance of EUR 750 as well as
+a career exploratory allowance of EUR 2000 will be made available to the
+successful candidate.
+
+Application:
+
+Please send your Curriculum Vitae and a short letter explaining your research
+interests and your suitability for this position to He'le`ne SCHWANN at
+ressources.humaines@itesoft.com . You should also provide the contact details
+of three persons that would be willing to provide reference letters. The
+deadline for submitting applications is the 20 march 2012.  Further information
+can be obtained from the Web site of ITESOFT (www.itesoft.com) and
+the ADAO web site (http://www.cvc.uab.es/adao/)
+
+============================================================================
+
+
+========== Call for Contributions ==========================================
+
+This newsletter needs your support in order to provide useful information
+to the TC11 community. Therefore, please contribute relevant news by sending
+a short notice to the newsletter editor Gernot A. Fink <Gernot.Fink@udo.edu>.
+
+Such news could be the obvious announcements of conferences and workshops,
+job opportunities, reports on past conferences, book reviews, or anything
+that might be of interest to a wider audience involved in the construction of
+reading systems.
+
+============================================================================
+
+
+========== Subscription Information ========================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To 
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================
+

@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="wrap with-aside">
+  <article class="prose">
+    <p class="eyebrow"><a href="{{ "/newsletters/" | relURL }}">Newsletters</a></p>
+    <h1>{{ .Title }}</h1>
+    {{ if .Params.date }}
+      <p class="meta">
+        {{ with .Params.plaintext }}<a href="{{ . }}">Plain-text version</a>{{ end }}
+      </p>
+    {{ end }}
+    {{ .Content }}
+    {{ if .Params.date }}
+      <nav class="pager" aria-label="Other issues">
+        {{ with .NextInSection }}<a class="prev" href="{{ .RelPermalink }}">← {{ .Date | time.Format "January 2006" }}</a>{{ end }}
+        {{ with .PrevInSection }}<a class="next" href="{{ .RelPermalink }}">{{ .Date | time.Format "January 2006" }} →</a>{{ end }}
+      </nav>
+    {{ end }}
+  </article>
+  {{ if .Params.date }}
+    <aside class="section-nav toc" aria-label="In this issue">
+      <p class="section-nav-title">In this issue</p>
+      {{ .TableOfContents }}
+    </aside>
+  {{ end }}
+</div>
+{{ end }}

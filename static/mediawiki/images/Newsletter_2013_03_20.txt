@@ -1,0 +1,230 @@
+============================================================================
+
+                       IAPR TC-11 Newsletter
+                            March 2013
+                     http://www.iapr-tc11.org
+
+========== Contents ========================================================
+
+* Message from the Editor
+
+* Dates 'n' Deadlines
+  - GREC 2013, Bethlehem, PA, USA				March 31
+  - DocEng 2013, Florence, Italy				March 31
+
+* New and Recently Published Datasets
+
+* Call for Participation:
+  - Multiscript Robust Reading Competition (in conjunction with ICDAR 2013)
+  - International Document Image Processing Summer School (IDIPS) 2013 (repost)
+
+* Announcements
+  - Int. Workshop on Document Analysis Systems (DAS) 2014
+
+* Call for Dataset Submissions
+
+* Call for Contributions
+
+============================================================================
+
+
+========== Message from the Editor =========================================
+
+Welcome to the March edition of our TC11 newsletter. This edition brings to you
+the Call for Participation for the Multiscript Robust Reading Competition to be
+held in conjunction with this year's ICDAR and the first announcement of DAS
+2014, the International Workshop on Document Analysis Systems that will be held
+in Tours, France.
+
+Gernot A. Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@udo.edu
+
+============================================================================
+
+
+========== Dates 'n' Deadlines =============================================
+
+Event/Location/Web:		Event Date:	Deadline (paper submission):
+----------------------------------------------------------------------------
+* ICDAR 2013, Washington, USA		August 25-28		---
+  (http://www.icdar2013.org/)
+
+	- Doctoral Consortium:		August 25		May 25
+
+* IDIPS 2013, Fourni, Greece		June 3-7		March 1
+  (http://samosweb.aegean.gr/idips2013/)
+
+* GREC 2013, Bethlehem, PA, USA		August 20-21		March 31
+  (http://grec2013.loria.fr/GREC2013/)				(April 8)
+
+* DocEng 2013, Florence, Italy		September 10-13		March 31
+  (http://www.doceng2013.org)					(April 7)
+
+* AFHA 2013 in conjunction with ICDAR	August 22-23		May 15
+  (http://www.dfki.de/afha/2013/index.html)
+
+* CBDAR 2013 in conjunction with ICDAR	August 23		May 15
+  (http://imlab.jp/cbdar2013/)
+
+* HIP 2013 in conjunction with ICDAR	August 24		May 15
+  (http://www.cvc.uab.es/~vfrinken/HIP2013)
+
+* OpenHaRT 2013 conjunction with ICDAR	August 23		May 15
+  (http://www.nist.gov/itl/iad/mig/hart2013.cfm)
+
+* MOCR 2013 conjunction with ICDAR	August 24		May 15
+  (http://www.cubs.buffalo.edu/MOCR2013/)
+
+* ACPR 2013, Okinawa, Japan		November 5-8		June 10
+  (http://www.am.sanken.osaka-u.ac.jp/ACPR2013/)
+
+* DAS 2014, Tours, France		April 7-10 2014		September 30 /
+								October 14
+
+============================================================================
+
+
+========== New and Recently Published: TC-11 Datasets ======================
+
+Name/Source of Dataset:		Main Purpose:			Published:
+----------------------------------------------------------------------------
+
+* MSRA 500 Database			Text Detection			11/2012
+  http://www.iapr-tc11.org/mediawiki/index.php/MSRA_Text_Detection_500_Database_(MSRA-TD500)
+
+* CROHME				Recognition of Online		11/2012
+					HW Math Expressions
+  http://www.iapr-tc11.org/mediawiki/index.php/CROHME:_Competition_on_Recognition_of_Online_Handwritten_Mathematical_Expressions
+
+For a list of all datasets available visit:
+http://www.iapr-tc11.org/mediawiki/index.php/Datasets_List
+
+============================================================================
+
+
+==========  Call for Participation: IDIPS 2013 =============================
+
+The first Summer School on Document Image Processing, that takes place on the
+Greek island of Fourni, aims to provide both an objective overview and an
+in-depth analysis of the state-of-the-art of this research field and its
+current open issues. The courses will be delivered by known researchers of the
+field  like Antonacopoulos, LLados, Lopresti, etc. covering both theoretical
+and practical aspects of real problems of Document Image Processing, as well as
+examples of successful applications.
+
+The Summer School registration (400 Euro) will cover attendance, proceedings,
+accommodation, dinners, coffee breaks, social events and transfer from Samos
+airport and back, while all the paper will be published in the proceedings and
+made free avaiable on line.
+
+Extended versions of the accepted papers will be considered for publication in
+ELCVIA Journal - Electronic Letters in Computer Vision and Image Analysis,
+taking into account the reviewers' comments and feedback from the summer
+school.
+
+Thanks to our Sponsors, 10 students of the field that will submit paper by the
+deadline and their papers will be accepted, will be chosen (by the review
+score) to pay reduced registration (300 euros). 
+
+Four participants will receive scholarships that will cover the registration
+fee.  The fellows will be selected according to their performance in the
+School.  Moreover, awards will be given to the best oral and poster
+presentations.
+
+Abstract due:		15 March 2013
+LAST Application:	31 March 2013
+LAST Paper Submission:	20 March 2013
+
+http://samosweb.aegean.gr/idips2013/ 
+
+============================================================================
+
+
+========== Call for Participation: MRRC 2013 ===============================
+
+	Multiscript Robust Reading Competition as part of
+	ICDAR 2013 Competitions
+
+This is competition on text localization, segmentation and recognition
+from camera captured images of multi-script hoardings, street names,
+building names, license number plates and house numbers from Indian roads.
+A camera-captured scene image undergoes different kinds of degradations
+such as motion blur, strong illumination, shading, glossy, sheer or slant.
+Variations like emboss, depth, engraved, multi-colored, multi-font, curvy,
+artistic or hand-written might be inherent. The purpose of Multi-script
+Robust Reading Competition (MRRC) is to understand the performance of
+systems designed to handle multiple scripts in a scene image.
+Participating systems will be separately evaluated based on the sub-tasks
+i.e., Text localization task, Text segmentation task and Word recognition
+task.
+
+Register now: http://mile.ee.iisc.ernet.in/mrrc/
+
+A G Ramakrishnan
+MRRC Co-Organizer
+
+============================================================================
+
+
+========== DAS 2014: First Announcement ====================================
+
+The 11th IAPR International Workshop on Document Analysis Systems (DAS 2014)
+will be held in Tours, France, on April 7-10 2014.
+
+Workshop Chairs:
+Dr. Marcus Liwicki (DFKI Kaiserslautern - Germany)
+Dr Jean-Yves Ramel (University of Tours -France)
+
+Program Chairs:
+Jean-Marc Ogier (University of La Rochelle - France)
+Kochi Kise (Osaka University - Japan)
+Ray Smith (Google - USA)
+
+Full Paper submission: 30 September, 2013
+Short paper submission: 14 October, 2013
+
+============================================================================
+
+
+========== Call for Dataset Submissions ====================================
+
+We would like to remind you that the TC10 and TC11 welcome contributions of
+new datasets or other resources related to the community. We would like to
+particularly encourage authors of articles that introduce new datasets,
+software or other material to submit such material to TC11 for hosting.
+
+Please check the TC11 site on information about how to submit datasets for
+archiving ( <http://www.iapr-tc11.org/mediawiki/index.php/Datasets>
+http://www.iapr-tc11.org/mediawiki/index.php/Datasets) also feel free to
+contact Dimosthenis Karatzas, the TC11 dataset curator, for any doubts you
+might have on the process.
+
+Dimosthenis Karatzas, TC-11 Dataset Curator
+dimos@cvc.uab.es
+
+============================================================================
+
+
+========== Call for Contributions ==========================================
+
+This newsletter needs your support in order to provide useful information
+to the TC11 community. Therefore, please contribute relevant news by sending
+a short notice to the newsletter editor Gernot A. Fink <Gernot.Fink@udo.edu>.
+
+Such news could be the obvious announcements of conferences and workshops,
+job opportunities, reports on past conferences, book reviews, or anything
+that might be of interest to a wider audience involved in the construction of
+reading systems.
+
+============================================================================
+
+
+========== Subscription Information ========================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To 
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================

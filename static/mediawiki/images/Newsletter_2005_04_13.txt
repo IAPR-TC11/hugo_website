@@ -1,0 +1,256 @@
+
+
+		         IAPR TC11 Newsletter
+		            April 13, 2005
+
+                       http://www.iapr-tc11.org
+
+
+Announcements
+========================================
+- Call for Proposals to Host ICDAR2009
+
+- Calls for Papers:
+      - CBDAR2005 (ICDAR2005 satellite)
+      - NNLDAR2005 (ICDAR2005 satellite) 
+      - ACM DocEng2005
+
+- DAS2004 Proceedings
+========================================
+
+
+Reminders
+========================================
+- Call for Nominations: ICDAR2005 Awards
+- ICDAR2005 Competitions
+========================================
+
+
+----------------------------------------------------------------------
+
+
+
+----------------------------------------------------------------------
+INTERNATIONAL CONFERENCE ON DOCUMENT ANALYSIS AND RECOGNITION (ICDAR)
+             CALL FOR PROPOSALS TO HOST ICDAR 2009
+
+                    Deadline: July 1, 2005
+          Submission Method: email to jyhu@us.ibm.com
+----------------------------------------------------------------------
+
+The ICDAR Advisory Board are seeking proposals to host the Tenth
+International Conference on Doucment Analysis and Recognition, to be 
+held in 2009 (ICDAR 2009).
+
+ICDAR is the most important IAPR event in the field of Document
+Analysis and Recognition. The aim of this conference is to bring
+together international experts to share their experiences and to promote
+research and development in all areas of Document Analysis and Recognition.
+
+Any consortium interested in making a proposal to host an ICDAR should
+first familiarise themselves with the "Guidelines for Organizing
+and Bidding to Host ICDAR" document (available on the TC10 and TC11 websites 
+(www.iapr-tc10.org and www.iapr-tc11.org respctively). The submission 
+of a bid implies full agreement with the rules and procedures outlined 
+in that document.
+
+The submitted proposal must define clearly the items specified in the 
+Guidelines (Section 5.2).
+
+It has been the tradition that the location of ICDAR conferences follows
+roughly a rotating schedule among different continents. ICDAR 2005 will be
+held in Seoul (Asia), and ICDAR'07 will be held in Curitiba (Americas).
+Thus for ICDAR'09 proposals from Europe are strongly encouraged. However,
+high quality bids from other locations will also be considered.
+
+Proposals will be examined by the ICDAR Advisory Board. Valid bids will 
+then be presented at the TC10/TC11 joint meeting held during ICDAR 2005, 
+where a ballot will be conducted to determine the winning bid.
+
+Proposals should be emailed to Dr. Jianying Hu at jyhu@us.ibm.com by
+July 1, 2005.
+
+
+ICDAR Advisory Board
+  
+  Dr. Josep Llados (Chair, TC10)
+  Dr. Jianying Hu  (Chair, TC11)
+  Dr. Larry Spitz (Chair, IAPR C&M Committee)
+  Prof. Andreas Dengel
+  Dr. Apostolos Antonacopoulos
+----------------------------------------------------------------------
+
+
+
+
+----------------------------------------------------------------------
+                         Call for Papers
+                  First International Workshop on 
+          Camera-Based Document Analysis and Recognition
+                            CBDAR2005
+----------------------------------------------------------------------
+Date: August 29, 2005
+Place: Seoul, Korea
+        (co-located with ICDAR2005)
+
+Submission deadline: May 14, 2005
+
+For details: http://www.aso.ecei.tohoku.ac.jp/cbdar/
+---------------------------------------------------------------------- 
+
+
+
+----------------------------------------------------------------------
+                         Call for Papers
+                 IAPR International Workshop on 
+Neural Networks and Learning in Document Analysis and Recognition
+                           NNLDAR 2005
+----------------------------------------------------------------------
+Date: August 29, 2005
+Place: Seoul, Korea
+        (co-located with ICDAR2005)
+
+Submission deadline: May 15, 2005
+
+For details: http://www.dsi.unifi.it/NNLDAR
+
+Note from the organisers - additions with respect to the previous CFP:
+1) The workshop is now sponsored by IAPR TC3, and financially
+   supported by Hitachi CRL
+2) We plan to publish a post-workshop book with a well known publisher
+----------------------------------------------------------------------
+
+
+
+
+----------------------------------------------------------------------
+                DAS2004 (LNCS 3163) Proceedings
+----------------------------------------------------------------------
+
+The proceedings of DAS 2004 (LNCS 3163) are now available online.
+
+General information about the proceedings:
+     http://www.springeronline.com/3-540-23060-2 
+
+Online version at: 
+     http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3163&issue=preprint
+----------------------------------------------------------------------
+
+
+
+
+----------------------------------------------------------------------
+INTERNATIONAL CONFERENCE ON DOCUMENT ANALYSIS AND RECOGNITION (ICDAR)
+            CALL FOR NOMINATIONS FOR ICDAR 2005 AWARDS
+                   Nominations Due: May 1, 2005
+----------------------------------------------------------------------
+
+An ICDAR Award Program has been established to recognize individuals who
+have made outstanding contributions to the field of Document Analysis 
+and Recognition in one or more of the following areas:
+
+  o  Research
+  o  Training of students
+  o  Research/Industry interaction
+  o  Service to the Profession
+
+Every two years, two awards categories are presented. Namely, the Young 
+Researcher Award (less than 40 years old at the time the award is made),
+and the Outstanding Achievement Award. Each award will consist of a token
+gift and a suitably inscribed certificate.
+
+Nominations are invited for the 2005 ICDAR Awards in both categories.
+
+The nomination packet should include the following:
+
+1. A nominating letter (1 page) including a brief citation to be
+included in the certificate.
+2. A brief vitae (2 pages) of the nominee highlighting the
+accomplishments being recognized.
+3. Supporting letters (1 page each) from 3 active researchers from at
+least 3 different countries.
+
+A nomination is usually put forward by a researcher (preferably from a 
+different Institution than the nominee)who is knowledgeable of the
+scientific achievements of the nominee, and who organizes letters of
+support.
+
+Submission procedure is strictly confidential, and self nominations are 
+not allowed.
+
+Please send these, preferably as a single pdf file, to the Chair of the
+Awards Committee, Josep Llados.  Deadline for receipt of
+nominations is May 1st, 2005 but early submissions are strongly
+encouraged. For further information, please contact:
+
+Dr. Josep Lladós
+Computer Vision Center
+Universitat Autonoma de Barcelona
+Edifici O
+08193 Bellaterra (Barcelona)
+Spain
+Tel: +34 935 812 403
+Fax: +34 935 811 670
+E-mail: josep@cvc.uab.es
+
+
+The final decision will be made by the Awards Committee.
+----------------------------------------------------------------------
+
+
+
+
+----------------------------------------------------------------------
+                   ICDAR2005 Competitions
+----------------------------------------------------------------------
+
+Three competitions will be held in conjunction with ICDAR2005:
+
+Arabic Hand-Written Word Recognition Competition
+------------------------------------------------
+   http://ifn40.ifn.ing.tu-bs.de/
+Organizers
+   Volker Märgner and Mario Pechwitz (Technical Univ. Braunschweig, Germany)
+
+Important Dates
+   - Submission: April 30, 2005
+   - Results: announced at ICDAR2005 
+
+
+Page Segmentation Competition
+-----------------------------
+   www.primaresearch.org/ICDAR2005_competition/ 
+Organizers
+   Apostolos Antonacopoulos (Univ. of Salford, UK) and Bassilis Gatos (NCSR Demokritos, Greece)
+
+Important Dates
+   - Register now
+   - Submission: April 30, 2005
+   - Results: announced at ICDAR2005 
+ 
+
+Robust Reading Competitions
+---------------------------
+   http://algoval.essex.ac.uk:8080/icdar2005/index.jsp
+Organizer
+   Simon M. Lucas (ICDAR2005 Competition Chair, UK)
+
+Important Dates
+   - Register now
+   - Submission: April 30, 2005
+   - Result will be announced at ICDAR2005 web site
+-----------------------------------------------------------------------
+
+
+
+
+
+
+Dr. Jianying Hu, IAPR-TC11 Chair
+jyhu@us.ibm.com
+
+Dr. Apostolos Antonacopoulos, IAPR-TC11 Vice Chair
+A.Antonacopoulos@salford.ac.uk
+
+
+=

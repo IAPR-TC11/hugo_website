@@ -1,0 +1,271 @@
+============================================================================
+
+                       IAPR TC11 Newsletter
+                           November 2010
+                     http://www.iapr-tc11.org
+
+========== Contents ========================================================
+
+* Message from the Editor
+
+* Dates 'n' Deadlines
+  - IGS 2011, Cancun, Mexico, December 10, 2010
+  - ICDAR 2011, Beijing, March 1, 2011 (paper submission)
+
+* Survey:
+  - Doctoral Consortium at ICDAR 2011
+
+* Call for Papers:
+  - 15th Int. Graphonomics Society Conference (IGS), Cancun, June 12-15, 2011
+
+* Job Opportunities:
+  - 3 positions for postdoc or research assistant / associate professor, Japan
+
+* Call for Contributions
+
+============================================================================
+
+
+========== Message from the Editor =========================================
+
+Welcome to the November edition of our TC-11 newsletter. Just a few days
+ago I attended ICFHR 2010 in Kolkata, India. Though the organizers had to
+face various challenges, the participants could enjoy a successful conference
+together with the remarkable hostpitality of our Indian hosts.
+
+In Kolkata also the venue for ICFHR 2014 was decided. It will be organized by
+Basilis Gatos and colleagures in Krete, Greece, in September 2014.
+
+For the next major TC-11 conference, namely ICDAR 2011, the TC-11 leadership
+team is considering to organize a Doctoral Consortium. The goal of such an
+event is to create an opportunity for Ph.D. students to test their research
+ideas, present their current progress and future plans, and receive
+constructive criticism and insights related to their future work and career
+perspectives. As  we would like to hear about your opinions and suggestions
+on this plan we kindly ask you to complete the following short survey:
+
+	http://www.surveymonkey.com/s/NR33JXZ
+
+In the newsletter you will also find the call for papers for the 15th
+International Graphonomics Society Conference (IGS2011) which will be
+held in Cancun, Mexico in June next year and three interesting job
+opportunities for postdoctoral researchers in Japan.
+
+Best regards,
+
+Gernot A. Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@udo.edu
+
+============================================================================
+
+
+========== Dates 'n' Deadlines =============================================
+
+Event/Location/Web:	Event Date:		Deadline (paper submission):
+----------------------------------------------------------------------------
+* IGS 2011, Cancun, Mexico	June 12-15		December 10, 2010
+  (www.graphonomics.org/igs2011)
+
+* ICDAR 2011, Beijing		September 18-21		March 1, 2011
+  (http://www.icdar2011.org/)
+
+	- Workshop proposals:		November 20, 2010
+	- Tutorial proposals:		January 20, 2011
+	- Competition proposals:	January 20, 2011
+
+
+============================================================================
+
+
+========== Doctoral Consortium at ICDAR 2011 ===============================
+
+The leadership of IAPR TC-10/TC-11 is considering organizing a Doctoral
+Consortium in conjunction with ICDAR 2011. Please complete the following
+short survey which will help guide us in this investigation:
+
+	http://www.surveymonkey.com/s/NR33JXZ
+
+============================================================================
+
+
+========== Call for Papers =================================================
+15th International Graphonomics Society Conference (IGS2011)
+Live Aqua Cancun, MEXICO, June 12-15, 2011
+
+General Information
+
+IGS2011 is the 15th Biennial Conference of the International
+Graphonomics Society and will take place in Live Aqua Cancun
+(http://www.feel-aqua.com/) along the Mayan coast of Mexico, between
+12th and 15th June 2011.
+
+The Conference theme is “Translational Graphonomics”, and will be a
+single-track international forum for discussion on recent advances in the
+fields of science, humanities, arts and technology of fine motor skills.
+
+Topics of interest are:
+
+Brain-mind-machines: Brain-Machine/Computer Interfaces,
+Rehabilitation robotics, bio-robotics, Optimizing performance
+
+Computational models: Biomechanical models; Cognitive models; Neural
+network based models;
+
+Pattern recognition: Human reading; Pen computing; On-line and off-line
+recognition; Writer identification and recognition; Signature
+verification, Interface technology;
+
+Education & Fine art: Handwriting and drawing skill evaluation;
+
+Teaching handwriting; Learning handwriting; History, Art & Music.
+
+Analysis of fine motor control: Recording; Tracking; Processing; Tools;
+
+Neuroscience: Development, planning, control, learning and adaptation of
+grasping, writing, & drawing movements; Neuroimaging; Brain
+mapping
+
+Medical applications: Movement disorders; biomarkers and drugs;
+rehabilitation therapies
+
+Forensic applications: Handwriting features; Signature verification;
+Methods and Computer Tools (e.g. personnel screening devices, etc.)
+
+Submission details
+Submitted papers (4-pages long, see Conference’s website for template)
+should fall in one of the following categories: survey or tutorial, research
+and on-going research.
+Survey or tutorial papers should present the state of the art for any of the
+topics listed above, possibly focusing on the role that inter-disciplinarity
+has played in shaping that specific field.
+Research papers should describe either theoretical or experimental works
+that have reached conclusive results.
+On-going research papers should describe partial/preliminary results,
+successful applications of well-known techniques to specific domains,
+original or enhanced algorithms, or experimental methodologies.
+
+Selected papers will be published in Special Issues of the journals 
+Computers in Biology and Medicine and Human Movement Science.
+
+Important dates:
+Paper submission: December 10, 2010
+Authors notification: February 1, 2011
+Camera-ready version: March 1, 2011
+Author registration: March 1, 2011
+Hotel reservation: March 1, 2011
+
+For further information about the Conference, please
+contact the Conference Chair at pepeum@umd.edu
+Or visit
+www.graphonomics.org/igs2011
+============================================================================
+
+
+========== Job Opportunities ===============================================
+Three positions of postdoc researchers, research assistant
+or associate professors in Japan:
+
+1. Project
+All positions are for a CREST project entitled
+"Development of Fundamental Technologies for Innovative Use of
+Character/Document Media and Their Application to Creating Human
+Harmonized Information Environment".
+http://www.jst.go.jp/kisoken/crest/en/index.html
+
+The abstract of the project is as follows:
+"This project is to transfigure traditional media of characters and
+documents to new active media by using technologies such as high-speed
+character recognition and document image retrieval.  The new media help
+the user navigate him/herself based on the description of signboards and
+posters, as well as to retrieve and display necessary information based
+on a log of reading (reading lifelog) and the part the user is reading."
+
+The current team consists of
+Prof. Koichi Kise (Osaka Prefecture Univ.; Leader)
+Prof. Shinichiro Omachi (Tohoku Univ.),
+Prof. Seiichi Uchida (Kyushu Univ.), and
+Assistant Prof. Masakazu Iwamura (Osaka Prefecture Univ.)
+
+2. Positions
+A position of Postdoc or research assistant professor
+is available at each university from April 1st, 2011,
+which may be modified upon request.
+
+- Osaka Prefecture University: post-doc, or research assistant /
+associate professor
+- Tohoku University: post-doc
+- Kyushu University: post-doc, or research assistant / associate professor
+
+3. Period of employment
+One year, which can be extended every year until March 2016
+based on the evaluation.
+
+4. Eligibility
+Applicants should have had or expect to have a Ph.D degree
+in computer science or other related areas.
+Since the project is about image processing and document analysis,
+we are looking for applicants who have experiences in these fields.
+The programming skill of C/C++ is necessary to do the research.
+
+5. Place of work
+- Osaka Prefecture University: 1-1 Gakuencho, Naka, Sakai, Osaka,
+599-8531, Japan
+- Tohoku University: 6-6-05, Aramaki Aza Aoba, Aoba-ku, Sendai, Miyagi
+980-8579, Japan
+- Kyushu University: 744, Motooka, Nishi, Fukuoka 819-0395, Japan
+
+6. Salary
+
+It is about 4 -- 6.5 million JPY for one year
+(35k EUR / 49k USD --  57k EUR / 80K USD), though
+it depends on the experience and achievements of an applicant.
+
+7. Closing date of application
+December 10, 2010.
+
+8. Documents to be submitted
+(1) CV (picture of the applicant, contact address and phone number,
+email, academic and employment records, received awards)
+(2) List of publications (journal papers, conference papers,
+books, patents)
+(3) Reprints of representative papers (up to three)
+(4) Summary of research experiences and future directions
+     (in total up to 3 pages)
+(5) Letters of recommendations (from two persons)
+(6) Selection of the university you would like to work
+     in; You can list the names of universities in the
+     order you would like to work in. Ex. 1:Tohoku, 2: Kyushu
+
+9. Address to send the documents
+Please send the above documents to:
+
+Prof. Koichi Kise
+kise@cs.osakafu-u.ac.jp
+
+via email. The maximum size is 5MB.
+============================================================================
+
+
+========== Call for Contributions ==========================================
+
+This newsletter needs your support in order to provide useful information
+to the TC11 community. Therefore, please contribute relevant news by sending
+a short notice to the newsletter editor Gernot A. Fink <Gernot.Fink@udo.edu>.
+
+Such news could be the obvious announcements of conferences and workshops,
+job opportunities, reports on past conferences, book reviews, or anything
+that might be of interest to a wider audience involved in the construction of
+reading systems.
+
+============================================================================
+
+
+========== Subscription Information ========================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To 
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================

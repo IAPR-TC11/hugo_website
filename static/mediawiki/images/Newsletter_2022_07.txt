@@ -1,0 +1,111 @@
+
+
+# IAPR TC-11 (Reading Systems) Newsletter 
+
+## July, 2022
+
+**Online, phone-friendly version:** [July 2022 Newsletter](http://www.iapr-tc11.org/mediawiki/index.php?title=IAPR_TC11_Newsletter_2022_07)   
+**TC-11:** [TC-11 Homepage](http://www.iapr-tc11.org) &nbsp;&nbsp;  **Twitter:** [iapr_tc11](https://twitter.com/iapr_tc11)
+
+### TABLE OF CONTENTS
+
+- Message from the Editor  
+- Dates and Deadlines
+    - Deadlines
+    - Upcoming Conferences and Events
+- Datasets
+    - TC11 Datasets Repository *(repost)*
+
+Message from the Editor
+=======================
+
+Dear TC11 members,
+
+Upcoming events related to document analysis and recognition include
+[ICPR 2022](https://www.icpr2022.com) (Montreal, Canada, August 21-25,
+2022) with a dedicated track on Document and Media analysis, the Text in
+Everything ([TiE 2022](https://sites.google.com/view/tie-eccv2022/home))
+workshop at ECCV (Tel Aviv, Israel, October 24, 2022), and [ICFHR
+2022](http://icfhr2022.org/) (Hyderabad, India. December 4-7, 2022).
+
+Regarding paper submission deadlines, we are already looking ahead to
+January 8, 2023, when papers are due for [ICDAR
+2023](https://icdar2023.org) (San José, USA, August 21-26, 2023).
+
+**Andreas Fischer, TC11 Communications Officer**  
+( <andreas.fischer@hefr.ch> )
+
+**Join us!** If you are not already a member of the TC11 community,
+please consider joining the [TC11 mailing
+list](https://www.jiscmail.ac.uk/cgi-bin/webadmin?SUBED1=iapr-tc11&A=1).
+**Follow us on Twitter (iapr_tc11):** <https://twitter.com/iapr_tc11>
+
+Dates and Deadlines
+===================
+
+Deadlines
+---------
+
+**2023**
+
+-   **January 8** Paper submission [ICDAR 2023](https://icdar2023.org)
+
+Upcoming Conferences and Events
+-------------------------------
+
+**2022**
+
+-   [ICPR 2022](https://www.icpr2022.com). Montreal, Canada (August
+    21-25, 2022)
+-   [TiE at ECCV 2022](https://sites.google.com/view/tie-eccv2022/home).
+    Tel Aviv, Israel (October 24, 2022)
+-   [ICFHR 2022](http://icfhr2022.org/). Hyderabad, India (December
+    4-7, 2022)
+
+**2023 and Later**
+
+-   [ICDAR 2023](https://icdar2023.org). San José, USA (August
+    21-26, 2023)
+-   ICDAR 2024. Athens, Greece (September, 2024)
+
+Datasets
+========
+
+TC11 Datasets Repository *(repost)*
+-----------------------------------
+
+TC11 maintains a collection of datasets that can be found online in the
+[TC11 Datasets
+Repository](http://www.iapr-tc11.org/mediawiki/index.php/Datasets).
+
+If you have new datasets (e.g., from competitions) that you wish to
+share with the research community, please use the [online upload
+form](http://tc11.cvc.uab.es/upload/). For questions and support, please
+contact the TC11 Dataset Curator (contact information is below).
+
+**Joseph Chazalon (TC11 Dataset Curator)**  
+( <joseph.chazalon@lrde.epita.fr> )
+
+Contributions and Subscriptions
+==================================
+
+**Call for Contributions:** To contribute news items, please send a
+short email to the editor, [Andreas Fischer](mailto:andreas.fischer@hefr.ch).
+Contributions might include conference and workshop announcements or 
+reports, career opportunities, book reviews, or anything else of interest 
+to the TC11 community. 
+
+**Subscription:** This newsletter is sent to subscribers of the IAPR
+TC11 mailing list. 
+
+To join the TC11 mailing list, please click on [this link](https://www.jiscmail.ac.uk/cgi-bin/webadmin?SUBED1=iapr-tc11&A=1).
+
+To manage your subscription, please visit the [mailing list homepage](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11).
+
+------------------------------------------------------------------------
+IAPR TC11 HOMEPAGE: [http://www.iapr-tc11.org](http://www.iapr-tc11.org)
+
+The IAPR is the International Association for Pattern Recognition.
+IAPR's Technical Committee No. 11 (TC11) includes researchers and
+practitioners working with Optical Character Recognition (OCR), and more
+generally the analysis and recognition of information in documents.

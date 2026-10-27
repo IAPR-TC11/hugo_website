@@ -1,0 +1,100 @@
+
+                            IAPR-TC11 Newsletter
+
+                              January 11, 2007
+
+                          http://www.iapr-tc11.org
+
+
+Announcements
+=======================================================================
+- ICDAR2007 Deadline Extension
+- DocEng2007 Call for Papers
+- HP Labs India Position Openings
+=======================================================================
+
+
+
+
+=======================================================================
+
+ICDAR2007 Deadline Extension!
+-----------------------------
+
+The submission deadline has been extended to January 31, 2007. 
+Please note that this is a firm deadline.
+
+
+
+			     Call for Papers
+
+                          ICDAR2007
+
+ 9th International Conference on Document Analysis and Recognition
+
+                   September 23 -- 26, 2007
+			     Curitiba, Brazil
+		 		      
+     **Paper submission deadline (new): January 31, 2007**
+   
+                  http://www.icdar2007.org/ 
+
+=======================================================================
+
+
+=======================================================================
+
+                        Call for Papers 
+
+                          DocEng2007 
+
+           ACM Symposium on Document Engineering 2007 
+
+                      August 28-31, 2007
+              University of Manitoba, Winnipeg, Canada
+
+            **Paper submission deadlines: March 2007**
+
+
+               http://www.cs.umanitoba.ca/~doceng07/ 
+
+
+=======================================================================
+
+
+=======================================================================
+
+                        HP Labs India 
+
+                     Positions Available 
+
+        http://www.hpl.hp.com/india/careers/careers.html
+
+
+Among other opportunities:
+
+- Research Scientists / Senior Research Scientists 
+   * Ink Processing/Recognition
+
+- Consultants
+   * Document Image Processing
+   * Document Management
+
+- Internship and Visiting Scholar Positions
+
+=======================================================================
+
+
+
+Best regards,
+
+Dr. Jianying Hu, IAPR-TC11 Chair
+jyhu@us.ibm.com 
+
+Dr. Apostolos Antonacopoulos, IAPR-TC11 Vice Chair A.Antonacopoulos@salford.ac.uk 
+
+
+
+--------------------------------------------------------------------------
+To UNSUBSCRIBE visit: www.jiscmail.ac.uk/iapr-tc11 
+

@@ -1,0 +1,15 @@
+{{/* Notices and dates shown under a page title */}}
+{{ if hasPrefix .RelPermalink "/resources/datasets/legacy/" }}
+  <p class="notice">
+    This page is part of the <a href="{{ "/resources/datasets/legacy/" | relURL }}">legacy dataset archive</a>
+    migrated from the old TC11 wiki and is no longer updated. Current datasets are hosted at
+    <a href="{{ site.Params.datasetsPortal }}">{{ strings.TrimPrefix "https://" site.Params.datasetsPortal }}</a>.
+  </p>
+{{ end }}
+{{ if or .Params.created .Params.lastmod }}
+  <p class="meta">
+    {{ with .Params.created }}Created {{ time.Format "2 January 2006" . }}{{ end }}
+    {{ if and .Params.created .Params.lastmod }} · {{ end }}
+    {{ with .Params.lastmod }}Last updated {{ time.Format "2 January 2006" . }}{{ end }}
+  </p>
+{{ end }}

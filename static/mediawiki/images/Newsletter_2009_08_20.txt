@@ -1,0 +1,245 @@
+============================================================================
+
+                       IAPR TC11 Newsletter
+                           August 2009
+                     http://www.iapr-tc11.org
+
+========== Contents ========================================================
+
+* Message from the TC11 Newsletter Editor
+
+* Dates 'n' Deadlines
+
+* Call for contributions
+
+* Conference Reports
+  - ICDAR 2009, Barcelona, Spain
+
+* Calls for Papers
+  - ICDAR 2011, Bejing, China
+
+* Job Opportunities
+  - Post-Doc and/or Visiting Researcher in Document Image Analysis
+
+============================================================================
+
+
+========== Message from the TC11 Newsletter Editor =========================
+
+Welcome to the August edition of our TC11 newsletter, which is the first
+to be prepared by myself in my new position as TC11 Newsletter Editor.
+For me it is a great honor to serve on the newly established TC11 Leadership
+Team together with my colleagues Dan Lopresti, Koichi Kise, Masakazu Iwamura,
+and Dimosthenis Karatzas.
+
+In my position I will first of all strive for bringing to you the news
+relevant to the field of reading systems - a task for which I also need your
+help and hope to see many contributions from the community (see also the
+"Call for Contributions" below). Secondly, I will work towards improving the
+"look and feel" of the newsletter itself, which still comes in a rather
+oldfashioned ASCII format.  Finally, also the content categories present in
+the newsletter could be revised or extended. In this newsletter you will find
+an example of a (brief) conference report on - or rather some impressions
+from - ICDAR 2009. It was written by myself, but I would love to include
+reports on other events by contributers from the community in the future.
+I also added a new content category that I want to become a permanent one:
+Dates 'n' Deadlines.  Here you will find a brief list of upcoming events
+ordered by paper submission deadline, so you will always know where to submit
+your most exiting current research papers ;-)
+
+However, in the end this is *your* newsletter and I can only hope that
+you enjoy reading it or find it useful. Therefore, I would be very grateful
+to hear your comments or suggestions for making this newsletter a succesful
+provider of up-to-date information to the TC11 community.
+
+Best regards,
+
+Gernot A. Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@udo.edu
+
+============================================================================
+
+
+========== Dates 'n' Deadlines =============================================
+
+Event/Location/Web:	Event Date:		Deadline (paper submission):
+----------------------------------------------------------------------------
+* SAC 2010, Switzerland		March 22-26		September 8, 2009!!!
+  (http://www.telematica.ee.ufpe.br/sac2010/index.htm)
+* DAS 2010, Cambridge, MA	June 9-11		December 1, 2009
+  (http://cubs.buffalo.edu/DAS2010/)
+* ICPR 2010, Istanbul		August 23-26		January 15, 2010
+  (http://www.icpr2010.org/)
+* ICFHR 2010, Kolkata		November 16-18		February 15, 2010
+  (http://www.isical.ac.in/~icfhr2010/)
+* ICDAR 2011, Bejing		September 18-21		March 1, 2011
+
+============================================================================
+
+
+========== Call for contributions ==========================================
+
+This newsletter needs your support in order to provide useful information
+to the TC11 community. Therefore, please contribute relevant news by sending
+a short notice to the newsletter editor Gernot A. Fink <Gernot.Fink@udo.edu>.
+
+Such news could be the obvious announcements of confereces and workshops,
+job opportunities, reports on past conferences, book reviews, or anything
+that might be of interest to a wider audience involved in the construction of
+reading systems.
+
+============================================================================
+
+
+========== Conference Reports ==============================================
+
+---------- Impressions from ICDAR 2009, Barcelona ------ (by Gernot A. Fink)
+* Quick Facts:
+  Venue: Campus Hotel of Universitat Auto`noma de Barcelona (UAB)
+	(approx. 30 Min north east of the city of Barcelona)
+  Organization: Great job by the CVC team of UAB, General Chair: Josep Llado's
+  Statistics: 430 submitted papers, 64% acceptance rate,
+	approx. 370 participants, 30-35 degrees Celsius during the day
+  Format: 5 invited lectures (inkl. award lecture by Horst Bunke),
+	3 parallel oral sessions, 3 poster sessions, 1 panel session,
+	1 competitions session (reporting on results of 9! competitions)
+  Social/Community building program:
+	- nice welcome reception (at the Campus Hotel) incl. folk performances
+	- great evening programm in the area of Barcelona's old port
+	  (including harbour boat cruise) cumulating in the conference dinner
+* Observations
+  - Scientifically the field demonstrated progress in various directions.
+    However, no radically changed paradigms or surprisingly new methods
+    were presented.
+  - Participants (including panelists) unanimously agreed on the importance
+    of building large, standardized data sets (and associated benchmarks).
+  - As posters attracted substantial attention and a large audience, future
+    ICDAR conferences should reserve more (presentation) space for posters.
+* Next ICDAR conferences:
+  - ICDAR 2011, Bejing, September 18-21
+  - ICDAR 2013, Washington (bid by Dave Doermann and colleagues approved
+        by the attendants of ICDAR 2009 in Barcelona, congratulations!)
+
+============================================================================
+
+
+========== Calls for Papers ================================================
+
+###  #####  ######     #    ######      #####    ###      #      #   
+ #  #     # #     #   # #   #     #    #     #  #   #    ##     ##   
+ #  #       #     #  #   #  #     #          # #     #  # #    # #   
+ #  #       #     # #     # ######      #####  #     #    #      #   
+ #  #       #     # ####### #   #      #       #     #    #      #   
+ #  #     # #     # #     # #    #     #        #   #     #      #   
+###  #####  ######  #     # #     #    #######   ###    #####  ##### 
+
+11th International Conference on Document Analysis and Recognition
+China National Convention Center, Beiing, China
+September 18-21, 2011
+http://www.icdar2011.org 
+
+Call for papers
+		
+We are pleased to announce that the Eleventh International Conference on
+Document Analysis and Recognition (ICDAR 2011), sponsored by the International
+Association for Pattern Recognition (IAPR) TC-10 (Graphics Recognition) and
+TC-11 (Reading Systems), will be held at CHINA NATIONAL CONVENTION CENTER,
+Beijing, China during September 18-21, 2011. ICDAR is an outstanding
+international forum for researchers and practitioners at all levels of
+experience for identifying, encouraging and exchanging ideas on the
+state-of-the-art in document analysis, understanding, retrieval, and
+performance evaluation, including various forms of multimedia documents. The
+topics of interest include, but are not limited to: Character Recognition 
+
+  * Handwriting Recognition 
+  * Graphics Recognition 
+  * Document Image Analysis 
+  * Document Understanding 
+  * Document Analysis Systems 
+  * Basic Research and Methodologies for Document Processing 
+  * Camera-based Document Processing 
+  * Document Databases and Digital Libraries 
+  * Multimedia Documents 
+  * Sketching Interfaces 
+  * Performance Evaluation 
+  * Forensic Documents
+  * Historical Documents
+  * Applications 
+
+Paper Submission 
+
+Manuscripts of maximum five pages are encouraged to be submitted. Papers must
+describe original work on any of the ICDAR related topics. The format templates
+and instructions for paper submission will be available in the Conference web
+site. The deadline for paper submission is March 1, 2011.
+
+Workshops 
+
+Traditionally the scientific program of ICDAR is complemented by satellite
+workshops focusing on particular subfields: Graphics Recognition (GREC) and
+Camera Based Document Analysis and Recognition (CBDAR). Proposals of new
+workshops are welcome. Please contact the Workshops Chair, Koichi Kise (Japan),
+before November 20, 2010.
+
+Tutorials 
+
+ICDAR2011 Organizing Committee invites proposals for the Tutorial Program, to
+be held immediately before to the technical conference. Tutorials should survey
+mature or emerging topics of interest to the ICDAR community at large.
+Proposals should be submitted by e-mail to the Tutorial Chair, Mohamed Cheriet
+(Canada), before January 20, 2011.
+
+Competitions 
+
+Like in the past ICDAR editions, competitions to evaluate the performance of
+different document analysis algorithms will be organized. To propose a
+competition, please contact the Competitions Chair, Liu Wenyin (HK, China),
+before January 20, 2011. 
+
+Important Dates 
+
+Manuscript due: March 1, 2011 
+Acceptance notification: June 1, 2011 
+Camera-ready manuscript due: July 1, 2011
+Advance registration due: July 1, 2011
+Workshop proposals due: November 20, 2010
+Tutorial proposals due: January 20, 2011
+Competition proposals due: January 20, 2011
+
+============================================================================
+
+
+========== Job Opportunities ===============================================
+
+Post-Doc and/or Visiting Researcher Positions Available (2nd announcement)
+
+Department of Computer Science and Engineering
+Lehigh University
+Bethlehem, PA 18015, USA
+
+We anticipate having one or more positions for post-docs and/or visiting 
+researchers opening soon. We seek individuals with a demonstrated record of 
+success in one or more areas of document image analysis, including layout 
+analysis and offline handwriting recognition. These positions could start as 
+soon as September 2009 and will extend through December 2010.
+
+Lehigh is a mid-sized private university located in a beautiful setting in the 
+northeastern United States. We are less than two hours from New York and 
+Philadelphia by car, and three hours from Washington, DC.
+
+For more information, please contact Professor Henry Baird 
+(baird@cse.lehigh.edu) or Professor Dan Lopresti (lopresti@cse.lehigh.edu).
+
+============================================================================
+
+
+========== Subscription Information ========================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To 
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================
+

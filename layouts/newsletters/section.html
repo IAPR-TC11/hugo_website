@@ -1,0 +1,21 @@
+{{ define "main" }}
+<div class="wrap">
+  <article class="prose wide">
+    <h1>{{ .Title }}</h1>
+    <p class="lead">
+      The TC11 newsletter is sent to the mailing list about once a month, with deadlines, calls for papers,
+      events and community news. <a href="{{ site.Params.mailingList }}">Subscribe to the mailing list</a>
+      to receive it by email.
+    </p>
+    {{ range (where .RegularPages "Params.date" "!=" nil).GroupByDate "2006" }}
+      <h2 id="y{{ .Key }}">{{ .Key }}</h2>
+      <ul class="issues">
+        {{ range .Pages.ByDate }}
+          <li><a href="{{ .RelPermalink }}">{{ .Date | time.Format "January" }}</a></li>
+        {{ end }}
+      </ul>
+    {{ end }}
+    {{ .Content }}
+  </article>
+</div>
+{{ end }}

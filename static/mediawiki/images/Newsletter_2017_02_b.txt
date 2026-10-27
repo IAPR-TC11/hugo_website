@@ -1,0 +1,472 @@
+IAPR TC-11 (READING SYSTEMS) NEWSLETTER
+February, 2017
+------------------------------------------------------------------------
+IAPR TC-11 HOMEPAGE: http://www.iapr-tc11.org
+
+Online Version:
+http://www.iapr-tc11.org/mediawiki/index.php/IAPR_TC11_Newsletter_2017_02
+
+THIS MONTH:
+
+  1 Message from the Editor
+  2 Dates and Deadlines
+  3 New Datasets
+  4 IJDAR Special Issue: Deep Learning for Document Analysis and Recognition
+  5 ICDAR 2017
+      5.1 Call for Nominations: ICDAR 2017 Awards
+      5.2 ICDAR 2017 Doctoral Consortium
+      5.3 ICDAR 2017: Accepted Workshops and Tutorials - (repost)
+      5.4 ICDAR 2017 Competition -- RRC-MLT 
+      5.5 ICDAR 2017 Competition -- Post-OCR Text Correction
+      5.6 ICDAR 2017 Competitions : An Overview - (repost)
+  6 Careers
+      6.1 Open PhD and Postdoc Positions in Handwritten Text Recognition 
+          at Uppsala University (Sweeden)
+
+
+CALL FOR CONTRIBUTIONS: To contribute news items, please send a short
+email to the editor, Richard Zanibbi (rxzvcs@rit.edu). Contributions
+might include conference and workshop announcements/updates/reports,
+career opportunities, book reviews, or anything else of interest to the
+TC-11 community.
+
+SUBSCRIPTION: This newsletter is sent to subscribers of the IAPR TC11
+mailing list. To join the TC-11 mailing list, please click on this link:
+Join the TC-11 Mailing List. To manage your subscription, please visit
+the mailing list homepage: TC-11 Mailing List Homepage.
+
+------------------------------------------------------------------------
+1 Message from the Editor
+------------------------------------------------------------------------
+
+With the ICDAR paper submission deadline now rapidly approaching (MARCH
+15TH), this month's newsletter is full of related announcements, for the
+Doctoral Consortium, ICDAR 2017 award nominations, workshops, and
+competitions.
+
+In other news, IJDAR is soliciting papers for a special issue on Deep
+Learning methods for document analysis and recognition, and new data
+sets containing document images captured using mobile devices have been
+posted on the TC-11 web site.
+
+Finally, on the career front, new PhD and Postdoctoral Fellow positions
+are available at Uppsala University. Be sure to tell your students and
+colleagues about these excellent opportunities!
+
+Our apologies for the delay with this month's newsletter (admittedly,
+being released a bit into the next month!). The good news is that this
+happened largely because of all the activity currently going on in the
+TC-11 community.
+
+In the next newsletter, we expect to announce the location for DAS 2018.
+Stay tuned!
+
+RICHARD ZANIBBI, TC-11 COMMUNICATIONS OFFICER
+(rxzvcs@rit.edu)
+
+------------------------------------------------------------------------
+2 Dates and Deadlines
+------------------------------------------------------------------------
+
+-   MARCH 15, 2017: ICDAR 2017, Kyoto, Japan (November 10-15, 2017)
+    (http://www.iapr.org/icdar2017)
+-   APRIL 8, 2017: GCPR 2017, Basel, Switzerland (September 13-15, 2017)
+    (https://gcpr2017.dmi.unibas.ch/en)
+-   MAY 15, 2017: Nominations for ICDAR 2017 Awards
+-   JULY 15, 2017: ICDAR Doctoral Consortium Applications
+-   AUGUST 31, 2017: IJDAR Special Issue Submissions: _Deep Learning for
+    Document Analysis and Recognition_
+-   NOV. 15, 2017: ICPRAI 2018, Montreal, Canada (May 14-17, 2018)
+     (http://users.encs.concordia.ca/~icprai18/index.html)
+-   MARCH 2, 2018: ICFHR 2018, Niagara Falls, USA (August 6-8, 2018)
+    (http://www.cs.rit.edu/~icfhr2018)
+
+UPCOMING CONFERENCES
+
+-   DAS 2018, TBD
+-   ICFHR 2020, Dortmund, Germany (September 8-10, 2020)
+
+
+------------------------------------------------------------------------
+3 NEW DATASETS
+------------------------------------------------------------------------
+
+The following datasets were recently added to the TC-11 Datasets
+Collection.
+
+-   ICDAR'15 SMARTPHONE DOCUMENT CAPTURE AND OCR COMPETITION
+-   Challenge 1: Document localization in video
+-   Challenge 2: Document localization and recognition (OCR)
+-   UNIVERSITY OF LA ROCHELLE - SmartDoc QA: baseline benchmark for
+    quality assessment methods for mobile captured documents
+
+
+------------------------------------------------------------------------
+4 IJDAR SPECIAL ISSUE: DEEP LEARNING FOR DOCUMENT ANALYSIS 
+  AND RECOGNITION
+------------------------------------------------------------------------
+
+In recent years, applying Deep Learning techniques to Document Analysis
+and Recognition (DAR) tasks has produced significant performance gains.
+These have included impressive advances in handwriting recognition,
+word-spotting in document images, document segmentation, and text
+detection in natural scenes.
+
+This special issue aims to report new advances in DAR using deep
+learning methods. Articles presenting reviews, perspectives, new methods
+and applications in DAR are cordially invited. Topics of interest
+include, but are not limited to uses of Deep Learning for:
+
+-   Document image processing and segmentation
+-   Layout analysis
+-   Character and text recognition
+-   Scene text detection and recognition
+-   Writer identification and signature analysis
+-   Document retrieval
+-   Context modeling
+-   Graphics and symbol recognition
+-   Other DAR tasks
+
+Paper submissions are due AUGUST 31, 2017. For further information,
+please see the Call for Submissions.
+
+KOICHI KISE, DANIEL LOPRESTI AND SIMONE MARINAI, IJDAR EDITORS-IN-CHIEF
+( kise@cs.osakafu-u.ac.jp, lopresti@cse.lehigh.edu,
+simone.marinai@unifi.it )
+
+
+------------------------------------------------------------------------
+5 ICDAR 2017
+------------------------------------------------------------------------
+
+5.1 Call for Nominations: ICDAR 2017 Awards
+------------------------------------------------------------------------
+NOMINATIONS DUE: May 15, 2017
+
+The ICDAR Award Program is an established program designed to recognize
+individuals who have made outstanding contributions to the field of
+Document Analysis and Recognition in one or more of the following areas:
+
+-   Research
+-   Training of students
+-   Research/Industry interaction
+-   Service to the profession
+
+Every two years, two awards categories are presented. Namely, the
+IAPR/ICDAR Young Investigator Award (less than 40 years old at the time
+the award is made), and the IAPR/ICDAR Outstanding Achievements Award.
+Each award will consist of a token gift and a suitably inscribed
+certificate. The recipient of the Outstanding Achievements award will be
+invited to give the opening key note speech at the ICDAR 2015
+conference, introduced by the recipient from the previous conference.
+
+Nominations are invited for the ICDAR 2017 Awards in both categories.
+
+The nomination packet should include the following:
+
+1.  A nominating letter (1 page) including a brief citation to be
+    included in the certificate.
+2.  A brief vitae (2 pages) of the nominee highlighting the
+    accomplishments being recognized.
+3.  Supporting letters (1 page each) from 3 active researchers from at
+    least 3 different countries.
+
+A nomination is usually put forward by a researcher (preferably from a
+different Institution than the nominee) who is knowledgeable of the
+scientific achievements of the nominee, and who organizes letters of
+support.
+
+Submission procedure is strictly confidential, and self-nominations are
+not allowed.
+
+Please send nominations packets electronically to the Awards Committee
+Co-Chairs Dimosthenis Karatzas (dimos@cvc.uab.es) and Bart Lamiroy
+(bart.lamiroy@loria.fr). The deadline for receipt of nominations is May
+15th, 2017 but early submissions are strongly encouraged.
+
+The final decision will be made by the Awards Committee which is
+composed of the following members (ICDAR advisory board and previous
+awardees): Dimosthenis Karatzas, Bart Lamiroy, Dan Lopresti, Jean-marc
+Ogier, Josep Llados, Simone Marinai, Cheng-Lin Liu, Marcus Liwicki
+(_2015 IAPR/ICDAR Young Investigator Award recipient_), Venu Govindaraju
+(_2015 IAPR/ICDAR Outstanding Achievements Awards recipient_)
+
+DIMOSTHENIS KARATZAS, IAPR TC-11 CHAIR
+(dimos@cvc.uab.es)
+
+
+5.2 ICDAR 2017 Doctoral Consortium
+------------------------------------------------------------------------
+
+In 2011, the first Doctoral Consortium in the Document Analysis
+community was organized in conjunction with the International Conference
+on Document Analysis and Recognition (ICDAR). This has led to successful
+successor events at ICDAR 2013 and ICDAR 2015. The tradition of having a
+Doctoral Consortium as a satellite event to the ICDAR main conference
+will be continued at ICDAR 2017 in Kyoto, Japan.
+
+The goal of the ICDAR 2017 Doctoral Consortium is to create an
+opportunity for Ph.D. students to test their research ideas, present
+their current progress and future plans, and receive constructive
+criticism and insights related to their future work and career
+perspectives. A mentor (a senior researcher who is active in the field)
+will be assigned to each student to provide individual feedback. In
+addition, students will have the opportunity to present an overview of
+their research plan during a special poster session.
+
+Participation in the ICDAR 2017 Doctoral Consortium will be limited to
+25 students. Prospective participants are encouraged to submit their
+application by July 15 (submission procedure to be announced). The
+Doctoral Consortium Chairs will then review all applications received.
+Preference will be given to students who are at a stage in their studies
+most likely to benefit (i.e., they have identified a research direction
+and published some initial results, but the thesis is not yet set in
+stone).
+
+Participation to the Doctoral Consortium will be free for all accepted
+students, i.e., there will be no extra registration fees!
+
+The ICDAR 2017 Doctoral Consortium will take place the day before the
+main conference, i.e., on Sunday, November 12.
+
+IMPORTANT DATES
+- Submission deadline: July 15
+- Doctoral Consortium: November 12
+
+We are looking forward to your participation!
+
+VÉRONIQUE EGLIN & RAFAEL DUEIRE LINS, ICDAR 2017 DOCTORAL CONSORTIUM
+CO-CHAIRS
+( veronique.eglin@insa-lyon.fr, rdl.ufpe@gmail.com )
+
+
+5.3 ICDAR 2017: Accepted Workshops and Tutorials - (repost)
+------------------------------------------------------------------------
+
+Nine workshops and three tutorials will be offered at ICDAR 2017. You
+can find the names and organizers for each below. Please direct any
+questions to the workshop and/or tutorial chairs (contact information is
+provided below).
+
+Workshops
+
+-   HDI 2017: First International Workshop on Human-Document Interaction
+    _Jean-Christophe Burie, Mickaël Coustaty, Dimosthenis Karatzas and
+    Koichi Kise_
+-   CBDAR 2017: 7th International Workshop on Camera-Based Document
+    Analysis and Recognition
+    _Lluis Gomez-Bigorda, Muhammad Muzzamil Luqman and Dimosthenis
+    Karatzas_
+-   MANPU 2017: 2nd International Workshop on coMics Analysis,
+    Processing and Understanding
+    _Jean-Christophe Burie, Toshihiko Yamasaki and Motoi Iwata_
+-   WML ICDAR: Workshop on Machine Learning
+    _Umapada Pal and Eric Granger_
+-   HIP 2017: 4th International Workshop on Historical Document Imaging
+    and Processing
+    _Andreas Fischer, Angelika Garz, Kengo Terasawa and Bill Barrett_
+-   IWCDF 2017: 1st International Workshop on Computational Document
+    Forensics
+    _Jean-Marc Ogier, Utpal Garain and Apostolos Antonacopoulos_
+-   ICDAR-OST: 1st International Workshop on Open Services and Tools for
+    Document Analysis
+    _Marcel Würsch and Joseph Chazalon_
+-   GREC: 12th International Workshop on Graphics Recognition
+    _Alicia Fornés and Bart Lamiroy_
+-   MOCR: 6th International Workshop on Multilingual OCR
+    _Venu Govindaraju, Prem Natarajan, Santanu Chaudhury and Srirangaraj
+    Setlur_
+
+Tutorials
+
+Each of tutorial will last half a day.
+
+-   RTRS: Building a Robust Text Reading System for Unconstrained Scene
+    Images
+    _Zhizhong Su and Chengquan Zhang_
+-   GMPRDIA: Graph-based Methods in Pattern Recognition and Document
+    Image Analysis
+    _Anjan Dutta, Muhammad Muzzamil Luqman, Josep Lladós Canet,
+    Jean-Marc OGIER_
+-   WS: Word Spotting: From Bag-of-Features to Deep Learning
+    _Gernot A. Fink_
+
+MICHAEL BLUMENSTEIN AND UMAPADA PAL, ICDAR 2017 WORKSHOP CHAIRS
+(Michael.Blumenstein@uts.edu.au, umapada@isical.ac.in)
+
+SIMONE MARINAI AND JOSEP LLADOS, ICDAR 2017 TUTORIAL CHAIRS
+(simone.marinai@unifi.it, josep@cvc.uab.es)
+
+
+5.4 ICDAR 2017 Competition -- RRC-MLT : Call For Participation
+------------------------------------------------------------------------
+
+ROBUST READING COMPETITION: CHALLENGE ON MULTI-LINGUAL SCENE TEXT
+DETECTION AND SCRIPT IDENTIFICATION
+
+Download the call here: http://rrc.cvc.uab.es/files/RRC-MLT-2017-CFP.pdf
+
+We invite you to participate in our challenge on multi-lingual scene
+detection and script identification. This year: more scenes and more
+languages in scene text images!
+
+See more information at our website: http://rrc.cvc.uab.es/?ch=8
+
+NIBAL NAYEF, RRC-MLT COMPETITION ORGANIZER
+(nibal.nayef@univ-lr.fr)
+
+
+5.5 ICDAR 2017 Competition -- Post-OCR Text Correction: Call for Participation
+------------------------------------------------------------------------
+
+http://l3i.univ-larochelle.fr/ICDAR2017PostOCR
+
+The goal of this competition is to improve/denoise OCR-ed texts, based
+on an original corpus of OCRed documents composed of 12M characters
+(2.1M tokens) aligned with their corresponding Gold Standard, with an
+equal share of English- and French-written materials. There are two
+independent subtasks: 1) Detection of OCR errors, and 2) Correction of
+OCR errors. A competition report including both the description of the
+methodology and a comparative analysis of participants' performances
+will be submitted for publication at ICDAR 2017.
+
+IMPORTANT DATES
+* Training dataset available online : End of Feb. 2017
+* Registration deadline : 30th March 2017
+* Result submission : 15th June 2017
+
+To participate, please contact the competition organizers below.
+
+GUILLAUME CHIRON (BNF/L3I), ANTOINE DOUCET (L3I), AND JEAN-PHILIPPE
+MOREUX (BNF), COMPETITION ORGANIZERS
+(guillaume.chiron@bnf.fr, antoine.doucet@univ-lr.fr,
+jean-philippe.moreux@bnf.fr)
+
+
+5.6 ICDAR 2017 Competitions : An Overview - (repost)
+------------------------------------------------------------------------
+
+We are pleased to announce that the ICDAR'17 that will be held in Kyoto
+(November, 10th-15th) will organize a set of competitions dedicated to a
+large set of document analysis problems. You are cordially invited to
+participate in this scientific event that will be a very good
+opportunity to objectively compare the quality of algorithms in
+different categories of challenges. PLEASE CONSIDER SUBMITTING YOUR
+ALGORITHM(S) TO ALL COMPETITIONS IN THE SAME CATEGORY, as we asked the
+individual competition organizers to synchronize their evaluation
+metrics, if possible. You will find below the different categories of
+competitions, and the URL of their respective website, that will allow
+you to get all the required information for participating.
+
+-   CATEGORY : HANDWRITTEN HISTORICAL DOCUMENT LAYOUT RECOGNITION
+    -   Competition on Baseline Detection in Archival Documents :
+        https://scriptnet.iit.demokritos.gr/competitions/5/
+    -   Competition on Layout Analysis for Challenging Medieval
+        Manuscripts :
+        http://diuf.unifr.ch/main/hisdoc/icdar2017-hisdoc-layout-comp
+    -   Competition on Historical Book Analysis :
+        http://icdar2017hba.litislab.eu
+-   CATEGORY : HISTORICAL HANDWRITTEN SCRIPT ANALYSIS
+    -   Competition on the Classification of Medieval Handwritings in
+        Latin Script : http://icfhr2016-clamm.irht.cnrs.fr/icdar-2017/
+    -   Competition on Historical Document Writer Identification :
+        http://scriptnet.iit.demokritos.gr/competitions/6/
+    -   Competition on Multi-script Writer Identification Using
+        LAMIS-MSHD and CERUG Databases :
+        https://icdar2017cmswi.sciencesconf.org/
+-   CATEGORY : CHARACTER/WORD SPOTTING
+    -   Competition on Query-by-Example Glyph Spotting of Southeast
+        Asian Palm Leaf Manuscript Images :
+        http://amadi.univ-lr.fr/ICDAR2017_Competition/
+    -   Handwritten Keyword Spotting Competition : _TBA_
+-   CATEGORY : HANDWRITING RECOGNITION
+    -   Competition on Handwritten Text Recognition on the READ Dataset
+        : https://scriptnet.iit.demokritos.gr/competitions/4/
+    -   Competition on Information Extraction in Historical Handwritten
+        Records : http://www.cvc.uab.es/5cofm/competition/
+-   CATEGORY : DOCUMENT IMAGE BINARIZATION
+    -   Document Image Binarization Competition :
+        https://vc.ee.duth.gr/dibco2017/
+-   CATEGORY : DOCUMENT RECOGNITION (LAYOUT ANALYSIS & TEXT RECOGNITION)
+    -   Competition on Recognition of Documents with Complex Layouts :
+        http://www.primaresearch.org/RDCL2017/
+    -   Competition on Early Indian Printed Documents :
+        http://www.primaresearch.org/REID2017/
+    -   Competition on Page Object Detection in Document Images :
+        http://www.icst.pku.edu.cn/cpdp/ICDAR2017_PODCompetition/index.html
+-   CATEGORY : DOCUMENT DOCUMENT RECONSTRUCTION
+    -   Smartphone-captured Document Image Reconstruction from Multiple
+        Views : http://smartdoc.univ-lr.fr
+-   CATEGORY : POST OCR CORRECTION
+    -   Competition on Post-OCR Text Correction :
+        http://l3i.univ-larochelle.fr/ICDAR2017PostOCR
+-   CATEGORY : ROBUST READING COMPETITIONS
+    -   Competition on Reading Chinese Text in the Wild :
+        http://mclab.eic.hust.edu.cn/icdar2017chinese/
+    -   Challenge on COCO-Text : http://rrc.cvc.uab.es/?ch=5
+    -   Challenge on Text Extraction from Biomedical Literature Figures
+        : http://prir.ustb.edu.cn/DeTEXT/ICDAR2017Competition/
+    -   Challenge on Robust Reading Challenge on Omnidirectional Video :
+        http://rrc.cvc.uab.es/?ch=7
+    -   Competition on Multi-lingual scene text detection and script
+        identification : http://rrc.cvc.uab.es/?ch=8
+-   CATEGORY : TEXT IN VIDEO
+    -   Competition on Arabic Text Detection and Recognition in
+        Multiresolution Video Frames ̶ AcTiVComp’17 :
+        http://diuf.unifr.ch/diva/AcTiVComp/index.html
+    -   Competition on Video Script Identification : TBA
+-   CATEGORY : FORENSICS
+    -   Competition on File Type and Altered Image Identification :
+        http://icsdweb.aegean.gr/icdar2017
+-   CATEGORY : MISCELLANEOUS COMPETITIONS
+    -   Competition on Multi-font and Multi-size Digitally Represented
+        Arabic Text :
+        http://diuf.unifr.ch/diva/APTI/competitionICDAR2017.html
+
+Looking forward to meeting you in Kyoto.
+
+Kind regards,
+MARCUS LIWICKI & JEAN-MARC OGIER, ICDAR 2017 COMPETITION CHAIRS
+(liwicki@cs.uni-kl.de, president.larochelle@univ-lr.fr)
+
+
+------------------------------------------------------------------------
+6 CAREERS
+------------------------------------------------------------------------
+
+6.1 Open PhD and Postdoc Positions in Handwritten Text Recognition at 
+    Uppsala University (Sweeden)
+------------------------------------------------------------------------
+
+At Uppsala University we are seeking persons who would like to work in
+the area of handwritten text recognition. The positions will allow you
+to work with machine learning algorithms on high performance computers.
+WE ARE SEEKING ONE POSTDOC AND ONE PHD STUDENT that would like to work
+in an interesting and expanding research environment.
+
+-   POSTDOCTORAL POSITION:
+    http://www.uu.se/en/about-uu/join-us/details/?positionId=133965
+-   Description:
+    http://essenceofescience.se/wp-content/uploads/2017/01/Handwritten_text.pdf
+-   PHD POSITION:
+    http://www.uu.se/en/about-uu/join-us/details/?positionId=131835
+-   Description:
+    http://www.math.uu.se/digitalAssets/396/c_396868-l_1-k_hast.pdf
+
+Please contact Dr. Anders Hast for more information:
+anders.hast@it.uu.se For more information about the research group,
+please see: https://www.it.uu.se/research/project/q2b
+
+ANDERS HAST, ASSOCIATE PROFESSOR, UPPSALA UNIVERSITY
+(anders.hast@it.uu.se)
+
+------------------------------------------------------------------------
+IAPR TC-11 HOMEPAGE: http://www.iapr-tc11.org
+
+The IAPR is the International Association for Pattern Recognition.
+IAPR's Technical Committee No. 11 (TC-11) includes researchers and
+practitioners working with Optical Character Recognition (OCR), and more
+generally the analysis and recognition of information in documents.
+
+------------------------------------------------------------------------
+

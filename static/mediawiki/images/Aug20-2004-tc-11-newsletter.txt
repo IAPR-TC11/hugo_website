@@ -1,0 +1,341 @@
+
+aug20-2004-tc-11-newsletter
+
+
+
+Dear colleagues,
+
+
+
+  here is some conference information and there are
+
+  some job positions (bottom), as collected by Karl Tombre
+
+  and reformatted for you by yours truly.
+
+  Looking forward to meet at ICPR if applicable,
+
+  
+
+  Best regards,
+
+  
+
+Lambert
+
+
+
+.................................................................
+
+CONFERENCES
+
+
+
+
+
+- MVA'2005 - IAPR CONFERENCE ON MACHINE VISION APPLICATIONS
+
+  Tsukuba Science City, Japan - May 16-18, 2005
+
+  Paper submission deadline: November 8, 2004
+
+  More information: http://www.cvl.iis.u-tokyo.ac.jp/mva/
+
+
+
+- IEEE  Winter Vision Multi-Meeting Jan 5-7, Breckenridge Colorado
+
+  co-location of  IEEE WACV, IEEE Motion and PETS
+
+
+
+  IEEE Workshop on Application on Computer Vision (WACV2005)
+
+  More Info:  http://wacv2005.vast.uccs.edu
+
+
+
+  IEEE Workshop on Motion  (Motion 2005)
+
+  More Info:  http://motion2005.vast.uccs.edu
+
+
+
+  Performance Evaluation of Tracking Systems (PETS2005)
+
+  Submission Deadlines (tentative) October 15, 2004
+
+  More Info:  http://pets2005.vast.uccs.edu
+
+
+
+- ICASSP 2005
+
+  March 19-23, 2005 - Philadelphia
+
+  Submission deadline: September 17, 2004
+
+  More info: http://www.icassp2005.com/
+
+
+
+- Fifth International Conference on Scale-Space 
+
+  and PDE Methods in Computer Vision
+
+  Hofgeismar, Germany, April 7-9, 2005
+
+  Paper submission: October 1, 2004
+
+  More info: http://www.scalespace.org/call.html
+
+
+
+- SAC 2005 - 20th ACM Symposium on Applied Computing
+
+  Document Engineering Track
+
+  Santa Fe - March 13-17, 2005
+
+  Submission deadline: September 3, 2004
+
+  More info: http://www.acm.org/conferences/sac/sac2005/
+
+
+
+- GbR'2005 - 5th IAPR-TC15 Workshop on Graph based 
+
+  representations for pattern recognition
+
+  April 11-13, 2005 - POITIERS - FRANCE
+
+  Web: http://leri.univ-reims.fr/~gbr
+
+  Deadline for paper submission:     October   1, 2004
+
+
+
+- MLDM`2005 - 4rd Intern. Conference on Machine Learning 
+
+  and Data Mining in Pattern Recognition
+
+  Renaissance Hotel Leipzig / Germany, July 9-11, 2005
+
+  IAPR TC17 event
+
+  Deadline for paper submission      January, 10th 2005
+
+  Web: http://www.mldm.de
+
+
+
+- QCAV'2005 - 7th International Conference on Quality Control 
+
+  by Artificial Vision Nagoya, Japan
+
+  Submission deadline : 1 Oct 2004
+
+  Web: http://www.koshi-lab.sccs.chukyo-u.ac.jp/QCAV2005/index.html
+
+
+
+- BV&AI 2005 - 1st International Symposium on "Brain, Vision 
+
+  and Artificial Intelligence"
+
+  Naples-Italy, October 19-21, 2005
+
+  Web: http://bvai.cib.na.cnr.it/BVAI2005
+
+  Paper Submission                15 March 2005
+
+  
+
+- ICDAR'05 - 8th International Conference on Document 
+
+  Analysis and Recognition 
+
+  Seoul (Korea) - August 29 - September 1, 2005.
+
+  IAPR TC10 and TC11 event.
+
+  Paper submission deadline: January 31, 2005
+
+  More information: http://www.icdar2005.org
+
+
+
+- GREC'05 - Sixth International Workshop on Graphics Recognition
+
+  Hong Kong, China. August 25-26, 2005.
+
+  IAPR TC10 event
+
+  Paper submission deadline: April 18, 2005
+
+  More information: http://www.cs.cityu.edu.hk/grec2005
+
+
+
+- ICIAP 2005 - 13th INTERNATIONAL CONFERENCE ON 
+
+  IMAGE ANALYSIS AND PROCESSING
+
+  Cagliari, Italy, September 6-8 2005
+
+  IAPR sponsored
+
+  Deadline for paper submission: February 15th 2005
+
+  Web: http://www.iciap2005.it
+
+
+
+- DGCI 2005 - 12th International Conference on Discrete Geometry 
+
+  for Computer Imagery
+
+  April 13-15, 2005, Poitiers, France
+
+  IAPR sponsored
+
+  Paper Submission deadline: 1 October 2004
+
+  More info: http://www.sic.sp2mi.univ-poitiers.fr/dgci/
+
+
+
+- PReMI'05 - First International Conference on Pattern 
+
+  Recognition and Machine Intelligence
+
+  Indian Statistical Institute, 
+
+  Kolkata,INDIA - December 18-22, 2005
+
+  IAPR sponsored
+
+  Full Paper submission :         February 15, 2005
+
+  URL: http//www.isical.ac.in/~premi05
+
+
+
+- IEEE Winter Vision Multi-Meeting Jan 5-7, Breckenridge Colorado
+
+ (co-location of IEEE WACV, IEEE Motion and PETS)
+
+
+
+ IEEE Workshop on Application on Computer Vision (WACV2005)
+
+ Submission Deadline Paper Abstracts July 23,  Full  Papers July 31
+
+ Demo/Development Abstracts Due  Nov 12
+
+ Jan 5-7, Breckenridge Colorado
+
+ More Info:  http://wacv2005.vast.uccs.edu
+
+
+
+ IEEE Workshop on Motion  (Motion 2005)
+
+ Submission Deadline Abstracts July 24,  Papers July 31
+
+ Jan 5-6, Breckenridge Colorado
+
+ More Info:  http://motion2005.vast.uccs.edu
+
+
+
+ Performance Evaluation of Tracking Systems (PETS2005)
+
+ Submission Deadlines (tentative) October 15, 2004
+
+ Jan 7, Breckenridge Colorado
+
+ More Info:  http://pets2005.vast.uccs.edu
+
+
+
+- IEEE International Workshop on Genomic Signal Processing and Statistics
+
+ Sunday, 22 May 2005  -  Tuesday, 24 May 2005
+
+ Sponsored by IEEE Signal Processing Society with support from Brown University Newport, Rhode Island
+
+ Submission deadline: December 1, 2004
+
+ More info: http://binary.engin.brown.edu/gsps05/index.htm
+
+
+
+- IJDAR - International Journal on Document Analysis and Recognition Special Issue Current Advances in Graphics Recognition
+
+ Submission deadline: February 20, 2005
+
+ IJDAR submission site: http://mc.manuscriptcentral.com/ijdar
+
+
+
+- The electronic journal ELCVIA, Electronic letters on Computer Vision and Image Analysis, starts a period of consolidation with renewed structure and improved resources. ELCVIA offers the possibility to communicate scientific ideas using web support and multimedia facilities (videos, presentations, etc). The first revision process of the submitted articles is intended to be covered in one month.
+
+ More information: http://elcvia.cvc.uab.es
+
+................................................................
+
+  
+
+  
+
+JOB POSITIONS
+
+
+
+- Post-doc position at Imagelab laboratory, University of 
+
+  Modena and Reggio Emilia, Italy. The position will be for a 
+
+  full year (starting from January 2005), with the possibility 
+
+  to extend it for the second year
+
+
+
+  Topics related to computer vision, pattern recognition, and
+
+  image processing.
+
+
+
+  Applications: send your CV (in english), with list of publications 
+
+  included, by email to Prof. Rita Cucchiara, 
+
+  email: rita.cucchiara@unimore.it.
+
+  Closing date for applications is 30 September 2004 and the 
+
+  selection will be made before the end of October.
+
+
+
+- 3 Research Fellow Posts in Computer Vision at The University 
+
+  of Reading
+
+  For more information please contact Dr James Ferryman (Email:
+
+  j.m.ferryman@reading.ac.uk). More details
+
+  on the projects can be found respectively at:
+
+  http://europa.eu.int/comm/research/aeronautics/info/news/news26_en.html
+
+  and
+
+  http://europa.eu.int/comm/research/aeronautics/info/news/news24_en.html
+
+................................................................
+

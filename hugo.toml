@@ -1,0 +1,49 @@
+# The real address is passed in at build time by the GitHub Pages workflow.
+baseURL = "https://www.iapr-tc11.org/"
+languageCode = "en"
+title = "IAPR TC11"
+# Migrated content links to /mediawiki/images/... and other root paths; make them
+# respect baseURL so the site also works under a sub-path (e.g. user.github.io/repo/).
+canonifyURLs = true
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  fullName = "IAPR Technical Committee 11"
+  subtitle = "Document Analysis and Recognition"
+  description = "IAPR TC11 is the International Association for Pattern Recognition's Technical Committee on Document Analysis and Recognition."
+  mailingList = "https://www.jiscmail.ac.uk/cgi-bin/webadmin?SUBED1=iapr-tc11&A=1"
+  datasetsPortal = "https://datasets.iapr-tc11.org"
+  x = "https://twitter.com/iapr_tc11"
+  iapr = "https://iapr.org"
+
+[markup.goldmark.renderer]
+  # migrated pages keep complex wiki tables as raw HTML
+  unsafe = true
+[markup.goldmark.parser.attribute]
+  title = true
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
+
+[menus]
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 10
+  [[menus.main]]
+    name = "Events"
+    pageRef = "/events"
+    weight = 20
+  [[menus.main]]
+    name = "Datasets"
+    pageRef = "/resources/datasets"
+    weight = 30
+  [[menus.main]]
+    name = "Resources"
+    pageRef = "/resources"
+    weight = 40
+  [[menus.main]]
+    name = "Newsletters"
+    pageRef = "/newsletters"
+    weight = 50

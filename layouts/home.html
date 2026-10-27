@@ -1,0 +1,40 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">International Association for Pattern Recognition</p>
+    <h1>Technical Committee 11<br><span>Document Analysis and Recognition</span></h1>
+    <p class="lead">{{ .Params.lead }}</p>
+    <p class="actions">
+      <a class="button" href="{{ site.Params.mailingList }}">Join the mailing list</a>
+      <a class="button ghost" href="{{ "/about/" | relURL }}">About TC11</a>
+    </p>
+  </div>
+</section>
+
+<div class="wrap home-grid">
+  <section class="prose">
+    {{ .Content }}
+  </section>
+
+  <aside class="home-side">
+    <h2>Latest newsletters</h2>
+    <ul class="latest">
+      {{ range first 4 (where (where site.RegularPages "Section" "newsletters") "Params.date" "!=" nil).ByDate.Reverse }}
+        <li><a href="{{ .RelPermalink }}">{{ .Date | time.Format "January 2006" }}</a></li>
+      {{ end }}
+    </ul>
+    <p><a href="{{ "/newsletters/" | relURL }}">Full archive since 2000 →</a></p>
+  </aside>
+</div>
+
+<section class="cards-band">
+  <div class="wrap cards">
+    {{ range .Params.cards }}
+      <a class="card" href="{{ .url | relURL }}">
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </a>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

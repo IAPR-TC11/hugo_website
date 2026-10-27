@@ -1,0 +1,66 @@
+		IAPR TC11 Newsletter
+		  January 17, 2005
+
+
+Message from the Chairs
+=======================
+
+Dear members of the document processing community,
+
+Happy New Year and welcome to the IAPR TC11 (Reading Systems) mailing
+list! This list will be used to post information on various scientific
+activities of interest to this community, including conference announcements,
+job postings, announcements of open software and databases, etc.
+
+To reduce email traffic, these announcements will be bundled together and
+sent in a newsletter every one to two months, unless an urgent announcement
+arises which justifies immediate dissemination. You are encouraged to
+check the TC11 website at http://www.iapr-tc11.org for the latest updates in
+between newsletters.
+
+To submit material to be included in the next newsletter, please
+email to Dr. Jianying Hu at jyhu@us.ibm.com.
+
+If you wish to unsubscribe from this list at any time, simply
+send email to majordomo@iapr-tc11.org with "unsubscribe tc11" as the first line 
+of the message.
+
+
+Best wishes,
+
+IAPR TC11 Chair, Dr. Jianying Hu
+     Vice Chair, Dr. Apostolos Antonacopoulos
+
+
+ANNOUNCEMENTS
+=============
+
+- HIP 2005 - 2nd Int'l Workshop on Human Interactive Proofs & CAPTCHAs
+  Bethlehem, PA -- May 18-20, 2005
+  Regular paper submission deadline:  January 15, 2005
+  Up to date info:  http://www.cse.lehigh.edu/prr/hip2005
+  Inquiries:  hip2005@cse.lehigh.edu
+----------------------------------------------------------------------------------------------
+
+- IGS 2005 --  12th Biennial Conference of the International Graphonomics Society
+  http://www.igs2005.unicas.it
+
+  Important Dates:
+  Paper submission: January 10, 2005
+  Acceptance notification: March 15, 2005
+  Camera-ready papers: April 30, 2005
+  Author registration: April 30, 2005 
+-----------------------------------------------------------------------------------------------
+
+- ICDAR2005 -- 8th International Conference on Document Analysis and Recognition
+  
+  The submission deadline has been postponed to February 28.
+  Check http://www.icdar2005.org/ for details.
+-----------------------------------------------------------------------------------------------
+
+- International Journal on Document Analysis and Recognition
+  Special issue on the Analysis of Historical Documents
+
+  Deadline: February 15, 2005
+  Check http://www.csc.liv.ac.uk/~prima/IJDAR/IJDAR-SI-AHD.pdf
+-----------------------------------------------------------------------------------------------

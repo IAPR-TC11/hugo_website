@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="wrap with-aside">
+  <article class="prose">
+    <h1>{{ .Title }}</h1>
+    {{ partial "page-meta.html" . }}
+    {{ .Content }}
+  </article>
+  {{ partial "section-nav.html" . }}
+</div>
+{{ end }}

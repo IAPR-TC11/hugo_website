@@ -1,0 +1,119 @@
+============================================================================
+
+                       IAPR TC-11 Newsletter
+                          September 2012
+                     http://www.iapr-tc11.org
+
+========== Contents ========================================================
+
+* Message from the Editor
+
+* Dates 'n' Deadlines
+  - ICDAR 2013, Washington, USA, February 1, 2013
+
+* Announcements
+  - ICFHR 2016: First Announcement
+  - Update on ICFHR 2014
+
+* Call for Contributions
+
+============================================================================
+
+
+========== Message from the Editor =========================================
+
+Welcome to the September edition of our TC-11 newsletter. Two weeks ago
+I attended ICFHR 2012, which was held near Bari in Apulia, Italy. The
+organizers put together an interesting scientific program. Furthermore,
+participants could enjoy several social events and various musical
+performances during the conference, which makes ICFHR 2012 the most musical
+one of all ICFHR conferences to date.
+
+In Bari also the venue for ICFHR 2016 was decided. It will be organized by
+Chen-Lin Liu and Youbin Chen in Shenzen, China.
+
+The next ICFHR conference - ICFHR 2014 - will be organized in two years from
+now by Basilis Gatos and colleagues in Crete, Greece.
+
+Best regards,
+
+Gernot A. Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@udo.edu
+
+============================================================================
+
+
+========== Dates 'n' Deadlines =============================================
+
+Event/Location/Web:		Event Date:	Deadline (paper submission):
+----------------------------------------------------------------------------
+* ICDAR 2013, Washington, USA		August 25-28, 2013	February 1, 2013
+  (http://www.icdar2013.org/)
+
+	- Workshop proposals:					November 1, 2012
+	- Tutorial proposals:					November 1, 2012
+	- Competition proposals:				November 1, 2012
+
+* ACPR 2013, Okinawa, Japan		November 5-8, 2013	June 10, 2013
+  (http://www.am.sanken.osaka-u.ac.jp/ACPR2013/)
+
+============================================================================
+
+
+========== ICFHR 2016: First Announcement ==================================
+
+The 15th International Conference on Frontiers of Handwriting Recognition
+(ICFHR 2016) will be held in Shenzhen, China, on October 24-16, 2016. Dr.
+Cheng-Lin Liu (Institute of Automation of Chinese Academy of Sciences) and Dr.
+Youbin Chen (Graduate School at Shenzhen, Tsinghua University), will serve the
+general chairs.
+
+Cheng-Lin Liu
+ICFHR 2016 Co-Chair
+
+============================================================================
+
+
+========== Update on ICFHR 2014 ===========================================
+
+ICFHR will be organized in Crete island, Greece, in September 2014
+
+The 14th International Conference on Frontiers in Handwriting
+Recognition (ICFHR 2014) will be held in Crete island, Greece, in
+September 2014. It will be organized by Basilis Gatos (National Center
+for Scientific Research "Demokritos" - Institute of Informatics
+and Telecommunications, Greece), Vassilis Katsouros ("Athena" Research
+and Innovation Center - Institute for Language and Speech Processing,
+Greece) and Ioannis Pratikakis (Democritus University of Thrace -
+Department of Electrical and Computer Engineering, Greece).
+
+Basilis Gatos
+ICFHR 2014 Co-Chair
+
+===========================================================================
+
+
+========== Call for Contributions ==========================================
+
+This newsletter needs your support in order to provide useful information
+to the TC11 community. Therefore, please contribute relevant news by sending
+a short notice to the newsletter editor Gernot A. Fink <Gernot.Fink@udo.edu>.
+
+Such news could be the obvious announcements of conferences and workshops,
+job opportunities, reports on past conferences, book reviews, or anything
+that might be of interest to a wider audience involved in the construction of
+reading systems.
+
+============================================================================
+
+
+========== Subscription Information ========================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To 
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================
+

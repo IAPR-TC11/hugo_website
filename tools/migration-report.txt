@@ -1,0 +1,221 @@
+== newsletter duplicates (kept longest) (7)
+   2017-01: kept 516 'Newsletter 2017 01 29', dropped 517 'IAPR TC11 Newsletter 2017 01 29'
+   2017-03: kept 529 'IAPR-TC11: Newsletter 2017 03', dropped 524 'IAPR TC11 Newsletter 2017 03'
+   2017-03: kept 529 'IAPR-TC11: Newsletter 2017 03', dropped 530 'IAPR-TC11: Newsletter 2017/03'
+   2017-09: kept 551 'IAPR-TC11: Newsletter 2017/09', dropped 549 'IAPR-TC11: Newsletter 2018/09'
+   2018-01: kept 565 'IAPR TC11 Newsletter 2018 01', dropped 562 'IAPR-TC11: Newsletter 2018/1'
+   2018-02: kept 569 'IAPR-TC11: Newsletter 2018/2', dropped 567 'IAPR TC11 Newsletter 2018 02'
+   2019-01: kept 602 'IAPR TC11 Newsletter 2019 01b', dropped 600 'IAPR TC11 Newsletter 2019 01'
+
+== files (1)
+   426 uploads copied to static/mediawiki/images/
+
+== converted (179)
+     22 resources/datasets/_index.md  <-  Datasets
+     33 events/archive/iwfhr-1.md  <-  First International Workshop on Frontiers in Handwriting Recognition (IWFHR-1)
+     39 about/research-areas.md  <-  Research Areas
+     40 newsletters/_index.md (pre-2017 list)  <-  Newsletter Archive
+     41 resources/software/algoval.md  <-  Software - Algoval
+     90 newsletters/opinion-corner-2010.md  <-  Newsletter Archive - Discussion on quality control & IAPR
+     92 events/archive/icdar2003-award-ceremony.md  <-  ICDAR2003 Award Ceremony
+    102 events/archive/icdar2003-photos.md  <-  ICDAR2003 Photos
+    230 events/history.md  <-  Conferences
+    232 resources/projects.md  <-  Projects
+    233 resources/forums.md  <-  Forums
+    236 resources/datasets/legacy/das2010-special-session.md  <-  DAS2010 Special Session on Contributed Datasets
+    252 resources/software/_index.md  <-  Software
+    253 resources/datasets/legacy/harbin-institute-of-technology-opening-recognition-corpus-for-chinese-characters.md  <-  Harbin Institute of Technology Opening Recognition Corpus for Chinese Characters (HIT-OR3C)
+    254 resources/datasets/legacy/handwriting-recognition-for-chinese-characters.md  <-  Handwriting recognition for Chinese characters
+    258 resources/datasets/legacy/ibn-sina-a-database-for-research-on-processing-and-understanding-of-arabic-manus.md  <-  IBN SINA: A database for research on processing and understanding of Arabic manuscripts images
+    261 resources/datasets/legacy/character-discovery-in-the-sub-word-shapes.md  <-  Character discovery in the sub-word shapes
+    269 resources/datasets/legacy/iam-online-document-database-iamondo-database.md  <-  IAM Online Document Database (IAMonDo-database)
+    270 resources/datasets/legacy/iamondo-hierarchical-layout-and-full-transcription.md  <-  IAMonDo - Hierarchical Layout and Full Transcription
+    271 resources/datasets/legacy/text-and-non-text-distinction-in-online-handwritten-documents.md  <-  Text and Non-Text Distinction in Online Handwritten Documents
+    272 resources/datasets/legacy/hierarchical-layout-and-full-transcription.md  <-  Hierarchical Layout and Full Transcription
+    276 resources/datasets/legacy/chem-infty-dataset-a-ground-truthed-dataset-of-chemical-structure-images.md  <-  Chem-Infty Dataset: A ground-truthed dataset of Chemical Structure Images
+    277 resources/datasets/legacy/cheminfty-chemical-structure-gt.md  <-  ChemInfty - Chemical Structure GT
+    278 resources/datasets/legacy/table-ground-truth-for-the-uw3-and-unlv-datasets.md  <-  Table Ground Truth for the UW3 and UNLV datasets
+    281 resources/datasets/legacy/benchmarking-of-table-structure-recognition-algorithms.md  <-  Benchmarking of Table Structure Recognition Algorithms
+    287 resources/datasets/legacy/the-doclab-dataset-for-evaluating-table-interpretation-methods.md  <-  The DocLab Dataset for Evaluating Table Interpretation Methods
+    288 resources/datasets/legacy/wang-notation-for-the-doclab-table-dataset.md  <-  Wang Notation for the DocLab Table Dataset
+    289 resources/datasets/legacy/evaluating-web-table-interpretation-methods.md  <-  Evaluating Web-Table Interpretation Methods
+    295 resources/datasets/legacy/devanagari-character-dataset.md  <-  Devanagari Character Dataset
+    296 resources/datasets/legacy/on-line-character-recognition-of-devanagari.md  <-  On-line Character Recognition of Devanagari
+    297 resources/datasets/legacy/by-venue.md  <-  Datasets per Journal / Conference
+    301 resources/datasets/legacy/kaist-scene-text-database.md  <-  KAIST Scene Text Database
+    302 resources/datasets/legacy/kaist-scene-text-ground-truth-text-location-segmantation-and-recognition.md  <-  KAIST Scene Text Ground Truth (text location, segmantation and recognition)
+    305 resources/datasets/legacy/scene-text-localisation-in-the-kaist-dataset.md  <-  Scene Text Localisation in the KAIST Dataset
+    306 resources/datasets/legacy/scene-text-segmentation-in-the-kaist-dataset.md  <-  Scene Text Segmentation in the KAIST Dataset
+    307 resources/datasets/legacy/_index.md  <-  Datasets List
+    324 resources/datasets/legacy/icdar-2005-robust-reading-competitions.md  <-  ICDAR 2005 Robust Reading Competitions
+    328 resources/datasets/legacy/icdar-2003-robust-reading-competitions.md  <-  ICDAR 2003 Robust Reading Competitions
+    333 resources/datasets/legacy/braille-dataset-shiraz-university.md  <-  Braille Dataset - Shiraz University
+    337 events/archive/icdar2015-hosting-bids.md  <-  Bids to Host ICDAR2015
+    344 events/archive/icdar2011-doctoral-consortium.md  <-  ICDAR2011 Doctoral Consortium
+    348 resources/datasets/legacy/letter-block-recognition-in-arabic.md  <-  Letter-block Recognition in Arabic
+    352 resources/datasets/legacy/neocr-natural-environment-ocr-dataset.md  <-  NEOCR: Natural Environment OCR Dataset
+    353 resources/datasets/legacy/text-recognition-in-natural-scenes.md  <-  Text Recognition in Natural Scenes
+    375 resources/datasets/legacy/the-street-view-house-numbers-svhn-dataset.md  <-  The Street View House Numbers (SVHN) Dataset
+    383 resources/datasets/legacy/icdar-2009-signature-verification-competition-sigcomp2009.md  <-  ICDAR 2009 Signature Verification Competition (SigComp2009)
+    385 resources/datasets/legacy/icdar-2011-signature-verification-competition-sigcomp2011.md  <-  ICDAR 2011 Signature Verification Competition (SigComp2011)
+    389 events/das-discussions/_index.md  <-  DAS-Discussion:Index
+    390 events/das-discussions/information-extraction-2010.md  <-  DAS-Discussion:Information Extraction
+    391 events/das-discussions/camera-based-dia.md  <-  DAS-Discussion:Camera-Based DIA
+    396 events/das-discussions/datasets-and-benchmarks.md  <-  DAS-Discussion:Datasets and Benchmarks
+    399 resources/datasets/legacy/icfhr-2010-signature-verification-competition-4nsigcomp2010.md  <-  ICFHR 2010 Signature Verification Competition (4NSigComp2010)
+    400 resources/datasets/legacy/icfhr-2012-signature-verification-competition-4nsigcomp2012.md  <-  ICFHR 2012 Signature Verification Competition (4NSigComp2012)
+    409 resources/datasets/legacy/the-street-view-text-dataset.md  <-  The Street View Text Dataset
+    416 resources/datasets/legacy/msra-text-detection-500-database-msra-td500.md  <-  MSRA Text Detection 500 Database (MSRA-TD500)
+    418 resources/datasets/legacy/crohme-competition-on-recognition-of-online-handwritten-mathematical-expressions.md  <-  CROHME: Competition on Recognition of Online Handwritten Mathematical Expressions
+    435 resources/datasets/legacy/lrde-document-binarization-dataset-lrde-dbd.md  <-  LRDE Document Binarization Dataset (LRDE DBD)
+    436 resources/datasets/legacy/ground-truth-for-lrde-dbd-text-line-localization.md  <-  Ground Truth for LRDE DBD text line localization
+    438 resources/datasets/legacy/persian-heritage-image-binarization-dataset-phibd-2012.md  <-  Persian Heritage Image Binarization Dataset (PHIBD 2012)
+    440 resources/datasets/legacy/binarized-images-for-phibd-2012-dataset.md  <-  Binarized images for PHIBD 2012 dataset
+    441 resources/datasets/legacy/binarization-of-phibd-2012-dataset.md  <-  Binarization of PHIBD 2012 dataset
+    442 resources/datasets/legacy/ground-truth-for-lrde-dbd-binarization.md  <-  Ground Truth for LRDE DBD binarization
+    443 resources/datasets/legacy/document-binarization-evaluation-for-lrde-dbd.md  <-  Document Binarization Evaluation for LRDE DBD
+    444 resources/datasets/legacy/ocr-evaluation-for-lrde-dbd.md  <-  OCR Evaluation for LRDE DBD
+    445 resources/datasets/legacy/ground-truth-for-lrde-dbd-ocr.md  <-  Ground Truth for LRDE DBD OCR
+    449 resources/datasets/legacy/cvl-database.md  <-  CVL-Database
+    450 resources/datasets/legacy/bounding-boxes-ids-and-transcription-for-the-cvl-database.md  <-  Bounding Boxes, IDs, and Transcription for the CVL Database
+    451 resources/datasets/legacy/writer-identification-and-word-spotting-for-the-cvl-database.md  <-  Writer Identification and Word Spotting for the CVL Database
+    471 events/das-discussions/datasets-benchmarks-competition-continuity.md  <-  DAS-Discussion:Datasets, Benchmarks, Competition, and Continuity of Research
+    472 events/das-discussions/das-2024.md  <-  DAS-Discussion:DAS 2024
+    473 events/das-discussions/information-extraction-2014.md  <-  DAS-Discussion:Information Extraction (2014)
+    481 events/summer-school-guidelines.md  <-  Guidelines for Organising and Bidding to Host the TC10 / TC11 Summer School
+    485 events/archive/icdar2019-call-for-hosting.md  <-  Call for proposal to host ICDAR2019
+    492 events/archive/icdar2015-tc10-tc11-joint-meeting.md  <-  ICDAR2015 TC10-11 Joint Meeting
+    502 events/das-discussions/systems-that-improve-with-use-2016.md  <-  DAS-Discussion:Systems that improve with use (2016)
+    516 newsletters/2017-01.md  <-  Newsletter 2017 01 29
+    519 newsletters/2017-02.md  <-  IAPR TC11 Newsletter 2017 02
+    523 events/archive/icdar2021-call-for-hosting.md  <-  Hosting ICDAR 2021
+    529 newsletters/2017-03.md  <-  IAPR-TC11: Newsletter 2017 03
+    533 newsletters/2017-05.md  <-  IAPR-TC11: Newsletter 2017/05
+    536 newsletters/2017-06.md  <-  IAPR-TC11: Newsletter 2017/06
+    543 newsletters/2017-07.md  <-  IAPR-TC11: Newsletter 2017/07
+    546 newsletters/2017-08.md  <-  IAPR-TC11: Newsletter 2017/08
+    551 newsletters/2017-09.md  <-  IAPR-TC11: Newsletter 2017/09
+    555 newsletters/2017-10.md  <-  IAPR-TC11: Newsletter 2017/10
+    557 newsletters/2017-11.md  <-  IAPR-TC11: Newsletter 2017/11
+    559 newsletters/2017-12.md  <-  IAPR-TC11: Newsletter 2017/12
+    565 newsletters/2018-01.md  <-  IAPR TC11 Newsletter 2018 01
+    569 newsletters/2018-02.md  <-  IAPR-TC11: Newsletter 2018/2
+    572 newsletters/2018-03.md  <-  IAPR TC11 Newsletter 2018 3
+    574 newsletters/2018-05.md  <-  IAPR TC11 Newsletter 2018 5
+    576 newsletters/2018-06.md  <-  IAPR TC11 Newsletter 2018 6
+    578 newsletters/2018-07.md  <-  IAPR TC11 Newsletter 2018 7
+    585 newsletters/2018-08.md  <-  IAPR TC11 Newsletter 2018 8
+    593 newsletters/2018-10.md  <-  IAPR TC11 Newsletter 2018 10
+    595 newsletters/2018-11.md  <-  IAPR TC11 Newsletter 2018 11
+    597 newsletters/2018-12.md  <-  IAPR TC11 Newsletter 2018 12
+    602 newsletters/2019-01.md  <-  IAPR TC11 Newsletter 2019 01b
+    604 newsletters/2019-02.md  <-  IAPR TC11 Newsletter 2019 02
+    606 newsletters/2019-03.md  <-  IAPR TC11 Newsletter 2019 03
+    608 newsletters/2019-04.md  <-  IAPR TC11 Newsletter 2019 04
+    609 newsletters/2019-05.md  <-  IAPR TC11 Newsletter 2019 05
+    611 newsletters/2019-06.md  <-  IAPR TC11 Newsletter 2019 06
+    613 newsletters/2019-07.md  <-  IAPR TC11 Newsletter 2019 07
+    615 newsletters/2019-08.md  <-  IAPR TC11 Newsletter 2019 08
+    617 newsletters/2019-09.md  <-  IAPR TC11 Newsletter 2019 09
+    619 newsletters/2019-11.md  <-  IAPR TC11 Newsletter 2019 11
+    621 newsletters/2019-12.md  <-  IAPR TC11 Newsletter 2019 12
+    623 newsletters/2020-01.md  <-  IAPR TC11 Newsletter 2020 01
+    625 newsletters/2020-02.md  <-  IAPR TC11 Newsletter 2020 02
+    628 newsletters/2020-04.md  <-  IAPR TC11 Newsletter 2020 04
+    630 newsletters/2020-05.md  <-  IAPR TC11 Newsletter 2020 05
+    632 newsletters/2020-06.md  <-  IAPR TC11 Newsletter 2020 06
+    634 newsletters/2020-07.md  <-  IAPR TC11 Newsletter 2020 07
+    637 newsletters/2020-09.md  <-  IAPR TC11 Newsletter 2020 09
+    638 newsletters/2020-10.md  <-  IAPR TC11 Newsletter 2020 10
+    641 newsletters/2020-11.md  <-  IAPR TC11 Newsletter 2020 11
+    643 newsletters/2020-12.md  <-  IAPR TC11 Newsletter 2020 12
+    646 newsletters/2021-03.md  <-  IAPR TC11 Newsletter 2021 03
+    648 newsletters/2021-04.md  <-  IAPR TC11 Newsletter 2021 04
+    650 newsletters/2021-05.md  <-  IAPR TC11 Newsletter 2021 05
+    652 newsletters/2021-06.md  <-  IAPR TC11 Newsletter 2021 06
+    654 newsletters/2021-07.md  <-  IAPR TC11 Newsletter 2021 07
+    656 newsletters/2021-08.md  <-  IAPR TC11 Newsletter 2021 08
+    658 newsletters/2021-09.md  <-  IAPR TC11 Newsletter 2021 09
+    660 newsletters/2021-10.md  <-  IAPR TC11 Newsletter 2021 10
+    662 newsletters/2021-11.md  <-  IAPR TC11 Newsletter 2021 11
+    664 newsletters/2021-12.md  <-  IAPR TC11 Newsletter 2021 12
+    667 newsletters/2022-01.md  <-  IAPR TC11 Newsletter 2022 01
+    669 newsletters/2022-03.md  <-  IAPR TC11 Newsletter 2022 03
+    671 newsletters/2022-05.md  <-  IAPR TC11 Newsletter 2022 05
+    673 newsletters/2022-06.md  <-  IAPR TC11 Newsletter 2022 06
+    675 newsletters/2022-07.md  <-  IAPR TC11 Newsletter 2022 07
+    678 newsletters/2022-09.md  <-  IAPR TC11 Newsletter 2022 09
+    680 newsletters/2022-10.md  <-  IAPR TC11 Newsletter 2022 10
+    682 newsletters/2022-11.md  <-  IAPR TC11 Newsletter 2022 11
+    683 newsletters/2022-12.md  <-  IAPR TC11 Newsletter 2022 12
+    685 newsletters/2023-01.md  <-  IAPR TC11 Newsletter 2023 01
+    687 newsletters/2023-02.md  <-  IAPR TC11 Newsletter 2023 02
+    690 newsletters/2023-03.md  <-  IAPR TC11 Newsletter 2023 03
+    693 newsletters/2023-04.md  <-  IAPR TC11 Newsletter 2023 04
+    694 newsletters/2023-05.md  <-  IAPR TC11 Newsletter 2023 05
+    697 newsletters/2023-06.md  <-  IAPR TC11 Newsletter 2023 06
+    699 newsletters/2023-07.md  <-  IAPR TC11 Newsletter 2023 07
+    701 newsletters/2023-08.md  <-  IAPR TC11 Newsletter 2023 08
+    705 newsletters/2023-09.md  <-  IAPR TC11 Newsletter 2023 09
+    707 newsletters/2023-10.md  <-  IAPR TC11 Newsletter 2023 10
+    710 newsletters/2023-11.md  <-  IAPR TC11 Newsletter 2023 11
+    712 newsletters/2023-12.md  <-  IAPR TC11 Newsletter 2023 12
+    714 newsletters/2024-01.md  <-  IAPR TC11 Newsletter 2024 01
+    716 newsletters/2024-02.md  <-  IAPR TC11 Newsletter 2024 02
+    718 newsletters/2024-03.md  <-  IAPR TC11 Newsletter 2024 03
+    720 newsletters/2024-04.md  <-  IAPR TC11 Newsletter 2024 04
+    722 newsletters/2024-05.md  <-  IAPR TC11 Newsletter 2024 05
+    726 newsletters/2024-06.md  <-  IAPR TC11 Newsletter 2024 06
+    728 newsletters/2024-07.md  <-  IAPR TC11 Newsletter 2024 07
+    730 newsletters/2024-08.md  <-  IAPR TC11 Newsletter 2024 08
+    733 newsletters/2024-09.md  <-  IAPR TC11 Newsletter 2024 09
+    735 newsletters/2024-10.md  <-  IAPR TC11 Newsletter 2024 10
+    738 newsletters/2024-11.md  <-  IAPR TC11 Newsletter 2024 11
+    741 newsletters/2024-12.md  <-  IAPR TC11 Newsletter 2024 12
+    743 newsletters/2025-01.md  <-  IAPR TC11 Newsletter 2025 01
+    745 newsletters/2025-02.md  <-  IAPR TC11 Newsletter 2025 02
+    747 newsletters/2025-03.md  <-  IAPR TC11 Newsletter 2025 03
+    749 newsletters/2025-04.md  <-  IAPR TC11 Newsletter 2025 04
+    751 newsletters/2025-05.md  <-  IAPR TC11 Newsletter 2025 05
+    753 newsletters/2025-07.md  <-  IAPR TC11 Newsletter 2025 07
+    755 newsletters/2025-08.md  <-  IAPR TC11 Newsletter 2025 08
+    758 newsletters/2025-09.md  <-  IAPR TC11 Newsletter 2025 09
+    760 newsletters/2025-10.md  <-  IAPR TC11 Newsletter 2025 10
+    762 newsletters/2025-11.md  <-  IAPR TC11 Newsletter 2025 11
+    765 newsletters/2025-12.md  <-  IAPR TC11 Newsletter 2025 12
+    767 newsletters/2026-01.md  <-  IAPR TC11 Newsletter 2026 01
+    769 newsletters/2026-02.md  <-  IAPR TC11 Newsletter 2026 02
+    771 newsletters/2026-03.md  <-  IAPR TC11 Newsletter 2026 03
+    773 newsletters/2026-04.md  <-  IAPR TC11 Newsletter 2026 04
+    775 newsletters/2026-07.md  <-  IAPR TC11 Newsletter 2026 07
+    777 newsletters/2026-08.md  <-  IAPR TC11 Newsletter 2026 08
+    780 newsletters/2026-09.md  <-  IAPR TC11 Newsletter 2026 09
+
+== skipped main-namespace pages (duplicate / redirect) (20)
+   10 IAPR-TC11:Reading Systems
+   21 Softwares
+   216 Databases
+   229 Journals
+   243 Logo
+   245 Datasets (old page)
+   246 Datasets old
+   284 GoogleSearch
+   285 Search
+   320 IAPR-TC11:What's New?
+   386 ICDAR 2011 Signature Verification Competition (SigComp2009)
+   40 Newsletter Archive
+   517 IAPR TC11 Newsletter 2017 01 29
+   522 ICDAR2021 Hosting
+   524 IAPR TC11 Newsletter 2017 03
+   530 IAPR-TC11: Newsletter 2017/03
+   549 IAPR-TC11: Newsletter 2018/09
+   562 IAPR-TC11: Newsletter 2018/1
+   567 IAPR TC11 Newsletter 2018 02
+   600 IAPR TC11 Newsletter 2019 01
+
+== skipped main-namespace pages (not migrated) (5)
+   392 Test for JSKitRating
+   393 Test for ArticleComments
+   394 Test2
+   514 Jan2017.html
+   563 Media Newsletter 2018 01.txt

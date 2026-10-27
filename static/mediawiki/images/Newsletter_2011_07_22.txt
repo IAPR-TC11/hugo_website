@@ -1,0 +1,287 @@
+============================================================================
+
+                       IAPR TC-11 Newsletter
+                            July 2011
+                     http://www.iapr-tc11.org
+
+========== Contents ========================================================
+
+* Message from the Editor
+
+* Dates 'n' Deadlines
+  - DRR 2012, San Francisco, July 29			(extended!)
+  - DAS 2012, Gold Coast, Australia, September 30
+
+* News: ICDAR Awards have been announced!
+
+* ICDAR Tutorials (September 18)
+
+* ICDAR Workshops
+  - Update on AND and MOCR: Now form the Joint MOCR and AND Workshop!
+  - Overview
+
+* Calls for Participation
+  - CBDAR 2011: Call for Demos
+
+* Call for Contributions
+
+============================================================================
+
+
+========== Message from the Editor =========================================
+
+Welcome to the July edition of our TC-11 newsletter. First I would like
+to join in the congratulations of the recipients of this year's ICDAR Awards.
+Sargur Srihari will receive the IAPR/ICDAR Outstanding Achievements Award and
+Masakazu Iwamura the IAPR/ICDAR Young Investigator Award (read more below).
+
+This edition brings good news for researchers intending to submit a paper to
+DRR 2012: The deadline has been extended to July 29!
+
+Additionally, you will find in this edition overviews over the many interesting
+tutorials and workshops to be held in conjunction with ICDAR 2011. Please
+note that the AND and MOCR workshops deciced to merge and now form the
+"Joint Workshop on Multilingual OCR and Analytics for Noisy Unstructured Text
+Data" (J-MOCR-AND).
+
+Finally, at CBDAR not only research papers but also demos will be presented
+to the audience. The Call for Demos you will find below.
+
+Best regards,
+
+Gernot A. Fink, IAPR-TC11 Newsletter Editor
+Gernot.Fink@udo.edu
+
+============================================================================
+
+
+========== Dates 'n' Deadlines =============================================
+
+Event/Location/Web:		Event Date:	Deadline (paper submission):
+----------------------------------------------------------------------------
+* DRR 2012, San Francisco               January 22-26, 2012     July 29 (ext.!)
+  (http://drr2012.irccyn.ec-nantes.fr/)
+
+* DAS 2012, Gold Coast, Australia	March 27-29, 2012 	September 30
+  (http://www.ict.griffith.edu.au/das2012)
+
+============================================================================
+
+
+========== News: ICDAR Awards ==============================================
+
+	http://www.icdar2011.org/EN/column/column34.shtml
+
+The IAPR Technical Committees on Graphics Recognition (TC10) and Reading
+Systems (TC11) are pleased to announce the recipients of the IAPR/ICDAR 2011
+Awards.
+
+The IAPR/ICDAR Outstanding Achievements Award is presented to Prof. Sargur
+Srihari for his outstanding and continued contributions to research and
+education in handwriting recognition and document analysis, and services to the
+community.
+
+Prof. Srihari will deliver the Opening Keynote Speech at ICDAR2011 in Beijing
+on "Probabilistic Graphical Models in Machine Learning".
+
+The IAPR/ICDAR Young Investigator Award is presented to Masakazu Iwamura for
+his outstanding contributions to camera-based document analysis and document
+image retrieval.
+
+Congratulations to the awardees!
+
+The awards ceremony will be held during ICDAR2011 in Beijing, China.
+
+Jan-Marc Ogier
+Chair of the ICDAR Awards Committee
+
+============================================================================
+
+
+========== ICDAR Tutorials =================================================
+
+	http://www.icdar2011.org/EN/column/column25.shtml
+
+1. Automated Forensic Handwriting Analysis
+
+   Included in the First International Workshop on Automated Forensic
+   Handwriting Analysis (AFHA 2011, September 17-18)
+
+   Presenters: Marcus Liwicki, Michael Blumenstein, Bryan Found,
+	Charles Berger (or Reinoud Stoel)
+
+2. Build Your Own Handwriting Recognizer
+
+   Full day
+
+   Presenters: Gernot A. Fink, Szilard Vajda
+
+3. Performance Evaluation in Document Image Analysis
+
+   Half-day (morning)
+
+   Presenters: Apostolos Antonacopoulos, Basilis Gatos, Stefan Pletschacher
+
+4. Ancient Document Analysis and Recognition Systems - Data Acquisition,
+   Conception, Development, and Evaluation
+
+   Half-day (afternoon)
+
+   Presenters: Volker Märgner and Haikal El Abed
+
+5. Key Topics in Administrative Document Analysis
+
+   Full day
+
+   Presenters: Vincent Poulain d'Andecy, Jean Marc Ogier, Jose A. Rodriguez,
+	Marçal Rusiñol, Dimosthenis Karatzas, Josep Llados
+
+6. Discriminative Markovian Models for Sequence Recognition
+
+   Half-day (morning)
+
+   Presenters: Thierry Artières, Alain Biem
+
+7. Ebooks: Challenges and opportunities for Document Analysis Research
+
+   Half-day (afternoon)
+
+   Presenter: Simone Marinai
+
+============================================================================
+
+
+========== ICDAR Workshops: Fusion of AND and MOCR to form J-MOCR-AND ======
+
+Update on two ICDAR workshops
+
+The organizers of AND 2011 and MOCR 2011 have decided to merge the two
+workshops for this year. The combined event, which will still take
+place just before ICDAR on Sept. 17, will be called the "Joint
+Workshop on Multilingual OCR and Analytics for Noisy Unstructured Text
+Data" (J-MOCR-AND). The two topics are naturally related and we look
+forward to an exciting exchange of new work and research ideas.
+
+The technical program for J-MOCR-AND will be announced soon. Anyone
+with an interest in these topic areas is welcome to register for the
+workshop via the ICDAR registration webpage. Further details regarding
+the program are available on the J-MOCR-AND website:
+http://cubs.buffalo.edu/J-MOCR-AND/
+
+============================================================================
+
+
+========== ICDAR Workshops =================================================
+
+	http://www.icdar2011.org/EN/column/column22.shtml
+
+Nineth IAPR International Workshop on Graphics Recognition (GREC 2011)
+Chung-Ang University, Seoul, Korea
+15-16 September, 2011
+
+The following workshops have been scheduled as satellite workshops of the ICDAR 2011
+
+International Workshop on Historical Document Imaging and Processing (HIP)
+Chairs: William A. Barrett, Michael S. Brown
+Beijing Friendship Hotel, 16-17 September 2011
+
+International Workshop on Multilingual OCR (MOCR)
+Chairs: Santanu Chaudhury, Venu Govindaraju, Daniel Lopresti, Prem Natarajan
+Beijing Friendship Hotel, 17 September 2011
+
+Fifth Workshop on Analytics for Noisy Unstructured Text Data (AND 2011)
+Chairs: Lipika Dey, Daniel Lopresti, Christoph Ringlstetter, Shourya Roy
+Beijing Friendship Hotel, 17 September 2011
+
+First International Workshop on Automated Forensic Handwriting Analysis (AFHA 2011)
+Chairs: Marcus Liwicki, Michael Blumenstein, Elisa van den Heuvel, Bryan Found
+Beijing Friendship Hotel, 17-18 September 2011
+
+Fourth International Workshop on Camera-Based Document Analysis and Recognition (CBDAR 2011)
+Chairs: Masakazu Iwamura, Faisal Shafait
+Beijing Friendship Hotel, 22 September 2011
+
+
+============================================================================
+
+
+========== Call for Contributions ==========================================
+
+This newsletter needs your support in order to provide useful information
+to the TC11 community. Therefore, please contribute relevant news by sending
+a short notice to the newsletter editor Gernot A. Fink <Gernot.Fink@udo.edu>.
+
+Such news could be the obvious announcements of conferences and workshops,
+job opportunities, reports on past conferences, book reviews, or anything
+that might be of interest to a wider audience involved in the construction of
+reading systems.
+
+============================================================================
+
+
+========== IJDAR Contents Telegram (Volume 14 Number 2) ====================
+
+IJDAR Table of Contents.
+Volume 14 Number 2
+
+Editorial
+Special issue on noisy text analytics
+Daniel Lopresti, Shourya Roy, Klaus Schulz & L. Venkata Subramaniam
+
+Report from the AND 2009 working group on noisy text datasets
+Simone Marinai & Dimosthenis Karatzas
+
+Text retrieval from early printed books
+Simone Marinai
+
+A word spotting framework for historical machine-printed documents
+A. L. Kesidis, E. Galiotou, B. Gatos & I. Pratikakis
+
+Unconstrained handwritten document retrieval
+Huaigu Cao, Venu Govindaraju & Anurag Bhardwaj
+
+Towards information retrieval on historical document collections: the 
+role of matching procedures and special lexica
+Annette Gotscharek, Ulrich Reffle, Christoph Ringlstetter, Klaus U. 
+Schulz & Andreas Neumann
+
+Character confusion versus focus word-based correction of spelling and 
+OCR variants in corpora
+Martin W. C. Reynaert
+
+Robust named entity detection from optical character recognition output
+Krishna Subramanian, Rohit Prasad & Prem Natarajan
+
+Domain-specific entity extraction from noisy, unstructured data using 
+ontology-guided search
+Sergey Bratus, Anna Rumshisky, Alexy Khrabrov, Rajenda Magar & Paul Thompson
+
+Supervised semantic relation mining from linguistically noisy text documents
+Cristina Giannone, Roberto Basili, Paolo Naggar & Alessandro Moschitti
+
+Digital weight watching: reconstruction of scanned documents
+Maarten Marx & Tim Gielissen
+
+============================================================================
+
+
+========== News: Advertisement possibilities in IJDAR ======================
+
+News from IJDAR
+
+Starting with Volume 14 we have some pages in each printed issue for
+advertisement of events relevant for IJDAR, such as call for papers.
+Interested people can contact Simone Marinai (simone.marinai@unifi.it)
+
+============================================================================
+
+
+========== Subscription Information ========================================
+
+This newsletter is sent to subscribers of the IAPR TC11 mailing list. To 
+manage your subscription, please visit the mailing list homepage at:
+https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=IAPR-TC11
+
+The homepage for IAPR TC11 is http://www.iapr-tc11.org
+
+============================================================================

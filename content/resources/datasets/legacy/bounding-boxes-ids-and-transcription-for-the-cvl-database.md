@@ -1,0 +1,35 @@
+---
+title: Bounding Boxes, IDs, and Transcription for the CVL Database
+created: '2013-05-30'
+lastmod: '2013-08-24'
+wiki_title: Bounding Boxes, IDs, and Transcription for the CVL Database
+aliases:
+- /mediawiki/index.php/Bounding_Boxes,_IDs,_and_Transcription_for_the_CVL_Database
+---
+
+## Keywords
+
+## Description
+
+## Software
+
+The GT-Viewer allows to view the ground truth. All words of the text are surrounded by a bounding
+box (punctuation is not considered), which has been automatically calculated and manually checked
+by two individuals. The information is stored in a XML file. For a description on the XML file
+please take a look at the referenced paper. A XML-Parser (C++) is available to read the GT data.
+
+## Related Dataset
+
+- [CVL-Database](/resources/datasets/legacy/cvl-database/ "CVL-Database")
+
+## Related Tasks
+
+- [Writer Identification and Word Spotting for the CVL Database](/resources/datasets/legacy/writer-identification-and-word-spotting-for-the-cvl-database/ "Writer Identification and Word Spotting for the CVL Database")
+
+## Submitted Files
+
+The ground truth is in the files of the database. Refer to [CVL-Database](/resources/datasets/legacy/cvl-database/ "CVL-Database")
+
+- [GT-Viewer](http://www.iapr-tc11.org/dataset/CVL/GtViewer.zip) (7.75 MB)
+
+---
