@@ -682,6 +682,11 @@ def build_newsletter_index():
     for h in keep.find_all(["h2", "h3", "h4"]):
         if re.fullmatch(r"\d{4}", h.get_text(strip=True)):
             h.name = "h3"
+            ul = h.find_next_sibling()
+            if ul is not None and ul.name == "ul":  # most recent issue first, as in the rest of the archive
+                items = [li.extract() for li in ul.find_all("li", recursive=False)]
+                for li in reversed(items):
+                    ul.append(li)
     drop_empty(keep)
     front = {
         "title": "Newsletters",

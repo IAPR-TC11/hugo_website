@@ -73,6 +73,7 @@ issue (557) under 2017-11.
 ### D4. Newsletters before 2017 stay plain text (2026-10-27)
 Issues from 2000 to 2016 only ever existed as plain-text e-mails (`.txt` uploads). They are listed in
 `content/newsletters/_index.md` and link to the original files. Issues from 2017 onwards are full pages.
+The whole archive lists the most recent issue first (2026-12-22): years and the months within each year.
 
 ### D5. Legacy dataset pages kept, marked as legacy (2026-10-27)
 The 46 dataset, ground-truth, competition and task pages are migrated with `legacy: true`, which shows
