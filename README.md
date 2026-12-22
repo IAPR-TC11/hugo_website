@@ -14,8 +14,7 @@ Every page is a Markdown file in `content/`. The URL follows the path:
 | About, officers, research areas | `content/about/` |
 | Events, conference history, DAS discussions | `content/events/` |
 | Datasets | `content/datasets/` |
-| Software | `content/software/` |
-| Other resources (journal, projects, forums) | `content/resources/` |
+| Software, journal, projects, forums | `content/resources/` |
 | Newsletters | `content/newsletters/YYYY-MM.md` |
 | Menu, mailing-list link, site name | `hugo.toml` |
 | Look and feel | `assets/css/main.css` (brand colours at the top), `layouts/` |

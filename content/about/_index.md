@@ -49,7 +49,7 @@ See the [September 2026 newsletter](/newsletters/2026-09/) for the full announce
 
 - **Conferences and workshops**: ICDAR and its satellite workshops, and historically ICFHR and DAS. See [Events](/events/).
 - **Journal**: TC11 is associated with the [International Journal on Document Analysis and Recognition (IJDAR)](https://link.springer.com/journal/10032).
-- **Datasets and software**: a public repository of [datasets](/datasets/) and a list of [software](/software/).
+- **Datasets and software**: a public repository of [datasets](/datasets/) and a list of [software](/resources/software/).
 - **Education**: the [Summer School on Document Analysis](/events/#summer-school).
 - **Newsletter**: a monthly [newsletter](/newsletters/) for the community.
 

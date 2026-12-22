@@ -4,6 +4,7 @@ description: Software for on-line and off-line handwriting recognition, OCR, pat
 lastmod: '2018-12-21'
 wiki_title: Software
 aliases:
+- /software/
 - /mediawiki/index.php/Software
 - /mediawiki/index.php/Softwares
 - /mediawiki/index.php/TC11:Software
@@ -58,7 +59,7 @@ aliases:
 
 ### Benchmarking Tools {#Benchmarking_Tools}
 
-- [Algoval](/software/algoval/ "Software - Algoval") Internet-based algorithm evaluation. Several benchmarks in the area of TC-11 are already present (digit recognition, dictionary search, region-of-interest (ROI) detection). Algorithms in Java can be uploaded and compared (Simon Lucas, Univ. of Essex).
+- [Algoval](/resources/software/algoval/ "Software - Algoval") Internet-based algorithm evaluation. Several benchmarks in the area of TC-11 are already present (digit recognition, dictionary search, region-of-interest (ROI) detection). Algorithms in Java can be uploaded and compared (Simon Lucas, Univ. of Essex).
 - [PinkPanther](http://documents.cfar.umd.edu/resources/source/ppanther/) document-segmentation benchmarking.
 
 ---

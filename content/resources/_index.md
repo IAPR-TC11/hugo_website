@@ -16,7 +16,7 @@ Read about [contributing a dataset](/datasets/). Older dataset pages from the TC
 
 ## Software
 
-A [list of software](/software/) for on-line and off-line handwriting recognition, OCR, pattern
+A [list of software](/resources/software/) for on-line and off-line handwriting recognition, OCR, pattern
 classification, information retrieval and benchmarking.
 
 ## Journal

@@ -4,6 +4,7 @@ description: We are now inviting entrants to for our OCR competition sponsored b
 lastmod: '2010-04-17'
 wiki_title: Software - Algoval
 aliases:
+- /software/algoval/
 - /mediawiki/index.php/Software_-_Algoval
 - /mediawiki/index.php/TC11:Software_Algoval
 ---

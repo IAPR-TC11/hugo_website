@@ -159,6 +159,14 @@ Details in the README ("Search").
 *Undo*: remove the "Build search index" step from the workflow, the form in
 `layouts/_partials/header.html`, `layouts/search.html` and `content/search.md`.
 
+### D14. Software under Resources, not in the main menu (2026-12-22)
+The software list was last updated in 2018 and the Resources page already pointed to it, so Software left
+the main menu and moved to `/resources/software/` (it is a sub-section of Resources, so the menu,
+breadcrumbs and side navigation show it there). Datasets stay in the main menu. `MOVED_FROM` in
+`tools/migrate.py` keeps the old `/software/` addresses redirecting.
+*Undo*: put the two paths in `PAGE_MAP` back to `software/...`, remove them from `MOVED_FROM`, re-add the
+menu entry in `hugo.toml`, and fix the links in `content/resources/_index.md` and `content/about/_index.md`.
+
 ---
 
 ## URL rules
@@ -187,8 +195,7 @@ Details in the README ("Search").
 | Events, conference history, DAS discussions, archive | `/events/...` | hand-written / migrated |
 | Datasets: index and every legacy dataset page | `/datasets/`, `/datasets/<short-name>/` | migrated |
 | Datasets by topic / by venue | `/datasets/by-topic/`, `/datasets/by-venue/` | migrated |
-| Software | `/software/`, `/software/algoval/` | migrated |
-| Other resources | `/resources/`, `/resources/projects/`, `/resources/forums/` | hand-written / migrated |
+| Resources: software, projects, forums | `/resources/`, `/resources/software/`, `/resources/software/algoval/`, `/resources/projects/`, `/resources/forums/` | hand-written / migrated |
 | Newsletters | `/newsletters/`, `/newsletters/YYYY-MM/` | migrated |
 | Old wiki uploads | `/mediawiki/images/<name>` (unchanged from the wiki) | copied |
 | Old wiki pages | `/mediawiki/index.php/<Title>` → redirect | generated aliases |
@@ -202,6 +209,8 @@ Details in the README ("Search").
 | 2026-10-27 | v1 → v2 | `/resources/datasets/legacy/` (list by topic) | `/datasets/by-topic/` | No: never published |
 | 2026-10-27 | v1 → v2 | `/resources/datasets/legacy/by-venue/` | `/datasets/by-venue/` | No: never published |
 | 2026-10-27 | v1 → v2 | `/resources/software/...` | `/software/...` | No: never published |
+
+| 2026-12-22 | Software moved under Resources (D14) | `/software/`, `/software/algoval/` | `/resources/software/`, `/resources/software/algoval/` | Yes (the review site had published them) |
 
 The v1 slug of every dataset page can be recovered with `git show c2c34c7 --stat`.
 

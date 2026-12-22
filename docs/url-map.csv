@@ -180,9 +180,9 @@ pageid,wiki_title,old_url,new_url,status,content_file
 305,Scene Text Localisation in the KAIST Dataset,/mediawiki/index.php/Scene_Text_Localisation_in_the_KAIST_Dataset,/datasets/kaist-scene-text-localisation/,migrated,content/datasets/kaist-scene-text-localisation.md
 306,Scene Text Segmentation in the KAIST Dataset,/mediawiki/index.php/Scene_Text_Segmentation_in_the_KAIST_Dataset,/datasets/kaist-scene-text-segmentation/,migrated,content/datasets/kaist-scene-text-segmentation.md
 285,Search,/mediawiki/index.php/Search,,dropped,
-252,Software,/mediawiki/index.php/Software,/software/,migrated,content/software/_index.md
-41,Software - Algoval,/mediawiki/index.php/Software_-_Algoval,/software/algoval/,migrated,content/software/algoval.md
-21,Softwares,/mediawiki/index.php/Softwares,/software/,"duplicate, redirected",
+252,Software,/mediawiki/index.php/Software,/resources/software/,migrated,content/resources/software/_index.md
+41,Software - Algoval,/mediawiki/index.php/Software_-_Algoval,/resources/software/algoval/,migrated,content/resources/software/algoval.md
+21,Softwares,/mediawiki/index.php/Softwares,/resources/software/,"duplicate, redirected",
 278,Table Ground Truth for the UW3 and UNLV datasets,/mediawiki/index.php/Table_Ground_Truth_for_the_UW3_and_UNLV_datasets,/datasets/uw3-unlv-table-ground-truth/,migrated,content/datasets/uw3-unlv-table-ground-truth.md
 4,TC11:About,/mediawiki/index.php/TC11:About,/about/,"duplicate, redirected",
 111,TC11:Activities,/mediawiki/index.php/TC11:Activities,/about/,"duplicate, redirected",
@@ -192,8 +192,8 @@ pageid,wiki_title,old_url,new_url,status,content_file
 116,TC11:Newsletter Archive - Discussion on quality control & IAPR,/mediawiki/index.php/TC11:Newsletter_Archive_-_Discussion_on_quality_control_&_IAPR,/newsletters/opinion-corner-2010/,"duplicate, redirected",
 119,TC11:Reading Systems,/mediawiki/index.php/TC11:Reading_Systems,/,"duplicate, redirected",
 113,TC11:Research Areas,/mediawiki/index.php/TC11:Research_Areas,/about/research-areas/,"duplicate, redirected",
-114,TC11:Software,/mediawiki/index.php/TC11:Software,/software/,"duplicate, redirected",
-117,TC11:Software Algoval,/mediawiki/index.php/TC11:Software_Algoval,/software/algoval/,"duplicate, redirected",
+114,TC11:Software,/mediawiki/index.php/TC11:Software,/resources/software/,"duplicate, redirected",
+117,TC11:Software Algoval,/mediawiki/index.php/TC11:Software_Algoval,/resources/software/algoval/,"duplicate, redirected",
 100,TC11:Tmp,/mediawiki/index.php/TC11:Tmp,/events/archive/icdar2003-award-ceremony/,"duplicate, redirected",
 393,Test for ArticleComments,/mediawiki/index.php/Test_for_ArticleComments,,not migrated,
 392,Test for JSKitRating,/mediawiki/index.php/Test_for_JSKitRating,,not migrated,

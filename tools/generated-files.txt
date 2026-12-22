@@ -174,5 +174,5 @@ newsletters/_index.md
 newsletters/opinion-corner-2010.md
 resources/forums.md
 resources/projects.md
-software/_index.md
-software/algoval.md
+resources/software/_index.md
+resources/software/algoval.md

@@ -64,14 +64,15 @@ PAGE_MAP = {
     472: ("events/das-discussions/das-2024.md", "DAS 2024"),
     473: ("events/das-discussions/information-extraction-2014.md", "Information Extraction (2014)"),
     502: ("events/das-discussions/systems-that-improve-with-use-2016.md", "Systems that Improve with Use (2016)"),
-    # Datasets and software are top-level sections (/datasets/, /software/): they are what people
-    # search for most. See docs/MIGRATION.md, "URL scheme", before changing any of these paths.
+    # Datasets are a top-level section (/datasets/): they are what people search for most. Software
+    # moved under Resources on 2026-12-22 (D14). See docs/MIGRATION.md, "URL scheme", before changing
+    # any of these paths.
     22: ("datasets/_index.md", "Datasets"),
     307: ("datasets/by-topic.md", "Legacy Datasets by Topic"),
     297: ("datasets/by-venue.md", "Legacy Datasets by Journal / Conference"),
     236: ("datasets/das2010-special-session.md", "DAS 2010 Special Session on Contributed Datasets"),
-    252: ("software/_index.md", "Software"),
-    41: ("software/algoval.md", "Algoval"),
+    252: ("resources/software/_index.md", "Software"),
+    41: ("resources/software/algoval.md", "Algoval"),
     232: ("resources/projects.md", "Projects"),
     233: ("resources/forums.md", "Forums"),
 }
@@ -567,7 +568,7 @@ def convert(pid, extra_front=None, body_filter=None):
     if extra_front:
         front.update(extra_front)
     front["wiki_title"] = old_title
-    aliases = wiki_aliases(redirect_titles.get(pid, [old_title]))
+    aliases = MOVED_FROM.get(pid, []) + wiki_aliases(redirect_titles.get(pid, [old_title]))
     if aliases:
         front["aliases"] = aliases
 
@@ -577,6 +578,14 @@ def convert(pid, extra_front=None, body_filter=None):
                    + to_markdown(body), encoding="utf-8")
     GENERATED.append(path)
     report["converted"].append(f"{pid:4} {path}  <-  {old_title}")
+
+
+# Earlier addresses of pages on this site that moved after publication (see docs/MIGRATION.md,
+# "URL change history"): pageid -> list of old paths that redirect to the page.
+MOVED_FROM = {
+    252: ["/software/"],
+    41: ["/software/algoval/"],
+}
 
 
 def wiki_aliases(titles):

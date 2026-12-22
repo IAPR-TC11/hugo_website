@@ -40,10 +40,6 @@ disableKinds = ["taxonomy", "term"]
     pageRef = "/datasets"
     weight = 30
   [[menus.main]]
-    name = "Software"
-    pageRef = "/software"
-    weight = 35
-  [[menus.main]]
     name = "Resources"
     pageRef = "/resources"
     weight = 40
