@@ -17,6 +17,8 @@
 <meta name="description" content="{{ $desc }}">
 {{ with .Params.keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">
+{{/* Copies not served at iapr-tc11.org (review previews, local builds) stay out of search engines. */}}
+{{ if not (strings.Contains site.BaseURL "iapr-tc11.org") }}<meta name="robots" content="noindex, nofollow">{{ end }}
 
 <meta property="og:site_name" content="{{ site.Title }} · {{ site.Params.subtitle }}">
 <meta property="og:title" content="{{ if .IsHome }}{{ $title }}{{ else }}{{ .Title }}{{ end }}">

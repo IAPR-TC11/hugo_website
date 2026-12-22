@@ -11,6 +11,7 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  {{ if not (strings.Contains site.BaseURL "iapr-tc11.org") }}<div class="preview-banner">Preview for review: not yet the official IAPR TC11 website.</div>{{ end }}
   {{ partial "header.html" . }}
   <main id="main">
     {{ block "main" . }}{{ end }}

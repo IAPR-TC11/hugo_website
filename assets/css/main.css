@@ -52,6 +52,7 @@ a:hover { color: var(--brand-strong); }
 .skip:focus { left: 12px; top: 12px; background: var(--bg); padding: 8px 12px; z-index: 10; }
 
 /* Header */
+.preview-banner { background: var(--notice-bg); border-bottom: 1px solid var(--notice-border); text-align: center; font-size: 14px; padding: 6px 20px; }
 .site-header { border-bottom: 1px solid var(--border); background: var(--bg); }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }

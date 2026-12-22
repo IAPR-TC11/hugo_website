@@ -1,0 +1,9 @@
+{{- if strings.Contains site.BaseURL "iapr-tc11.org" -}}
+User-agent: *
+
+Sitemap: {{ "sitemap.xml" | absURL }}
+{{- else -}}
+# Review preview: keep out of search engines.
+User-agent: *
+Disallow: /
+{{- end }}
