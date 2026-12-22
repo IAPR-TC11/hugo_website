@@ -15,7 +15,7 @@ The officers of the new TC11 took office in September 2026, after the merger of 
   <li><span class="role">Dataset Curator</span><span class="name"><a href="https://www.linkedin.com/in/sanketbiswas/">Sanket Biswas</a></span><span class="affil">Computer Vision Center (CVC), Spain</span></li>
   <li><span class="role">Education Officer</span><span class="name"><a href="https://aibex.ch/people/">Anna Scius-Bertrand</a></span><span class="affil">University of Fribourg, Switzerland</span></li>
   <li><span class="role">Industrial Officer</span><span class="name"><a href="https://jordy-vl.github.io/">Jordy Van Landeghem</a></span><span class="affil">KU Leuven, Belgium</span></li>
-  <li><span class="role">Webmaster</span><span class="name">Natalia Bottaioli</span><span class="affil">University of Paris-Saclay, France</span></li>
+  <li><span class="role">Webmaster</span><span class="name"><a href="https://www.linkedin.com/in/natalia-bottaioli/">Natalia Bottaioli</a></span><span class="affil">University of Paris-Saclay, France</span></li>
 </ul>
 
 ## Contact
