@@ -1,12 +1,12 @@
 {{ define "main" }}
 <div class="wrap with-aside">
-  <article class="prose">
+  <article class="prose" data-pagefind-body data-pagefind-filter="Section:{{ .FirstSection.LinkTitle }}">
     <h1>{{ .Title }}</h1>
     {{ partial "page-meta.html" . }}
     {{ .Content }}
     {{ if gt (len .RegularPages) 15 }}
-      <h2 id="all-pages">All pages in this archive</h2>
-      <ul class="columns">
+      <h2 id="all-pages" data-pagefind-ignore>All pages in this archive</h2>
+      <ul class="columns" data-pagefind-ignore>
         {{ range .RegularPages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
       </ul>
     {{ end }}

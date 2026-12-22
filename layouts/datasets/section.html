@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="wrap">
-  <article class="prose wide">
+  <article class="prose wide" data-pagefind-body data-pagefind-filter="Section:{{ .FirstSection.LinkTitle }}">
     <h1>{{ .Title }}</h1>
     {{ partial "page-meta.html" . }}
     {{ .Content }}
@@ -22,14 +22,14 @@
       {{ $group := . }}
       {{ with where $.RegularPages "Params.kind" .kind }}
         <h3 id="{{ $group.kind }}">{{ $group.title }}</h3>
-        <ul class="columns">
+        <ul class="columns" data-pagefind-ignore>
           {{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
         </ul>
       {{ end }}
     {{ end }}
     {{ with where (where .RegularPages "Params.kind" "==" nil) "RelPermalink" "not in" (slice "/datasets/by-topic/" "/datasets/by-venue/") }}
       <h3 id="other">Other</h3>
-      <ul>{{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}</ul>
+      <ul data-pagefind-ignore>{{ range .ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}</ul>
     {{ end }}
   </article>
 </div>

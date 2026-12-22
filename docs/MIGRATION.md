@@ -149,6 +149,15 @@ These two pages are not in `tools/generated-files.txt`, so re-running `migrate.p
 *Undo*: delete `content/newsletters/2026-10.md` and `2026-11.md`, the two `Newsletter_2026_1x.txt`
 files, and their two rows at the end of `docs/url-map.csv`.
 
+### D13. Site search with Pagefind (2026-12-22)
+The wiki's search box was part of MediaWiki (server-side) and was lost in the move; the wiki's
+Search and GoogleSearch pages were not migrated (D2). Pagefind replaces it: a static index built after
+each Hugo build, searched in the browser, so it works on GitHub Pages. A Google site search was not
+used: it shows ads and cannot search the preview, which is kept out of search engines.
+Details in the README ("Search").
+*Undo*: remove the "Build search index" step from the workflow, the form in
+`layouts/_partials/header.html`, `layouts/search.html` and `content/search.md`.
+
 ---
 
 ## URL rules
@@ -165,7 +174,7 @@ files, and their two rows at the end of `docs/url-map.csv`.
    ground truth and tasks start with the same name (`cvl-database-ground-truth`).
 4. After any URL change, run the checks:
    ```sh
-   hugo --gc --minify && python3 tools/check_site.py
+   hugo --gc --minify && .venv/bin/python -m pagefind --site public && python3 tools/check_site.py
    ```
 
 ### Current URL scheme (v2)
@@ -211,7 +220,7 @@ The v1 slug of every dataset page can be recovered with `git show c2c34c7 --stat
 ```sh
 python3 -m venv .venv && .venv/bin/pip install -r tools/requirements.txt   # once
 .venv/bin/python tools/migrate.py
-hugo --gc --minify && python3 tools/check_site.py
+hugo --gc --minify && .venv/bin/python -m pagefind --site public && python3 tools/check_site.py
 ```
 
 - The script first deletes the files listed in `tools/generated-files.txt` (its previous output),

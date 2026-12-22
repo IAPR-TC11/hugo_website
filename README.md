@@ -64,6 +64,26 @@ folder, so running `hugo` (a production build) or deleting `public/` while the p
 breaks it. The preview then shows "Page Not Found", or loses its styles because its links point to
 the production address.
 
+## Search
+
+The search box uses [Pagefind](https://pagefind.app). After each Hugo build, Pagefind indexes the main text
+of every page into `public/pagefind/`; searching then runs in the visitor's browser, with no server.
+The deploy workflow does this automatically.
+
+- What is indexed: the `<article>` marked `data-pagefind-body` in the templates in `layouts/`. Parts marked
+  `data-pagefind-ignore` (the legacy-dataset notice, newsletter navigation, automatic page lists) are left out.
+  The home page and the redirect pages are not indexed.
+- Results can be filtered by section (`data-pagefind-filter="Section:..."`, the page's top-level section).
+- PDFs and the plain-text newsletter files are not searched.
+
+`hugo server` has no search index, so the search page shows nothing there. To try search locally:
+
+```sh
+.venv/bin/pip install -r tools/requirements.txt     # once
+hugo --gc --minify --baseURL http://localhost:1414/ --destination /tmp/tc11-search
+.venv/bin/python -m pagefind --site /tmp/tc11-search --serve   # then open http://localhost:1414
+```
+
 ## Publishing
 
 Push to `main`. The workflow in `.github/workflows/deploy.yml` builds the site and deploys it to
@@ -72,7 +92,7 @@ GitHub Pages (Settings → Pages → Source: GitHub Actions).
 ## Checking the site
 
 ```sh
-hugo --gc --minify && python3 tools/check_site.py
+hugo --gc --minify && .venv/bin/python -m pagefind --site public && python3 tools/check_site.py
 ```
 
 This reports broken links and anchors, old wiki URLs that no longer redirect, and pages with a

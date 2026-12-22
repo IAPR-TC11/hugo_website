@@ -38,6 +38,10 @@ jobs:
         env:
           HUGO_ENVIRONMENT: production
         run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Build search index
+        run: |
+          pip install --quiet 'pagefind[extended]==1.6.0'
+          python3 -m pagefind --site public
       - name: Check links and redirects
         run: python3 tools/check_site.py
       - name: Upload artifact

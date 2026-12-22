@@ -42,6 +42,9 @@ for f in files:
         redirects[f] = html.unescape(r.group(1))
 
 problems = []
+has_index = (PUB / "pagefind" / "pagefind-ui.js").exists()
+if not has_index:
+    problems.append("no search index: run `.venv/bin/python -m pagefind --site public` after the Hugo build")
 
 
 def target_of(url, page):
@@ -79,6 +82,8 @@ for f in files:
         if not (u.startswith("/") or (base and u.startswith(base))):
             continue
         tgt, frag = target_of(u, f)
+        if not has_index and "/pagefind/" in u:
+            continue  # reported once above
         if not tgt.exists():
             problems.append(f"broken link {u} in {f.relative_to(PUB)}")
         elif frag and tgt.suffix == ".html" and frag not in ids.get(tgt, set()):

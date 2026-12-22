@@ -1,3 +1,4 @@
 beautifulsoup4
 markdownify>=1.2
 pyyaml
+pagefind[extended]==1.6.0

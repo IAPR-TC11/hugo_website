@@ -1,0 +1,27 @@
+{{ define "main" }}
+<div class="wrap">
+  <article class="prose wide">
+    <h1>{{ .Title }}</h1>
+    <div id="search"></div>
+    <noscript><p>Search needs JavaScript. You can also browse the
+      <a href="{{ "/newsletters/" | relURL }}">newsletters</a> and <a href="{{ "/datasets/" | relURL }}">datasets</a>.</p></noscript>
+  </article>
+</div>
+{{/* The index in /pagefind/ is made after the Hugo build: see README ("Search"). */}}
+<link rel="stylesheet" href="{{ "pagefind/pagefind-ui.css" | relURL }}">
+<script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", function () {
+    var ui = new PagefindUI({
+      element: "#search",
+      baseUrl: {{ (urls.Parse site.BaseURL).Path }},
+      showSubResults: true,
+      showImages: false,
+      resetStyles: false,
+      autofocus: true
+    });
+    var q = new URLSearchParams(window.location.search).get("q");
+    if (q) { ui.triggerSearch(q); }
+  });
+</script>
+{{ end }}

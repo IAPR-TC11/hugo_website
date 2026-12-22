@@ -1,16 +1,16 @@
 {{ define "main" }}
 <div class="wrap with-aside">
-  <article class="prose">
-    <p class="eyebrow"><a href="{{ "/newsletters/" | relURL }}">Newsletters</a></p>
+  <article class="prose" data-pagefind-body data-pagefind-filter="Section:{{ .FirstSection.LinkTitle }}">
+    <p class="eyebrow" data-pagefind-ignore><a href="{{ "/newsletters/" | relURL }}">Newsletters</a></p>
     <h1>{{ .Title }}</h1>
     {{ if .Params.date }}
-      <p class="meta">
+      <p class="meta" data-pagefind-ignore>
         {{ with .Params.plaintext }}<a href="{{ . }}">Plain-text version</a>{{ end }}
       </p>
     {{ end }}
     {{ .Content }}
     {{ if .Params.date }}
-      <nav class="pager" aria-label="Other issues">
+      <nav class="pager" data-pagefind-ignore aria-label="Other issues">
         {{ with .NextInSection }}<a class="prev" href="{{ .RelPermalink }}">← {{ .Date | time.Format "January 2006" }}</a>{{ end }}
         {{ with .PrevInSection }}<a class="next" href="{{ .RelPermalink }}">{{ .Date | time.Format "January 2006" }} →</a>{{ end }}
       </nav>

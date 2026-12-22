@@ -1,6 +1,6 @@
 {{ define "main" }}
 <div class="wrap">
-  <article class="prose wide">
+  <article class="prose wide" data-pagefind-body data-pagefind-filter="Section:{{ .FirstSection.LinkTitle }}">
     <h1>{{ .Title }}</h1>
     <p class="lead">
       The TC11 newsletter is sent to the mailing list about once a month, with deadlines, calls for papers,
@@ -9,7 +9,7 @@
     </p>
     {{ range (where .RegularPages "Params.date" "!=" nil).GroupByDate "2006" }}
       <h2 id="y{{ .Key }}">{{ .Key }}</h2>
-      <ul class="issues">
+      <ul class="issues" data-pagefind-ignore>
         {{ range .Pages.ByDate }}
           <li><a href="{{ .RelPermalink }}">{{ .Date | time.Format "January" }}</a></li>
         {{ end }}
