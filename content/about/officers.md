@@ -6,16 +6,16 @@ weight: 10
 
 The officers of the new TC11 took office in September 2026, after the merger of TC10 and TC11.
 
-<!-- TODO: add each officer's affiliation and a profile link (same markup as the past officers below). -->
+<!-- Affiliations and profile links: old wiki home page, static copy of 10 December 2026. -->
 <ul class="officers">
-  <li><span class="role">Chair</span><span class="name">Mickaël Coustaty</span></li>
-  <li><span class="role">Vice-Chair</span><span class="name">Momina Moetesum</span></li>
-  <li><span class="role">Secretary</span><span class="name">Carlos Moreno-García</span></li>
-  <li><span class="role">Communications</span><span class="name">Brian Kenji Iwana</span></li>
-  <li><span class="role">Dataset Curator</span><span class="name">Sanket Biswas</span></li>
-  <li><span class="role">Education Officer</span><span class="name">Anna Scius-Bertrand</span></li>
-  <li><span class="role">Industrial Officer</span><span class="name">Jordy Van Landeghem</span></li>
-  <li><span class="role">Webmaster</span><span class="name">Natalia Bottaioli</span></li>
+  <li><span class="role">Chair</span><span class="name"><a href="https://pageperso.univ-lr.fr/mickael.coustaty/en/accueil-home-english/">Mickaël Coustaty</a></span><span class="affil">University of La Rochelle, France</span></li>
+  <li><span class="role">Vice-Chair</span><span class="name"><a href="https://seecs.nust.edu.pk/faculty/momina-moetesum/">Momina Moetesum</a></span><span class="affil">National University of Sciences and Technology (NUST), Pakistan</span></li>
+  <li><span class="role">Secretary</span><span class="name"><a href="https://cfmgcomputing.blogspot.com/p/home.html">Carlos Moreno-García</a></span><span class="affil">Robert Gordon University, Scotland</span></li>
+  <li><span class="role">Communications</span><span class="name"><a href="http://brianiwana.com/">Brian Kenji Iwana</a></span><span class="affil">Kyushu University, Japan</span></li>
+  <li><span class="role">Dataset Curator</span><span class="name"><a href="https://www.linkedin.com/in/sanketbiswas/">Sanket Biswas</a></span><span class="affil">Computer Vision Center (CVC), Spain</span></li>
+  <li><span class="role">Education Officer</span><span class="name"><a href="https://aibex.ch/people/">Anna Scius-Bertrand</a></span><span class="affil">University of Fribourg, Switzerland</span></li>
+  <li><span class="role">Industrial Officer</span><span class="name"><a href="https://jordy-vl.github.io/">Jordy Van Landeghem</a></span><span class="affil">KU Leuven, Belgium</span></li>
+  <li><span class="role">Webmaster</span><span class="name">Natalia Bottaioli</span><span class="affil">University of Paris-Saclay, France</span></li>
 </ul>
 
 ## Contact

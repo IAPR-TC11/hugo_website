@@ -12,6 +12,7 @@ This file records every decision taken when moving the IAPR TC11 website from Me
 | Old URL → new URL, for every wiki page | `docs/url-map.csv` |
 | Files the script generated (and may overwrite) | `tools/generated-files.txt` |
 | Verification | `tools/check_site.py` (links, anchors, redirects, titles, descriptions) |
+| Later static copy (10 December 2026) | `_backups/iapr-tc11-static-copy.zip` (not in git), imported by `tools/import_newsletters.py` (D12) |
 
 ## Git history
 
@@ -132,8 +133,21 @@ university server), these can be turned into real 301s from `docs/url-map.csv`.
 These were written from scratch from the wiki's content, and the migration script never touches them:
 `content/_index.md` (home), `content/about/_index.md`, `content/about/officers.md`,
 `content/events/_index.md`, `content/events/archive/_index.md`, `content/resources/_index.md`.
-The officer list follows the September 2026 newsletter. **TODO**: the new officers' affiliations,
-and the roles of the outgoing TC10 officers.
+The officer list follows the September 2026 newsletter; affiliations and profile links were added from
+the wiki home page in the 10 December 2026 static copy (D12). **TODO**: the roles of the outgoing TC10 officers.
+
+### D12. Issues published after the backup: October and November 2026 (2026-12-22)
+A static copy of the wiki made on 10 December 2026 (`_backups/iapr-tc11-static-copy.zip`) has two issues
+that the 27 October backup lacks. `tools/import_newsletters.py` converts them with `migrate.py`'s own
+functions. Before converting, it restores the wiki addresses of the copy's local links, and turns the
+markup of the upgraded wiki (MediaWiki 1.46: Bootstrap 5 accordions, headings wrapped in
+`div.mw-heading`, `&` escaped several times in links) back into the old markup. It also copies the
+plain-text versions to `static/mediawiki/images/` and adds the pages to `docs/url-map.csv`.
+Otherwise the two copies are the same, apart from small fixes: licence icons on three dataset pages,
+a thumbnail error in the November 2022 issue. Those were not imported.
+These two pages are not in `tools/generated-files.txt`, so re-running `migrate.py` keeps them.
+*Undo*: delete `content/newsletters/2026-10.md` and `2026-11.md`, the two `Newsletter_2026_1x.txt`
+files, and their two rows at the end of `docs/url-map.csv`.
 
 ---
 

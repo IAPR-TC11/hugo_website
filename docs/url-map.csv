@@ -205,3 +205,5 @@ pageid,wiki_title,old_url,new_url,status,content_file
 409,The Street View Text Dataset,/mediawiki/index.php/The_Street_View_Text_Dataset,/datasets/street-view-text/,migrated,content/datasets/street-view-text.md
 288,Wang Notation for the DocLab Table Dataset,/mediawiki/index.php/Wang_Notation_for_the_DocLab_Table_Dataset,/datasets/doclab-wang-notation/,migrated,content/datasets/doclab-wang-notation.md
 451,Writer Identification and Word Spotting for the CVL Database,/mediawiki/index.php/Writer_Identification_and_Word_Spotting_for_the_CVL_Database,/datasets/cvl-writer-identification-word-spotting/,migrated,content/datasets/cvl-writer-identification-word-spotting.md
+,IAPR TC11 Newsletter 2026 10,/mediawiki/index.php/IAPR_TC11_Newsletter_2026_10,/newsletters/2026-10/,migrated (static copy 2026-12-10),content/newsletters/2026-10.md
+,IAPR TC11 Newsletter 2026 11,/mediawiki/index.php/IAPR_TC11_Newsletter_2026_11,/newsletters/2026-11/,migrated (static copy 2026-12-10),content/newsletters/2026-11.md
