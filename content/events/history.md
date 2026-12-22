@@ -14,7 +14,7 @@ aliases:
 2024
 :   **18th International Conference on Document Analysis and Recognition (ICDAR 2024)**
 :   6-11 September 2024, Athens, Greece
-:   \* [Click here](/mediawiki/images/Icdar2024_hosting_bid_ATHENS_GREECE_v1.0.pdf "Icdar2024 hosting bid ATHENS GREECE v1.0.pdf") to view the bid to host ICDAR 204 in Athene, Greece
+:   [Click here](/mediawiki/images/Icdar2024_hosting_bid_ATHENS_GREECE_v1.0.pdf "Icdar2024 hosting bid ATHENS GREECE v1.0.pdf") to view the bid to host ICDAR 2024 in Athens, Greece
 
 2023
 :   **[17th International Conference on Document Analysis and Recognition (ICDAR 2023)](https://icdar2023.org/)**
@@ -22,27 +22,27 @@ aliases:
 
 2021
 :   **16th International Conference on Document Analysis and Recognition (ICDAR 2021)**
-:   \* [Click here](/mediawiki/images/ICDAR2021_Proposal_Switzerland_v01.pdf "ICDAR2021 Proposal Switzerland v01.pdf") to view the bid to host ICDAR 2021 in Switzerland by Andreas Fischer, Marcus Liwicki and Rolf Ingold.
-:   \* [Call for Proposals to host ICDAR 2021](/events/archive/icdar2021-call-for-hosting/ "Hosting ICDAR 2021")
+:   [Click here](/mediawiki/images/ICDAR2021_Proposal_Switzerland_v01.pdf "ICDAR2021 Proposal Switzerland v01.pdf") to view the bid to host ICDAR 2021 in Switzerland by Andreas Fischer, Marcus Liwicki and Rolf Ingold.
+:   [Call for Proposals to host ICDAR 2021](/events/archive/icdar2021-call-for-hosting/ "Hosting ICDAR 2021")
 
 2019
 :   **15th International Conference on Document Analysis and Recognition (ICDAR2019)**
 :   Brisbane, Queensland, Australasia, September 22-25, 2019
-:   \* [Click here](/mediawiki/images/Icdar2019_hosting_bid_ATHENS_GREECE_v1.1.pdf "Icdar2019 hosting bid ATHENS GREECE v1.1.pdf") to view the bid to host ICDAR 2019 in Athens, Greece by Basilis Gatos et al.
-:   \* [Click here](/mediawiki/images/ICDAR-2019-Proposal-Australia.pdf "ICDAR-2019-Proposal-Australia.pdf") to view the bid to host ICDAR 2019 in Brisbane, Australia by Michael Blumenstein et al.
-:   \* [Call for proposal to host ICDAR2019](/events/archive/icdar2019-call-for-hosting/ "Call for proposal to host ICDAR2019")
+:   [Click here](/mediawiki/images/Icdar2019_hosting_bid_ATHENS_GREECE_v1.1.pdf "Icdar2019 hosting bid ATHENS GREECE v1.1.pdf") to view the bid to host ICDAR 2019 in Athens, Greece by Basilis Gatos et al.
+:   [Click here](/mediawiki/images/ICDAR-2019-Proposal-Australia.pdf "ICDAR-2019-Proposal-Australia.pdf") to view the bid to host ICDAR 2019 in Brisbane, Australia by Michael Blumenstein et al.
+:   [Call for proposal to host ICDAR2019](/events/archive/icdar2019-call-for-hosting/ "Call for proposal to host ICDAR2019")
 
 2017
 :   **[14th International Conference on Document Analysis and Recognition (ICDAR2017)](http://u-pat.org/ICDAR2017/)** [[archived website](http://www.iapr-tc11.org/archive/icdar2017/)]
 :   Kyoto, Japan, November 10-15, 2017
-:   \* [Click here](/mediawiki/images/ICDAR2017Proposal_Kyoto.pdf "ICDAR2017Proposal Kyoto.pdf") to view the bid to host ICDAR 2017 in Kyoto, Japan by Koichi Kise, et al.
+:   [Click here](/mediawiki/images/ICDAR2017Proposal_Kyoto.pdf "ICDAR2017Proposal Kyoto.pdf") to view the bid to host ICDAR 2017 in Kyoto, Japan by Koichi Kise, et al.
 
 2015
 :   **[13th International Conference on Document Analysis and Recognition (ICDAR2015)](http://2015.icdar.org/)** [[archived website](http://www.iapr.org/archives/icdar2015/)]
 :   Tunis, Tunisia, August 23–26, 2015
-:   \* [TC10/11 Joint Meeting](/events/archive/icdar2015-tc10-tc11-joint-meeting/ "ICDAR2015 TC10-11 Joint Meeting")
-:   \* [Call for Nominations for ICDAR 2015 Awards](/mediawiki/images/ICDAR2015_call_for_award_nominations.txt "ICDAR2015 call for award nominations.txt")
-:   \* [Bids to Host ICDAR2015](/events/archive/icdar2015-hosting-bids/ "Bids to Host ICDAR2015")
+:   [TC10/11 Joint Meeting](/events/archive/icdar2015-tc10-tc11-joint-meeting/ "ICDAR2015 TC10-11 Joint Meeting")
+:   [Call for Nominations for ICDAR 2015 Awards](/mediawiki/images/ICDAR2015_call_for_award_nominations.txt "ICDAR2015 call for award nominations.txt")
+:   [Bids to Host ICDAR2015](/events/archive/icdar2015-hosting-bids/ "Bids to Host ICDAR2015")
 
 2013
 :   **[12th International Conference on Document Analysis and Recognition (ICDAR2013)](http://www.icdar2013.org/)** [[archived website](http://www.iapr-tc11.org/archive/icdar2013/)]
@@ -51,13 +51,13 @@ aliases:
 2011
 :   **[11th International Conference on Document Analysis and Recognition (ICDAR2011)](http://www.icdar2011.org/EN/volumn/home.shtml)** [[archived website](http://www.iapr-tc11.org/archive/icdar2011/)]
 :   Beijing, China, September 18-21, 2011
-:   \* [ICDAR2011 Doctoral Consortium](/events/archive/icdar2011-doctoral-consortium/ "ICDAR2011 Doctoral Consortium")
+:   [ICDAR2011 Doctoral Consortium](/events/archive/icdar2011-doctoral-consortium/ "ICDAR2011 Doctoral Consortium")
 
 2009
 :   **[10th International Conference on Document Analysis and Recognition (ICDAR2009)](http://www.cvc.uab.es/icdar2009/)** [[archived website](http://www.iapr-tc11.org/archive/icdar2009/)]
 :   Barcelona, Spain, July 26-29, 2009
-:   \* [*Proceedings:* freely available online](http://www.cvc.uab.es/icdar2009/techprog.html) [[archived website](http://www.iapr-tc11.org/archive/icdar2009/techprog.html)]
-:   \* [*Videos*](http://www.cvc.uab.es/icdar2009/videos_list.html) [[archived website](http://www.iapr-tc11.org/archive/icdar2009/videos_list.html)]
+:   [*Proceedings:* freely available online](http://www.cvc.uab.es/icdar2009/techprog.html) [[archived website](http://www.iapr-tc11.org/archive/icdar2009/techprog.html)]
+:   [*Videos*](http://www.cvc.uab.es/icdar2009/videos_list.html) [[archived website](http://www.iapr-tc11.org/archive/icdar2009/videos_list.html)]
 
 2007
 :   **[9th International Conference on Document Analysis and Recognition (ICDAR2007)](http://www.icdar2007.org/)**
@@ -70,20 +70,20 @@ aliases:
 2003
 :   **[7th International Conference on Document Analysis and Recognition (ICDAR2003)](http://www.essex.ac.uk/csee/icdar2003/)** [[archived website](http://www.iapr-tc11.org/archive/icdar2003/)]
 :   Edinburgh, Scotland, August 3-6, 2003
-:   \* *[Award Ceremony](/events/archive/icdar2003-award-ceremony/ "ICDAR2003 Award Ceremony")*
-:   \* *Photos:*
+:   *[Award Ceremony](/events/archive/icdar2003-award-ceremony/ "ICDAR2003 Award Ceremony")*
+:   *Photos:*
 
-    :   \* Here are some [photos](/events/archive/icdar2003-photos/ "ICDAR2003 Photos"), provided by delegates
-    :   \* There are also [photos on the original ICDAR'03 conference site](http://www.essex.ac.uk/ese/icdar2003/photos/photos.htm)
-:   \* [*Proceedings:* freely available online](http://www.cse.salford.ac.uk/prima/ICDAR2003/) [[archived website](http://www.iapr-tc11.org/archive/icdar2003_proc/)]
+    :   Here are some [photos](/events/archive/icdar2003-photos/ "ICDAR2003 Photos"), provided by delegates
+    :   There are also [photos on the original ICDAR'03 conference site](http://www.essex.ac.uk/ese/icdar2003/photos/photos.htm)
+:   [*Proceedings:* freely available online](http://www.cse.salford.ac.uk/prima/ICDAR2003/) [[archived website](http://www.iapr-tc11.org/archive/icdar2003_proc/)]
 
 2001
 :   **[Sixth International Conference on Document Analysis and Recognition](http://www.ee.washington.edu/research/isl/IAPR/ICDAR01/)** [[archived website](http://www.iapr-tc11.org/archive/icdar2001/)]
 :   Seattle, Washington, USA, September 10-13, 2001
 :   *Program:*
 
-    :   \* [Media:Program pamphlet.pdf](/mediawiki/images/Program_pamphlet.pdf "Program pamphlet.pdf")
-    :   \* [Media:Program pamphlet.doc](/mediawiki/images/Program_pamphlet.doc "Program pamphlet.doc")
+    :   [Media:Program pamphlet.pdf](/mediawiki/images/Program_pamphlet.pdf "Program pamphlet.pdf")
+    :   [Media:Program pamphlet.doc](/mediawiki/images/Program_pamphlet.doc "Program pamphlet.doc")
 
 :   [*Proceedings:* freely available online](http://icdar.djvuzone.org/) (IEEE Computer Society, ISBN 0-7695-1263-1) [[archived website](http://www.iapr-tc11.org/archive/icdar2001_proc/)]
 
@@ -112,7 +112,7 @@ aliases:
 :   **First International Conference on Document Analysis And Recognition (ICDAR'91)**
 :   *Conference Chairman:* Guy Lorette (France), and Ching Y. Suen (Canada)
 :   *Program Chairmen:* Robert M. Haralick (USA), Sargur N. Srihari (USA), and Georges Stamon (France)
-:   \* [*Proceedings:* freely available online](http://www.primaresearch.org/ICDAR1991/) [[archived website](http://www.iapr-tc11.org/archive/icdar1991_proc/)]
+:   [*Proceedings:* freely available online](http://www.primaresearch.org/ICDAR1991/) [[archived website](http://www.iapr-tc11.org/archive/icdar1991_proc/)]
 
 ### Guidelines for Organising and Bidding to Host ICDAR {#Guidelines_for_Organising_and_Bidding_to_Host_ICDAR}
 
@@ -130,17 +130,17 @@ aliases:
 2022
 :   **[18th International Conference on Frontiers in Handwriting Recognition (ICFHR2022)](http://icfhr2022.org/)**
 :   Hyderabad, India , December, 2022
-:   \* [Bid for ICFHR 2022 (Hyderabad, India)](https://www.dropbox.com/s/9enwlruaefdrb84/ICFHR2022%40HyderabadVer1.pdf?dl=0)
+:   [Bid for ICFHR 2022 (Hyderabad, India)](https://www.dropbox.com/s/9enwlruaefdrb84/ICFHR2022%40HyderabadVer1.pdf?dl=0)
 
 2020
 :   **17th International Conference on Frontiers in Handwriting Recognition (ICFHR2020)**
 :   Dortmund, Germany, September 2020
-:   \* [Bid for ICFHR 2020 (Dortmund, Germany)](/mediawiki/images/ICFHR2020.pdf "File:ICFHR2020.pdf")
+:   [Bid for ICFHR 2020 (Dortmund, Germany)](/mediawiki/images/ICFHR2020.pdf "File:ICFHR2020.pdf")
 
 2018
 :   **[16th International Conference on Frontiers in Handwriting Recognition (ICFHR2018)](https://www.cs.rit.edu/~icfhr2018/)** [[archived website](http://www.iapr-tc11.org/archive/icfhr2018/)]
 :   Niagara Falls ~~Rochester~~, NY, USA, August 5-9, 2018
-:   \* [Bid for ICFHR 2018 (Rochester, USA)](https://www.cs.rit.edu/~rlaz/files/ICFHR2018_RochesterBid_v3.pdf)
+:   [Bid for ICFHR 2018 (Rochester, USA)](https://www.cs.rit.edu/~rlaz/files/ICFHR2018_RochesterBid_v3.pdf)
 
 2016
 :   **[15th International Conference on Frontiers in Handwriting Recognition (ICFHR2016)](http://www.nlpr.ia.ac.cn/icfhr2016/)** [[archived website](http://www.iapr-tc11.org/archive/icfhr2016/)]
@@ -192,7 +192,7 @@ aliases:
 1998
 :   **[Sixth International Workshop on Frontiers in Handwriting Recognition (IWFHR-6)](http://ai.kaist.ac.kr/iwfhr98/)** [[archived website](http://www.iapr-tc11.org/archive/iwfhr1998/)]
 :   KAIST, Taejon, S.KOREA, August 12-14, 1998
-:   \* *Apart from the conference proceedings (see front cover below), a number of papers have been selected for publication in the International Journal on Document Analysis and Recognition (IJDAR)*
+:   *Apart from the conference proceedings (see front cover below), a number of papers have been selected for publication in the International Journal on Document Analysis and Recognition (IJDAR)*
 
     :   :   <img src="/mediawiki/images/Iwfhr-6-book-big.png" alt="Iwfhr-6-book-big.png" width="50"> <img src="/mediawiki/images/Iwfhr98_group_photo.jpg" alt="Iwfhr98 group photo.jpg" width="80">
 

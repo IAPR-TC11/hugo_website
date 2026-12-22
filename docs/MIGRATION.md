@@ -227,6 +227,10 @@ The v1 slug of every dataset page can be recovered with `git show c2c34c7 --stat
 
 ## Re-running the script
 
+> **Since 2026-12-22, migrated pages are corrected by hand** (the first was `content/events/history.md`:
+> a typo and stray asterisks), as the officers' review proceeds. **Do not re-run `migrate.py`**: it would
+> overwrite those corrections. If it must be run, run it on a separate branch and compare with `git diff`.
+
 ```sh
 python3 -m venv .venv && .venv/bin/pip install -r tools/requirements.txt   # once
 .venv/bin/python tools/migrate.py

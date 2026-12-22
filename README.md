@@ -107,6 +107,7 @@ The content was converted by `tools/migrate.py` from an offline backup of the Me
 `docs/url-map.csv` maps every old wiki URL to its new address. Old wiki URLs
 (`/mediawiki/index.php/Page_Title`) redirect to the new pages.
 
-Re-running the script regenerates the migrated pages, so **hand edits to those pages would be lost**.
+Since 22 December 2026 the migrated pages are corrected by hand, so **do not re-run the script**: it would
+overwrite those corrections.
 Hand-written pages are never touched. Details are in
 [docs/MIGRATION.md](docs/MIGRATION.md#re-running-the-script).
