@@ -134,7 +134,7 @@ These were written from scratch from the wiki's content, and the migration scrip
 `content/_index.md` (home), `content/about/_index.md`, `content/about/officers.md`,
 `content/events/_index.md`, `content/events/archive/_index.md`, `content/resources/_index.md`.
 The officer list follows the September 2026 newsletter; affiliations and profile links were added from
-the wiki home page in the 10 December 2026 static copy (D12). **TODO**: the roles of the outgoing TC10 officers.
+the wiki home page in the 10 December 2026 static copy (D12). **TODO**: the roles of four outgoing TC10 officers, and two of their affiliations (see the comment in `officers.md`).
 
 ### D12. Issues published after the backup: October and November 2026 (2026-12-22)
 A static copy of the wiki made on 10 December 2026 (`_backups/iapr-tc11-static-copy.zip`) has two issues
